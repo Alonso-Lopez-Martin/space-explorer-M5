@@ -1,0 +1,40 @@
+[
+  {
+    "firstName": "Adriana",
+    "lastName": "Remiro Autric",
+    "birthDate": "2006-06-18",
+    "email": "adrianaremiro@gmail.com",
+    "phone": "+34 655 347 459",
+    "nationality": "Española",
+    "country": "España",
+    "city": "Madrid",
+    "occupation": "estudiante",
+    "experienceLevel": "principiante",
+    "observationEquipment": "ninguno",
+    "referralSource": "universidad",
+    "frequency": "semanal",
+    "favoriteTopic": "todos",
+    "acceptsPrivacy": true,
+    "id": "sub-1795979410080",
+    "subscribedAt": "2026-11-29T19:10:10.080Z"
+  },
+  {
+    "firstName": "Alonso",
+    "lastName": "López Martín",
+    "birthDate": "2005-11-15",
+    "email": "alonsomail05@gmail.com",
+    "phone": "+34 667 789 987",
+    "nationality": "Española",
+    "country": "España",
+    "city": "Ávila",
+    "occupation": "estudiante",
+    "experienceLevel": "intermedio",
+    "observationEquipment": "ninguno",
+    "referralSource": "universidad",
+    "frequency": "inmediata",
+    "favoriteTopic": "todos",
+    "acceptsPrivacy": true,
+    "id": "sub-1795978867672",
+    "subscribedAt": "2026-11-29T19:01:07.672Z"
+  }
+]

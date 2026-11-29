@@ -20,9 +20,6 @@ export function MoonBody({ data, isSelected, onSelect }: MoonBodyProps) {
   const groupRef = useRef<THREE.Group>(null);
   const meshRef = useRef<THREE.Mesh>(null);
   const texture = useTexture(data.texture);
-  // Ángulo inicial repartido según la distancia. Antes se fijaba con un
-  // useEffect (render con valor 0 + corrección); como solo depende de las props
-  // iniciales, basta con pasarlo como valor inicial del ref.
   const angleRef = useRef((data.distance * 1.7) % (Math.PI * 2));
 
   useFrame(() => {
@@ -36,19 +33,35 @@ export function MoonBody({ data, isSelected, onSelect }: MoonBodyProps) {
     }
   });
 
+  const handleSelect = (e: ThreeEvent<MouseEvent>) => {
+    e.stopPropagation();
+    onSelect();
+  };
+
+  // Hitbox invisible más grande para que las lunas pequeñas sean fáciles de clicar
+  const hitboxRadius = Math.max(data.size * 2.5, 1.2);
+
   return (
     <group>
       <OrbitPath radius={data.distance} color="#8899aa" opacity={0.4} />
       <group ref={groupRef} position={[data.distance, 0, 0]}>
-        <mesh
-          ref={meshRef}
-          onClick={(e: ThreeEvent<MouseEvent>) => { e.stopPropagation(); onSelect(); }}
-          {...hoverCursor}
-        >
+        <mesh ref={meshRef} onClick={handleSelect} {...hoverCursor}>
           <sphereGeometry args={[data.size, 32, 32]} />
           <meshStandardMaterial map={texture} emissive={isSelected ? EMISSIVE_ON : EMISSIVE_OFF} />
         </mesh>
-        <BodyLabel name={data.name} variant="moon" active={isSelected} height={data.size + 0.8} onSelect={onSelect} />
+
+        <mesh onClick={handleSelect} {...hoverCursor}>
+          <sphereGeometry args={[hitboxRadius, 16, 16]} />
+          <meshBasicMaterial transparent opacity={0} depthWrite={false} />
+        </mesh>
+
+        <BodyLabel
+          name={data.name}
+          variant="moon"
+          active={isSelected}
+          height={data.size + 0.8}
+          onSelect={onSelect}
+        />
       </group>
     </group>
   );

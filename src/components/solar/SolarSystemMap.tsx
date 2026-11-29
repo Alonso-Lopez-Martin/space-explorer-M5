@@ -15,9 +15,6 @@ import { SolarLoadingOverlay } from './SolarLoadingOverlay';
 const ORIGIN = new THREE.Vector3(0, 0, 0);
 const INITIAL_FOCUS: FocusState = { planet: null, moon: null };
 
-// Orquestador puro del mapa: guarda el foco en un único estado { planet, moon },
-// delega el cálculo de coordenadas/radio del objetivo en `useFocusTarget` y
-// reparte el dibujo en los componentes de esta carpeta.
 export function SolarSystemMap() {
   const { positions, loading } = useJplPositions();
   const [focus, setFocus] = useState<FocusState>(INITIAL_FOCUS);
@@ -53,7 +50,8 @@ export function SolarSystemMap() {
 
       <BodySelector focused={focus.planet} onSelect={handlePlanetClick} />
 
-      <Canvas camera={{ position: [0, 180, 420], fov: 45, far: 20000 }} onPointerMissed={handleResetView}>
+      {/* Sin onPointerMissed: fallar un clic en el espacio vacío ya no resetea la cámara */}
+      <Canvas camera={{ position: [0, 180, 420], fov: 45, far: 20000 }}>
         <ambientLight intensity={0.45} />
         <pointLight position={[0, 0, 0]} intensity={3.5} color="#fff8e7" />
         <Stars radius={800} depth={400} count={15000} factor={6} fade />
