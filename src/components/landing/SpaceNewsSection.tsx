@@ -43,7 +43,7 @@ export function SpaceNewsSection() {
   return (
     <section
       id="noticias"
-      className="border-y border-slate-200 bg-slate-100/70 py-16 lg:py-20 dark:border-slate-800/80 dark:bg-space-card/40"
+      className="border-y-2 border-slate-400/50 bg-slate-200/60 py-16 lg:py-20 dark:border-slate-800/80 dark:bg-space-card/40"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-10 max-w-2xl">
@@ -64,7 +64,7 @@ export function SpaceNewsSection() {
           {DISCOVERIES.map((news) => (
             <article
               key={news.title}
-              className="flex flex-col overflow-hidden rounded-panel border border-slate-200 bg-surface-card transition-colors hover:border-brand dark:border-slate-800 dark:bg-space-card dark:hover:border-brand-light"
+              className="flex flex-col overflow-hidden rounded-panel border border-slate-400/60 bg-surface-card shadow-sm transition-colors hover:border-brand dark:border-slate-800 dark:bg-space-card dark:shadow-none dark:hover:border-brand-light"
             >
               <div className="relative h-40 w-full overflow-hidden bg-space">
                 <img
@@ -85,7 +85,7 @@ export function SpaceNewsSection() {
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted dark:text-starlight-muted">
                   {news.summary}
                 </p>
-                <p className="mt-4 flex items-center gap-1.5 border-t border-slate-200 pt-3 font-mono text-xs text-ink-muted dark:border-slate-800 dark:text-starlight-muted">
+                <p className="mt-4 flex items-center gap-1.5 border-t border-slate-300 pt-3 font-mono text-xs text-ink-muted dark:border-slate-800 dark:text-starlight-muted">
                   <Calendar className="size-3.5" aria-hidden="true" />
                   {news.date}
                 </p>

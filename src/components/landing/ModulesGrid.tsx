@@ -65,7 +65,7 @@ export function ModulesGrid({ onSelectView }: ModulesGridProps) {
               key={mod.id}
               type="button"
               onClick={() => onSelectView(mod.id)}
-              className="group flex cursor-pointer flex-col overflow-hidden rounded-panel border border-slate-200 bg-surface-card text-left shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:border-slate-800 dark:bg-space-card dark:hover:border-brand-light dark:focus-visible:ring-brand-light dark:focus-visible:ring-offset-space"
+              className="group flex cursor-pointer flex-col overflow-hidden rounded-panel border border-slate-400/60 bg-surface-card text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:border-slate-800 dark:bg-space-card dark:shadow-none dark:hover:border-brand-light dark:focus-visible:ring-brand-light dark:focus-visible:ring-offset-space"
             >
               <div className="relative h-52 w-full overflow-hidden bg-space">
                 <img
