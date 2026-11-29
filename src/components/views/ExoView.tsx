@@ -110,7 +110,7 @@ export function ExoView() {
                 className="grid grid-cols-1 overflow-hidden rounded-panel border border-slate-200 bg-surface-card shadow-xs lg:grid-cols-12 dark:border-slate-800 dark:bg-space-card"
               >
                 <div
-                  className={`relative min-h-60 bg-space lg:col-span-5 ${
+                  className={`relative flex min-h-64 items-center justify-center bg-space px-4 pt-12 pb-14 lg:col-span-5 ${
                     isReversed ? 'lg:order-2' : ''
                   }`}
                 >
@@ -118,12 +118,12 @@ export function ExoView() {
                     src={method.image}
                     alt={method.alt}
                     loading="lazy"
-                    className="size-full object-cover"
+                    className="max-h-72 w-full object-contain"
                   />
-                  <span className="absolute top-4 left-4 rounded-full bg-space/85 px-3 py-1 font-mono text-xs font-bold text-brand-light backdrop-blur-xs">
+                  <span className="absolute top-3 left-4 rounded-full bg-space/90 px-3 py-1 font-mono text-xs font-bold text-brand-light">
                     MÉTODO {method.number}
                   </span>
-                  <span className="absolute right-4 bottom-4 left-4 rounded-lg bg-space/85 px-3 py-2 text-xs font-medium text-white backdrop-blur-xs">
+                  <span className="absolute right-4 bottom-3 left-4 rounded-lg bg-space-card/90 px-3 py-1.5 text-center text-xs font-medium text-white">
                     {method.stat}
                   </span>
                 </div>
