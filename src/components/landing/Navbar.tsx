@@ -27,12 +27,11 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-surface/85 backdrop-blur-md dark:border-slate-800/80 dark:bg-space/85">
+    <header className="sticky top-0 z-40 border-b-2 border-slate-300 bg-surface/90 backdrop-blur-md dark:border-slate-800/80 dark:bg-space/85">
       <nav
         aria-label="Navegación principal"
         className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8"
       >
-        {/* Logo -> vuelve al inicio */}
         <button
           type="button"
           onClick={() => handleNavigate('home')}
@@ -44,7 +43,6 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
           <span>Space Explorer</span>
         </button>
 
-        {/* Enlaces escritorio */}
         <ul className="hidden items-center gap-2 md:flex">
           {NAV_ITEMS.map((item) => {
             const isActive = activeView === item.view;
@@ -68,7 +66,6 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
           })}
         </ul>
 
-        {/* Acciones derecha */}
         <div className="flex items-center gap-2">
           {activeView !== 'home' && (
             <button
@@ -81,7 +78,6 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
             </button>
           )}
 
-          {/* Botón Sol / Luna */}
           <button
             type="button"
             onClick={onToggleTheme}
@@ -91,7 +87,6 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
             {isDark ? <Sun className="size-5" aria-hidden="true" /> : <Moon className="size-5" aria-hidden="true" />}
           </button>
 
-          {/* Menú hamburguesa móvil */}
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
@@ -104,9 +99,8 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
         </div>
       </nav>
 
-      {/* Menú desplegable móvil */}
       {menuOpen && (
-        <div className="border-t border-slate-200 bg-surface-card px-4 py-3 md:hidden dark:border-slate-800 dark:bg-space-card">
+        <div className="border-t border-slate-300 bg-surface-card px-4 py-3 md:hidden dark:border-slate-800 dark:bg-space-card">
           <ul className="flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
               const isActive = activeView === item.view;

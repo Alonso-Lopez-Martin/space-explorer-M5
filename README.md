@@ -1,61 +1,67 @@
-# Space Explorer · Red de Astrofotografía Ciudadana
+# Space Explorer · Plataforma Abierta de Exploración Espacial
 
-Misión M4 · Full Contact Forms (React Hook Form + Zod + TanStack Query v5) — Web Development I.
+Misión M5 · Pixel Perfect (Tailwind CSS v4 · Diseño Responsive · Modo Oscuro · `@theme`) — Web Development I.
 
 ## Cómo probarlo
 Para arrancar este proyecto necesitas tener Node.js instalado. Abre la terminal en la carpeta del proyecto y ejecuta:
-1. `npm install` (para instalar las dependencias).
+1. `npm install` (para instalar las dependencias, incluyendo `tailwindcss`, `@tailwindcss/vite`, `clsx` y `tailwind-merge`).
 2. `npm run dev` (para levantar el servidor de desarrollo de Vite).
-3. `npm test` (para ejecutar la suite de tests unitarios con Vitest sobre las reglas de Zod y `safeParse`).
+3. `npm run build` (para comprobar que la compilación de TypeScript y Tailwind CSS v4 termina sin errores).
 
-Abre el enlace de `localhost` en tu navegador. Desde el menú principal de **Space Explorer** puedes entrar en la **Red de Astrofotografía Ciudadana** (además del Simulador 3D del Sistema Solar y del Explorador de Exoplanetas). Allí podrás subir tus propias capturas astronómicas validadas con Zod, filtrar la galería por categoría, ver las fotos a tamaño completo haciendo clic en ellas y probar el botón **«Simular Dato Corrupto en API»** para ver cómo `safeParse` atrapa datos malformados sin romper la web.
+Abre el enlace de `localhost` en tu navegador. Desde la página principal de **Space Explorer** puedes alternar entre **modo claro y modo oscuro** con el botón del Sol/Luna, comprobar el diseño **mobile-first** en DevTools (**360px**, **768px** y **1280px**), leer las noticias de descubrimientos espaciales, acceder a la **página de suscripción privada** y navegar a los tres módulos interactivos: **Sistema Solar 3D**, **Buscador de Exoplanetas** (con guía divulgativa de detección) y **Red de Astrofotografía Ciudadana**.
 
-*Nota importante:* El proyecto debe ejecutarse con `npm run dev` porque `vite.config.ts` incluye tanto el proxy para la NASA como el middleware local `/api/observations` que lee y guarda los datos en `db.json`.
+*Nota importante:* El proyecto debe ejecutarse con `npm run dev` porque `vite.config.ts` incluye el proxy para la API de la NASA y dos middlewares locales: `/api/observations` (guarda y filtra `db.json`) y `/api/subscribers` (guarda las suscripciones de forma privada en `subscribers.json` aceptando únicamente `POST`).
 
 ## Estructura del proyecto
 
 ```
 src/
-├── main.tsx                 # QueryClientProvider de TanStack Query v5 (staleTime: 30s)
-├── App.tsx                  # decide qué pantalla se ve (home / solar / exo / citizen)
+├── main.tsx                     # QueryClientProvider de TanStack Query v5
+├── index.css                    # Configuración CSS-first de Tailwind v4 (@import, @theme, @custom-variant dark, Bonus @keyframes)
+├── App.tsx                      # Navegación entre vistas (home / solar / exo / citizen / subscribe) y estado del tema claro/oscuro
+├── utils/
+│   ├── cn.ts                    # Helper clsx + tailwind-merge para combinar clases sin conflictos
+│   └── astro-calc.ts · jpl.ts
 ├── schemas/
-│   ├── observationSchema.ts      # única fuente de verdad con Zod (formulario + API con reglas cruzadas)
-│   └── observationSchema.test.ts # suite de verificación de reglas cruzadas (.refine) y safeParse
+│   ├── observationSchema.ts     # Esquema Zod de astrofotografía ciudadana (M4)
+│   └── subscriptionSchema.ts    # Esquema Zod del formulario privado de suscripción
 ├── services/
-│   └── observationsService.ts    # peticiones HTTP (GET, POST, DELETE) con VITE_API_URL
-├── components/
-│   ├── HomeMenu.tsx · ModuleCard.tsx · ViewShell.tsx
-│   ├── ExoplanetExplorer.tsx · SearchBar.tsx · RecentSearches.tsx · PlanetList.tsx · PlanetViewer.tsx
-│   ├── solar/               # simulador 3D del Sistema Solar (JPL Horizons)
-│   └── citizen/             # módulo M4 de Ciencia Ciudadana
-│       ├── CitizenSciencePortal.tsx     # une el formulario y la galería
-│       ├── ObservationForm.tsx          # formulario con RHF + zodResolver + resumen interactivo de errores
-│       ├── FormField.tsx                # campo accesible reutilizable (label + input + error)
-│       ├── ImageDropzone.tsx            # subida de imagen a Base64 con FileReader
-│       ├── ObservationGallery.tsx       # galería con useQuery, keepPreviousData y borrado optimista
-│       ├── ObservationCard.tsx          # tarjeta pública (oculta email y teléfono por privacidad)
-│       ├── CorruptedObservationCard.tsx # tarjeta roja que muestra los fallos de safeParse (Bonus)
-│       └── ObservationLightbox.tsx      # visor de foto completa con Escape y focus trap
-├── hooks/                   # useFetch, useLocalStorage, useNasaApi, useJplPositions, useFocusTarget
-└── utils/                   # astro-calc.ts, jpl.ts y cn.ts
+│   ├── observationsService.ts   # Peticiones HTTP a /api/observations
+│   └── subscribersService.ts    # Petición POST a /api/subscribers
+└── components/
+├── ui/
+│   └── Button.tsx           # Botón reutilizable con variantes (primary / secondary / ghost) y cn()
+├── landing/                 # Secciones de la página principal estilo editorial NASA
+│   ├── Navbar.tsx           # Barra fija con Flexbox, menú móvil hamburguesa y botón Sol/Luna
+│   ├── Hero.tsx             # Cabecera principal con Grid 12 cols y Bonus motion-safe:animate-fade-up
+│   ├── ModulesGrid.tsx      # Cuadrícula responsive (1/2/3 cols) con acceso a los 3 módulos
+│   ├── SpaceNewsSection.tsx # Noticias de descubrimientos (Lunas, Exoplanetas, Espacio Profundo, Planetas)
+│   ├── NewsletterSection.tsx# Bloque compacto de llamada a la acción hacia la suscripción
+│   └── Footer.tsx           # Pie de página responsive
+├── views/                   # Vistas completas integradas en el sistema de diseño
+│   ├── SolarView.tsx        # Protagonismo total para el mapa 3D del Sistema Solar
+│   ├── ExoView.tsx          # Buscador de exoplanetas + guía divulgativa con 4 métodos de detección
+│   ├── CitizenView.tsx      # Introducción a la ciencia ciudadana + formulario y galería
+│   └── SubscribeView.tsx    # Formulario privado de suscripción con RHF + Zod + useMutation
+├── solar/                   # Simulador 3D del Sistema Solar (React Three Fiber + JPL Horizons)
+└── citizen/                 # Componentes del portal de Ciencia Ciudadana (M4)
 ```
 
 ## Uso de IA
-Usé Gemini como consultor técnico para integrar React Hook Form con Zod y TanStack Query v5, y para resolver dudas de tipos en TypeScript.
-Ejemplo de prompt real: *"¿Cómo conecto un input de tipo file que convierte la imagen a Base64 con FileReader dentro de React Hook Form usando Controller y lo valido en Zod?"* o *"¿Cómo hago que safeParse separe las fotos válidas de las corruptas cuando useQuery descarga la galería?"*.
-Verifiqué cada cambio probando el formulario en el navegador solo con el teclado (Tab, Enter y Escape), enviando el formulario vacío o con datos prohibidos (como un smartphone con más de 60 segundos de exposición) y comprobando que la galería se actualizaba sola al publicar o borrar.
-Escribí a mano / decidí yo mismo: La idea de hacer un portal realista de ciencia ciudadana de astrofotografía integrado en Space Explorer, qué campos astrofísicos pedir (escala Bortle, tiempo de exposición, equipo óptico), la privacidad de ocultar el teléfono y el email en las tarjetas públicas, y el diseño visual de la galería con el visor de fotos completas.
+Usé Gemini como consultor técnico para migrar los estilos a Tailwind CSS v4 (configuración CSS-first con `@theme` y `@custom-variant dark`), estructurar los layouts responsive con Flexbox y Grid, y depurar conflictos visuales entre las clases nuevas y los módulos heredados de misiones anteriores.
+Ejemplo de prompt real: *"¿Cómo registro una animación de entrada con `@keyframes` dentro de `@theme` en Tailwind v4 para usarla como `motion-safe:animate-fade-up`?"* o *"Al migrar a Tailwind v4 los exoplanetas giran como una aguja de reloj y en modo claro las tarjetas blancas se funden con el fondo, ¿cómo lo corrijo desde los tokens de `@theme`?"*.
+Verifiqué cada cambio probando todas las vistas en modo claro y oscuro, redimensionando el navegador a **360px**, **768px** y **1280px**, recorriendo la interfaz con teclado (`Tab`) para comprobar el anillo `focus-visible:ring-2` y probando el envío real del formulario de suscripción en `subscribers.json`.
+Escribí a mano / decidí yo mismo: Descartar la propuesta inicial de planes de pago y de una sección aislada sobre una misión concreta porque rompían la coherencia del proyecto; basar la dirección visual en las páginas oficiales de la NASA (`nasa.gov/es/`, `science.nasa.gov/solar-system/`, `science.nasa.gov/exoplanets/` y `ciencia.nasa.gov`); añadir la guía divulgativa sobre cómo se descubren exoplanetas con mis propias infografías; diseñar la página de suscripción privada con datos útiles de perfil astronómico; y afinar el contraste del modo claro y la proximidad visual del bloque de suscripción.
 
-## Seguridad en el cliente (Dónde guardar la sesión)
-La validación con Zod en el cliente mejora la experiencia de usuario, pero cualquiera puede saltársela desde la consola del navegador, por lo que el servidor siempre debe revalidar. Si esta aplicación tuviera login, **guardaría el token de sesión en una cookie `httpOnly` con `SameSite=Lax`** y nunca en `localStorage`, porque cualquier script malicioso (XSS) puede leer `localStorage`, mientras que una cookie `httpOnly` es invisible para JavaScript.
+## Sistema de diseño y accesibilidad (Tailwind CSS v4)
+Toda la configuración vive en `src/index.css` sin `tailwind.config.js`, usando `@import "tailwindcss";` y un bloque `@theme` con tokens semánticos propios (`--color-brand`, `--color-surface`, `--color-surface-card`, `--color-space`, `--color-space-card`, `--font-display`, `--radius-panel`).
+El modo oscuro se controla manualmente mediante `@custom-variant dark (&:where(.dark, .dark *));` alternando la clase `.dark` en `<html>` y guardando la preferencia en `localStorage`. En accesibilidad visual se ha auditado el contraste en ambos temas (cumpliendo WCAG AA ≥ 4.5:1), se mantienen objetivos táctiles mínimos de 44×44 px (`size-11` / `min-h-11`), foco visible por teclado (`focus-visible:ring-2`), `aria-label` en botones de icono y animaciones condicionadas con `motion-safe:`.
 
 ## Autopsia
-A lo largo de la misión he tomado varias decisiones importantes para solucionar problemas reales y aplicar el feedback recibido:
+A lo largo de la misión he tomado varias decisiones clave y corregido problemas reales que surgieron al integrar Tailwind v4 en el proyecto:
 
-1. **Un solo esquema Zod con reglas cruzadas compartidas (`observationSchema.ts`):** Creé `baseObservationShape` y la función `applyAstrophysicalRules` como única fuente de verdad. Así, tanto `observationFormSchema` como `apiObservationSchema` aplican las mismas validaciones de campos y las mismas reglas cruzadas con `.refine()` (impedir más de 60 s de exposición con un smartphone o exigir al menos 30 s en cielo profundo urbano con Bortle > 7), verificadas en `observationSchema.test.ts`.
-2. **Inputs numéricos limpios con `valueAsNumber: true`:** Al registrar `exposureSeconds` y `bortleScale` con `{ valueAsNumber: true }` en React Hook Form, el formulario entrega siempre un `number` (o `NaN` si se deja vacío). Esto permitió simplificar el esquema Zod a `z.number({ error: '...' })` directo sin complicar los tipos de entrada y salida.
-3. **Subida de fotos sin backend pesado:** Para poder subir astrofotografías reales y guardarlas en `db.json`, creé `ImageDropzone.tsx` con `FileReader` para pasar la imagen a Base64 y lo conecté a React Hook Form mediante `Controller`, pasando también `ref` y `onBlur` para que el foco por teclado funcione igual que en un input normal.
-4. **El Bonus con `safeParse` sin romper la galería:** Si usaba `.parse()` directo sobre el array de la API, un solo dato corrupto en `db.json` rompía toda la galería. Por eso hice `validateObservationsBatch()`, que pasa `safeParse` elemento a elemento: las capturas buenas se ven en la galería y las corruptas se muestran en tarjetas de alerta (`CorruptedObservationCard`) indicando qué campos han fallado.
-5. **Resumen de errores interactivo, caché con `keepPreviousData` y borrado optimista:**
-   - En `ObservationForm.tsx` añadí un resumen de errores que muestra el nombre legible de cada campo (`FIELD_LABELS`) y permite hacer clic en cualquiera de ellos para llevar el foco directamente al input correspondiente con `setFocus`.
-   - Configuré `staleTime: 30_000` en `QueryClient` para evitar recargas redundantes al alternar entre filtros ya visitados. En `ObservationGallery.tsx` usé `placeholderData: keepPreviousData` indicando visualmente con `isPlaceholderData` qué botón de categoría se está cargando, y apliqué el borrado optimista sobre el prefijo `['observations']` con `setQueriesData` (ya que un mismo registro eliminado por `id` puede estar cacheado tanto en la vista `'all'` como en su categoría específica), atenuando la tarjeta completa mientras se completa el `DELETE`.
+1. **Dirección visual coherente en lugar de una plantilla genérica:** La primera versión incluía tarjetas de planes de pago y una sección sobre una misión espacial concreta que no encajaban con el propósito de ciencia abierta de Space Explorer. Lo descarté y rediseñé la página principal alrededor de la exploración espacial (Hero, los 3 módulos interactivos con sus imágenes originales, actualidad de descubrimientos y acceso a suscripción), asegurando que en cada subpágina (`SolarView`, `ExoView` y `CitizenView`) la herramienta interactiva sea siempre el foco principal.
+2. **Colisión de `@keyframes spin` y convivencia con los módulos previos:** Al migrar a Tailwind v4, su utilidad interna `@keyframes spin` sobrescribió la animación de rotación de los exoplanetas haciendo que girasen como un reloj. Lo corregí renombrándola a `@keyframes planet-rotate` y encapsulando los estilos de los módulos de M2/M3/M4 dentro de `@layer components` conectados a las variables de `@theme`.
+3. **Contraste en modo claro y Leyes de Gestalt:** Inicialmente el fondo claro (`#f8fafc`) era casi idéntico a las tarjetas (`#ffffff`) y las líneas divisorias (`border-slate-200`) apenas se distinguían. Ajustando únicamente los tokens de `@theme` (`--color-surface: #e6edf5`, `--color-ink-muted: #334155`, `--color-brand: #0369a1`) y subiendo las divisorias a `border-slate-300`, el modo claro ganó jerarquía sin alterar el modo oscuro. También compacté `NewsletterSection.tsx` aplicando la Ley de Proximidad de Gestalt y cambié `object-cover` por `object-contain` en `ExoView.tsx` para que las infografías científicas no se recortasen.
+4. **Bonus de animación en `@theme`:** Registré `--animate-fade-up` junto con `@keyframes fade-up` dentro del bloque `@theme` de `src/index.css` y lo apliqué en `Hero.tsx` con `motion-safe:animate-fade-up` para respetar la preferencia `prefers-reduced-motion` del sistema operativo.
+5. **Suscripción privada y mejora de UX en el mapa 3D:** Añadí la vista `SubscribeView.tsx` con validación Zod (`subscriptionSchema.ts`) y persistencia privada en `subscribers.json` (solo `POST`, sin listado público). Además, en `SolarSystemMap.tsx` eliminé `onPointerMissed={handleResetView}` para que fallar un clic en el espacio vacío no devolviera la cámara al inicio, y añadí una esfera invisible de colisión (*hitbox*) en `MoonBody.tsx` para poder seleccionar fácilmente todas las lunas pequeñas.

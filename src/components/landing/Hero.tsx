@@ -3,7 +3,7 @@ import { Button } from '../ui/Button';
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-slate-200 dark:border-slate-800/80">
+    <section className="relative overflow-hidden border-b-2 border-slate-300 dark:border-slate-800/80">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
         <div className="motion-safe:animate-fade-up flex flex-col items-start gap-6 lg:col-span-7">
           <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-brand-hover dark:border-brand-light/30 dark:bg-brand-light/10 dark:text-brand-light">
@@ -41,7 +41,7 @@ export function Hero() {
         </div>
 
         <div className="motion-safe:animate-fade-up lg:col-span-5">
-          <div className="overflow-hidden rounded-panel border border-slate-200 bg-surface-card shadow-xl dark:border-slate-800 dark:bg-space-card">
+          <div className="overflow-hidden rounded-panel border border-slate-300 bg-surface-card shadow-xl dark:border-slate-800 dark:bg-space-card">
             <div className="relative aspect-4/3 w-full overflow-hidden bg-space">
               <img
                 src="/Hello_World.jpg"

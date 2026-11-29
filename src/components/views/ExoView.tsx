@@ -83,7 +83,7 @@ export function ExoView() {
 
       <section
         aria-label="Cómo se descubren los exoplanetas"
-        className="border-t border-slate-200 pt-14 dark:border-slate-800"
+        className="border-t-2 border-slate-300 pt-14 dark:border-slate-800"
       >
         <div className="mb-10 max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
@@ -107,7 +107,7 @@ export function ExoView() {
             return (
               <article
                 key={method.number}
-                className="grid grid-cols-1 overflow-hidden rounded-panel border border-slate-200 bg-surface-card shadow-xs lg:grid-cols-12 dark:border-slate-800 dark:bg-space-card"
+                className="grid grid-cols-1 overflow-hidden rounded-panel border border-slate-300 bg-surface-card shadow-xs lg:grid-cols-12 dark:border-slate-800 dark:bg-space-card"
               >
                 <div
                   className={`relative flex min-h-64 items-center justify-center bg-space px-4 pt-12 pb-14 lg:col-span-5 ${
@@ -147,7 +147,7 @@ export function ExoView() {
                     </p>
                   </div>
 
-                  <dl className="mt-6 grid grid-cols-1 gap-3 border-t border-slate-200 pt-5 sm:grid-cols-2 dark:border-slate-800">
+                  <dl className="mt-6 grid grid-cols-1 gap-3 border-t border-slate-300 pt-5 sm:grid-cols-2 dark:border-slate-800">
                     <div className="rounded-lg bg-surface p-3 dark:bg-space/60">
                       <dt className="text-[11px] font-semibold uppercase tracking-wider text-brand-hover dark:text-brand-light">
                         Qué permite medir
