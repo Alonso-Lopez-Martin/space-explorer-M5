@@ -37,7 +37,7 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
           onClick={() => handleNavigate('home')}
           className="group flex cursor-pointer items-center gap-2.5 rounded-lg font-display text-lg font-bold tracking-tight text-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand"
         >
-          <span className="flex size-9 items-center justify-center rounded-lg bg-brand text-white dark:text-space">
+          <span className="flex size-9 items-center justify-center rounded-lg bg-brand text-brand-contrast">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -45,7 +45,7 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="size-5 transition-transform duration-500 group-hover:rotate-12"
+              className="size-5 motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:rotate-12"
               aria-hidden="true"
             >
               <circle cx="12" cy="12" r="4.5" fill="currentColor" fillOpacity="0.25" />
@@ -66,9 +66,9 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
                   onClick={() => handleNavigate(item.view)}
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
-                    'relative cursor-pointer rounded-lg px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand',
+                    'cursor-pointer rounded-lg px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand',
                     isActive
-                      ? 'bg-brand/15 text-brand after:absolute after:inset-x-3 after:bottom-0 after:h-0.5 after:rounded-full after:bg-brand'
+                      ? 'border border-brand/35 bg-surface-card text-brand'
                       : 'text-ink-muted hover:bg-surface-subtle hover:text-ink'
                   )}
                 >
@@ -125,7 +125,7 @@ export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: Navb
                     className={cn(
                       'w-full cursor-pointer rounded-lg px-3 py-2.5 text-left text-base font-medium',
                       isActive
-                        ? 'bg-brand/15 text-brand'
+                        ? 'border border-brand/35 bg-surface-subtle text-brand'
                         : 'text-ink hover:bg-surface-subtle'
                     )}
                   >

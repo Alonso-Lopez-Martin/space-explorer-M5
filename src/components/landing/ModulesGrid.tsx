@@ -15,7 +15,7 @@ const MODULES = [
     description:
       'Mapa interactivo 3D en tiempo real conectado a la API de NASA JPL Horizons. Explora planetas, órbitas y satélites.',
     image: '/Sistema_Solar.jpg',
-    alt: 'Sistema Solar',
+    alt: 'La Tierra vista desde el espacio para el Simulador del Sistema Solar',
     icon: Orbit,
   },
   {
@@ -26,7 +26,7 @@ const MODULES = [
     description:
       'Consulta el archivo astrofísico de la NASA para analizar telemetría, habitabilidad y clasificación de otros mundos.',
     image: '/Exoplanets.jpg',
-    alt: 'Arte conceptual de un exoplaneta.jpg',
+    alt: 'Galaxia espiral profunda para el Explorador de Exoplanetas',
     icon: Compass,
   },
   {

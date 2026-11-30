@@ -123,7 +123,7 @@ export function ExoView() {
                   <span className="absolute top-3 left-4 rounded-full bg-space/90 px-3 py-1 font-mono text-xs font-bold text-brand-light">
                     MÉTODO {method.number}
                   </span>
-                  <span className="absolute right-4 bottom-3 left-4 rounded-lg bg-space-card/90 px-3 py-1.5 text-center text-xs font-medium text-white">
+                  <span className="absolute right-4 bottom-3 left-4 rounded-lg bg-space-card/90 px-3 py-1.5 text-center text-xs font-medium text-starlight">
                     {method.stat}
                   </span>
                 </div>

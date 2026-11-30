@@ -23,16 +23,16 @@ export default function App() {
     localStorage.setItem('space-explorer:theme', isDark ? 'dark' : 'light');
   }, [isDark]);
 
-  const handleOpenSubscribe = () => {
-    setActiveView('subscribe');
+  const handleSelectView = (view: ActiveView) => {
+    setActiveView(view);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-surface font-sans text-ink transition-colors duration-300 dark:bg-space dark:text-starlight">
+    <div className="flex min-h-screen flex-col bg-surface font-sans text-ink transition-colors duration-300">
       <Navbar
         activeView={activeView}
-        onSelectView={setActiveView}
+        onSelectView={handleSelectView}
         isDark={isDark}
         onToggleTheme={() => setIsDark((prev) => !prev)}
       />
@@ -41,9 +41,9 @@ export default function App() {
         {activeView === 'home' && (
           <>
             <Hero />
-            <ModulesGrid onSelectView={setActiveView} />
+            <ModulesGrid onSelectView={handleSelectView} />
             <SpaceNewsSection />
-            <NewsletterSection onOpenSubscribe={handleOpenSubscribe} />
+            <NewsletterSection onOpenSubscribe={() => handleSelectView('subscribe')} />
           </>
         )}
 
