@@ -77,14 +77,14 @@ export function SubscribeView() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
       <header className="mb-8">
-        <span className="inline-flex items-center gap-2 rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-hover dark:bg-brand-light/15 dark:text-brand-light">
+        <span className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-surface-card px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand">
           <Bell className="size-3.5" aria-hidden="true" />
           Notificaciones de Space Explorer
         </span>
-        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
           Suscríbete a nuevos descubrimientos y actualizaciones
         </h1>
-        <p className="mt-2 text-sm leading-relaxed text-ink-muted sm:text-base dark:text-starlight-muted">
+        <p className="mt-2 text-sm leading-relaxed text-ink-muted sm:text-base">
           Recibe avisos gratuitos adaptados a tu perfil y ubicación cuando incorporemos nuevos
           módulos o se publiquen hallazgos relevantes sobre el universo.
         </p>
@@ -361,7 +361,7 @@ export function SubscribeView() {
         </fieldset>
 
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="flex items-center gap-1.5 text-xs text-ink-muted dark:text-starlight-muted">
+          <p className="flex items-center gap-1.5 text-xs text-ink-muted">
             <Lock className="size-3.5" aria-hidden="true" />
             Registro privado · Tus datos nunca se publican en la web
           </p>

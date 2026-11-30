@@ -1,0 +1,5201 @@
+﻿=== ESTRUCTURA ===
+.gitattributes
+.gitignore
+README.md
+db.json
+eslint.config.js
+index.html
+package-lock.json
+package.json
+public/Coronografos.jpg
+public/Earth.jpg
+public/Encelado.jpg
+public/Exploneta_Rojo.jpg
+public/Galaxy.jpg
+public/Guarderia_Estelar.jpg
+public/Hello_World.jpg
+public/Jupiter.jpg
+public/Jupiter_Callisto.jpg
+public/Jupiter_Europa.jpg
+public/Jupiter_Ganymede.jpg
+public/Jupiter_Io(B).jpg
+public/Lente_Gravitatoria.jpg
+public/Mars.jpg
+public/Mars_Deimos.jpg
+public/Mars_Phobos.jpg
+public/Neptune.jpg
+public/Pluto.jpg
+public/Pluto_Charon.jpg
+public/Saturn.jpg
+public/Saturn_Dione.jpg
+public/Saturn_Enceladus.jpg
+public/Saturn_Lapetus.jpg
+public/Saturn_Mimas.jpg
+public/Saturn_Rhea.jpg
+public/Saturn_Tethys.jpg
+public/Saturn_Titan.jpg
+public/Telescopio.jpg
+public/Tormentas_Jupiter.jpg
+public/Transito.jpg
+public/Uranus_Ariel.jpg
+public/Uranus_Miranda.jpg
+public/Uranus_Oberon.jpg
+public/Uranus_Titania.jpg
+public/Uranus_Umbriel.jpg
+public/Velocidad_Radial.jpg
+public/Venus.jpg
+src/App.tsx
+src/components/ExoplanetExplorer.tsx
+src/components/HomeMenu.tsx
+src/components/ModuleCard.tsx
+src/components/PlanetList.tsx
+src/components/PlanetSphere.tsx
+src/components/PlanetViewer.tsx
+src/components/RecentSearches.tsx
+src/components/SearchBar.tsx
+src/components/StatItem.tsx
+src/components/ViewShell.tsx
+src/components/citizen/CitizenSciencePortal.tsx
+src/components/citizen/CorruptedObservationCard.tsx
+src/components/citizen/FormField.tsx
+src/components/citizen/ImageDropzone.tsx
+src/components/citizen/ObservationCard.tsx
+src/components/citizen/ObservationForm.tsx
+src/components/citizen/ObservationGallery.tsx
+src/components/citizen/ObservationLightbox.tsx
+src/components/landing/Footer.tsx
+src/components/landing/Hero.tsx
+src/components/landing/ModulesGrid.tsx
+src/components/landing/Navbar.tsx
+src/components/landing/NewsletterSection.tsx
+src/components/landing/SpaceNewsSection.tsx
+src/components/solar/BodyInfoPanel.tsx
+src/components/solar/BodyLabel.tsx
+src/components/solar/BodySelector.tsx
+src/components/solar/CameraController.tsx
+src/components/solar/MoonBody.tsx
+src/components/solar/OrbitPath.tsx
+src/components/solar/PlanetBody.tsx
+src/components/solar/SolarLoadingOverlay.tsx
+src/components/solar/SolarSystemMap.tsx
+src/components/solar/Sun.tsx
+src/components/solar/hoverCursor.ts
+src/components/ui/Button.tsx
+src/components/views/CitizenView.tsx
+src/components/views/ExoView.tsx
+src/components/views/SolarView.tsx
+src/components/views/SubscribeView.tsx
+src/data/solarSystem.ts
+src/hooks/useFetch.ts
+src/hooks/useFocusTarget.ts
+src/hooks/useJplPositions.ts
+src/hooks/useLocalStorage.ts
+src/hooks/useNasaApi.ts
+src/index.css
+src/main.tsx
+src/schemas/observationSchema.test.ts
+src/schemas/observationSchema.ts
+src/schemas/subscriptionSchema.ts
+src/services/observationsService.ts
+src/services/subscribersService.ts
+src/utils/astro-calc.ts
+src/utils/cn.ts
+src/utils/jpl.ts
+subscribers.json
+tsconfig.app.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+
+=== GIT LOG ===
+commit dfb5d4551ccefda8439e20e98cf1eded01a07d62
+Author: SunDrake153 <alonsomail05@gmail.com>
+Date:   2026-11-29 21:53:35 +0100
+
+    Correccion_Modo_Claro
+
+ src/components/landing/ModulesGrid.tsx      | 2 +-
+ src/components/landing/SpaceNewsSection.tsx | 6 +++---
+ 2 files changed, 4 insertions(+), 4 deletions(-)
+
+commit ae7f60f419afa294268fcb88317546c04a242e5f
+Author: SunDrake153 <alonsomail05@gmail.com>
+Date:   2026-11-29 21:49:45 +0100
+
+    README.md
+
+ README.md                         | 88 +++++++++++++++++++++------------------
+ src/components/landing/Footer.tsx |  2 +-
+ src/components/landing/Hero.tsx   |  4 +-
+ src/components/landing/Navbar.tsx | 10 +----
+ src/components/views/ExoView.tsx  |  6 +--
+ src/index.css                     | 75 +++++++++++++++++++++++----------
+ 6 files changed, 108 insertions(+), 77 deletions(-)
+
+commit 6bbe9f1f92ec7a7da859cc4cde00f8c713b402ef
+Author: SunDrake153 <alonsomail05@gmail.com>
+Date:   2026-11-29 21:13:22 +0100
+
+    Correcion_Imagenes
+
+ src/components/views/ExoView.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit aa78a2b7e1e7efdead6ea8727be9dbc562d35df4
+Author: SunDrake153 <alonsomail05@gmail.com>
+Date:   2026-11-29 21:10:34 +0100
+
+    Inicial
+
+ index.html                                   |   11 +-
+ package-lock.json                            |  537 ++++++-
+ package.json                                 |    6 +
+ public/Coronografos.jpg                      |  Bin 0 -> 550032 bytes
+ public/Encelado.jpg                          |  Bin 0 -> 436355 bytes
+ public/Exploneta_Rojo.jpg                    |  Bin 0 -> 45376 bytes
+ public/Guarderia_Estelar.jpg                 |  Bin 0 -> 147508 bytes
+ public/Lente_Gravitatoria.jpg                |  Bin 0 -> 43651 bytes
+ public/Tormentas_Jupiter.jpg                 |  Bin 0 -> 304050 bytes
+ public/Transito.jpg                          |  Bin 0 -> 369505 bytes
+ public/Velocidad_Radial.jpg                  |  Bin 0 -> 347527 bytes
+ src/App.tsx                                  |   85 +-
+ src/components/landing/Footer.tsx            |   17 +
+ src/components/landing/Hero.tsx              |   65 +
+ src/components/landing/ModulesGrid.tsx       |  108 ++
+ src/components/landing/Navbar.tsx            |  135 ++
+ src/components/landing/NewsletterSection.tsx |   36 +
+ src/components/landing/SpaceNewsSection.tsx  |   99 ++
+ src/components/solar/MoonBody.tsx            |   33 +-
+ src/components/solar/SolarSystemMap.tsx      |    6 +-
+ src/components/ui/Button.tsx                 |   40 +
+ src/components/views/CitizenView.tsx         |   67 +
+ src/components/views/ExoView.tsx             |  192 +++
+ src/components/views/SolarView.tsx           |   22 +
+ src/components/views/SubscribeView.tsx       |  413 ++++++
+ src/index.css                                | 1950 +++++++++++++-------------
+ src/schemas/subscriptionSchema.ts            |  140 ++
+ src/services/subscribersService.ts           |   17 +
+ src/utils/cn.ts                              |    9 +-
+ subscribers.json                             |   40 +
+ vite.config.ts                               |   60 +-
+ 31 files changed, 2974 insertions(+), 1114 deletions(-)
+
+commit 51ef38509b139402845b61dddf434e9a2946318e
+Author: SunDrake153 <alonsomail05@gmail.com>
+Date:   2026-11-28 12:29:26 +0100
+
+    Initial commit
+
+ .gitattributes                                     |    2 +
+ .gitignore                                         |   24 +
+ README.md                                          |   61 +
+ db.json                                            |   70 +
+ eslint.config.js                                   |   22 +
+ index.html                                         |   13 +
+ package-lock.json                                  | 4272 ++++++++++++++++++++
+ package.json                                       |   41 +
+ public/Earth.jpg                                   |  Bin 0 -> 1398329 bytes
+ public/Galaxy.jpg                                  |  Bin 0 -> 64440402 bytes
+ public/Hello_World.jpg                             |  Bin 0 -> 6737357 bytes
+ public/Jupiter.jpg                                 |  Bin 0 -> 225878 bytes
+ public/Jupiter_Callisto.jpg                        |  Bin 0 -> 783405 bytes
+ public/Jupiter_Europa.jpg                          |  Bin 0 -> 610862 bytes
+ public/Jupiter_Ganymede.jpg                        |  Bin 0 -> 710923 bytes
+ public/Jupiter_Io(B).jpg                           |  Bin 0 -> 648170 bytes
+ public/Mars.jpg                                    |  Bin 0 -> 972896 bytes
+ public/Mars_Deimos.jpg                             |  Bin 0 -> 480429 bytes
+ public/Mars_Phobos.jpg                             |  Bin 0 -> 601584 bytes
+ public/Neptune.jpg                                 |  Bin 0 -> 210528 bytes
+ public/Pluto.jpg                                   |  Bin 0 -> 351885 bytes
+ public/Pluto_Charon.jpg                            |  Bin 0 -> 265536 bytes
+ public/Saturn.jpg                                  |  Bin 0 -> 275735 bytes
+ public/Saturn_Dione.jpg                            |  Bin 0 -> 574654 bytes
+ public/Saturn_Enceladus.jpg                        |  Bin 0 -> 472211 bytes
+ public/Saturn_Lapetus.jpg                          |  Bin 0 -> 384551 bytes
+ public/Saturn_Mimas.jpg                            |  Bin 0 -> 513028 bytes
+ public/Saturn_Rhea.jpg                             |  Bin 0 -> 458149 bytes
+ public/Saturn_Tethys.jpg                           |  Bin 0 -> 597139 bytes
+ public/Saturn_Titan.jpg                            |  Bin 0 -> 49233 bytes
+ public/Telescopio.jpg                              |  Bin 0 -> 44067 bytes
+ public/Uranus_Ariel.jpg                            |  Bin 0 -> 254331 bytes
+ public/Uranus_Miranda.jpg                          |  Bin 0 -> 321268 bytes
+ public/Uranus_Oberon.jpg                           |  Bin 0 -> 254331 bytes
+ public/Uranus_Titania.jpg                          |  Bin 0 -> 284122 bytes
+ public/Uranus_Umbriel.jpg                          |  Bin 0 -> 216661 bytes
+ public/Venus.jpg                                   |  Bin 0 -> 1166974 bytes
+ src/App.tsx                                        |   40 +
+ src/components/ExoplanetExplorer.tsx               |   77 +
+ src/components/HomeMenu.tsx                        |   76 +
+ src/components/ModuleCard.tsx                      |   26 +
+ src/components/PlanetList.tsx                      |   33 +
+ src/components/PlanetSphere.tsx                    |   12 +
+ src/components/PlanetViewer.tsx                    |   44 +
+ src/components/RecentSearches.tsx                  |   39 +
+ src/components/SearchBar.tsx                       |   53 +
+ src/components/StatItem.tsx                        |   14 +
+ src/components/ViewShell.tsx                       |   21 +
+ src/components/citizen/CitizenSciencePortal.tsx    |   13 +
+ .../citizen/CorruptedObservationCard.tsx           |   80 +
+ src/components/citizen/FormField.tsx               |   24 +
+ src/components/citizen/ImageDropzone.tsx           |  119 +
+ src/components/citizen/ObservationCard.tsx         |  131 +
+ src/components/citizen/ObservationForm.tsx         |  372 ++
+ src/components/citizen/ObservationGallery.tsx      |  262 ++
+ src/components/citizen/ObservationLightbox.tsx     |   93 +
+ src/components/solar/BodyInfoPanel.tsx             |   64 +
+ src/components/solar/BodyLabel.tsx                 |   59 +
+ src/components/solar/BodySelector.tsx              |   40 +
+ src/components/solar/CameraController.tsx          |   74 +
+ src/components/solar/MoonBody.tsx                  |   55 +
+ src/components/solar/OrbitPath.tsx                 |   22 +
+ src/components/solar/PlanetBody.tsx                |   72 +
+ src/components/solar/SolarLoadingOverlay.tsx       |    9 +
+ src/components/solar/SolarSystemMap.tsx            |   84 +
+ src/components/solar/Sun.tsx                       |   17 +
+ src/components/solar/hoverCursor.ts                |   13 +
+ src/data/solarSystem.ts                            |  105 +
+ src/hooks/useFetch.ts                              |   67 +
+ src/hooks/useFocusTarget.ts                        |   44 +
+ src/hooks/useJplPositions.ts                       |   73 +
+ src/hooks/useLocalStorage.ts                       |   58 +
+ src/hooks/useNasaApi.ts                            |   85 +
+ src/index.css                                      | 1151 ++++++
+ src/main.tsx                                       |   26 +
+ src/schemas/observationSchema.test.ts              |   94 +
+ src/schemas/observationSchema.ts                   |  210 +
+ src/services/observationsService.ts                |   92 +
+ src/utils/astro-calc.ts                            |  199 +
+ src/utils/cn.ts                                    |    5 +
+ src/utils/jpl.ts                                   |   54 +
+ tsconfig.app.json                                  |   25 +
+ tsconfig.json                                      |    7 +
+ tsconfig.node.json                                 |   22 +
+ vite.config.ts                                     |   99 +
+ 85 files changed, 8959 insertions(+)
+
+=== ARCHIVOS ===
+
+--- FILE: README.md ---
+# Space Explorer Â· Plataforma Abierta de ExploraciÃ³n Espacial
+
+MisiÃ³n M5 Â· Pixel Perfect (Tailwind CSS v4 Â· DiseÃ±o Responsive Â· Modo Oscuro Â· `@theme`) â€” Web Development I.
+
+## CÃ³mo probarlo
+Para arrancar este proyecto necesitas tener Node.js instalado. Abre la terminal en la carpeta del proyecto y ejecuta:
+1. `npm install` (para instalar las dependencias, incluyendo `tailwindcss`, `@tailwindcss/vite`, `clsx` y `tailwind-merge`).
+2. `npm run dev` (para levantar el servidor de desarrollo de Vite).
+3. `npm run build` (para comprobar que la compilaciÃ³n de TypeScript y Tailwind CSS v4 termina sin errores).
+
+Abre el enlace de `localhost` en tu navegador. Desde la pÃ¡gina principal de **Space Explorer** puedes alternar entre **modo claro y modo oscuro** con el botÃ³n del Sol/Luna, comprobar el diseÃ±o **mobile-first** en DevTools (**360px**, **768px** y **1280px**), leer las noticias de descubrimientos espaciales, acceder a la **pÃ¡gina de suscripciÃ³n privada** y navegar a los tres mÃ³dulos interactivos: **Sistema Solar 3D**, **Buscador de Exoplanetas** (con guÃ­a divulgativa de detecciÃ³n) y **Red de AstrofotografÃ­a Ciudadana**.
+
+*Nota importante:* El proyecto debe ejecutarse con `npm run dev` porque `vite.config.ts` incluye el proxy para la API de la NASA y dos middlewares locales: `/api/observations` (guarda y filtra `db.json`) y `/api/subscribers` (guarda las suscripciones de forma privada en `subscribers.json` aceptando Ãºnicamente `POST`).
+
+## Estructura del proyecto
+
+```
+src/
+â”œâ”€â”€ main.tsx                     # QueryClientProvider de TanStack Query v5
+â”œâ”€â”€ index.css                    # ConfiguraciÃ³n CSS-first de Tailwind v4 (@import, @theme, @custom-variant dark, Bonus @keyframes)
+â”œâ”€â”€ App.tsx                      # NavegaciÃ³n entre vistas (home / solar / exo / citizen / subscribe) y estado del tema claro/oscuro
+â”œâ”€â”€ utils/
+â”‚   â”œâ”€â”€ cn.ts                    # Helper clsx + tailwind-merge para combinar clases sin conflictos
+â”‚   â””â”€â”€ astro-calc.ts Â· jpl.ts
+â”œâ”€â”€ schemas/
+â”‚   â”œâ”€â”€ observationSchema.ts     # Esquema Zod de astrofotografÃ­a ciudadana (M4)
+â”‚   â””â”€â”€ subscriptionSchema.ts    # Esquema Zod del formulario privado de suscripciÃ³n
+â”œâ”€â”€ services/
+â”‚   â”œâ”€â”€ observationsService.ts   # Peticiones HTTP a /api/observations
+â”‚   â””â”€â”€ subscribersService.ts    # PeticiÃ³n POST a /api/subscribers
+â””â”€â”€ components/
+â”œâ”€â”€ ui/
+â”‚   â””â”€â”€ Button.tsx           # BotÃ³n reutilizable con variantes (primary / secondary / ghost) y cn()
+â”œâ”€â”€ landing/                 # Secciones de la pÃ¡gina principal estilo editorial NASA
+â”‚   â”œâ”€â”€ Navbar.tsx           # Barra fija con Flexbox, menÃº mÃ³vil hamburguesa y botÃ³n Sol/Luna
+â”‚   â”œâ”€â”€ Hero.tsx             # Cabecera principal con Grid 12 cols y Bonus motion-safe:animate-fade-up
+â”‚   â”œâ”€â”€ ModulesGrid.tsx      # CuadrÃ­cula responsive (1/2/3 cols) con acceso a los 3 mÃ³dulos
+â”‚   â”œâ”€â”€ SpaceNewsSection.tsx # Noticias de descubrimientos (Lunas, Exoplanetas, Espacio Profundo, Planetas)
+â”‚   â”œâ”€â”€ NewsletterSection.tsx# Bloque compacto de llamada a la acciÃ³n hacia la suscripciÃ³n
+â”‚   â””â”€â”€ Footer.tsx           # Pie de pÃ¡gina responsive
+â”œâ”€â”€ views/                   # Vistas completas integradas en el sistema de diseÃ±o
+â”‚   â”œâ”€â”€ SolarView.tsx        # Protagonismo total para el mapa 3D del Sistema Solar
+â”‚   â”œâ”€â”€ ExoView.tsx          # Buscador de exoplanetas + guÃ­a divulgativa con 4 mÃ©todos de detecciÃ³n
+â”‚   â”œâ”€â”€ CitizenView.tsx      # IntroducciÃ³n a la ciencia ciudadana + formulario y galerÃ­a
+â”‚   â””â”€â”€ SubscribeView.tsx    # Formulario privado de suscripciÃ³n con RHF + Zod + useMutation
+â”œâ”€â”€ solar/                   # Simulador 3D del Sistema Solar (React Three Fiber + JPL Horizons)
+â””â”€â”€ citizen/                 # Componentes del portal de Ciencia Ciudadana (M4)
+```
+
+## Uso de IA
+UsÃ© Gemini como consultor tÃ©cnico para migrar los estilos a Tailwind CSS v4 (configuraciÃ³n CSS-first con `@theme` y `@custom-variant dark`), estructurar los layouts responsive con Flexbox y Grid, y depurar conflictos visuales entre las clases nuevas y los mÃ³dulos heredados de misiones anteriores.
+Ejemplo de prompt real: *"Â¿CÃ³mo registro una animaciÃ³n de entrada con `@keyframes` dentro de `@theme` en Tailwind v4 para usarla como `motion-safe:animate-fade-up`?"* o *"Al migrar a Tailwind v4 los exoplanetas giran como una aguja de reloj y en modo claro las tarjetas blancas se funden con el fondo, Â¿cÃ³mo lo corrijo desde los tokens de `@theme`?"*.
+VerifiquÃ© cada cambio probando todas las vistas en modo claro y oscuro, redimensionando el navegador a **360px**, **768px** y **1280px**, recorriendo la interfaz con teclado (`Tab`) para comprobar el anillo `focus-visible:ring-2` y probando el envÃ­o real del formulario de suscripciÃ³n en `subscribers.json`.
+EscribÃ­ a mano / decidÃ­ yo mismo: Descartar la propuesta inicial de planes de pago y de una secciÃ³n aislada sobre una misiÃ³n concreta porque rompÃ­an la coherencia del proyecto; basar la direcciÃ³n visual en las pÃ¡ginas oficiales de la NASA (`nasa.gov/es/`, `science.nasa.gov/solar-system/`, `science.nasa.gov/exoplanets/` y `ciencia.nasa.gov`); aÃ±adir la guÃ­a divulgativa sobre cÃ³mo se descubren exoplanetas con mis propias infografÃ­as; diseÃ±ar la pÃ¡gina de suscripciÃ³n privada con datos Ãºtiles de perfil astronÃ³mico; y afinar el contraste del modo claro y la proximidad visual del bloque de suscripciÃ³n.
+
+## Sistema de diseÃ±o y accesibilidad (Tailwind CSS v4)
+Toda la configuraciÃ³n vive en `src/index.css` sin `tailwind.config.js`, usando `@import "tailwindcss";` y un bloque `@theme` con tokens semÃ¡nticos propios (`--color-brand`, `--color-surface`, `--color-surface-card`, `--color-space`, `--color-space-card`, `--font-display`, `--radius-panel`).
+El modo oscuro se controla manualmente mediante `@custom-variant dark (&:where(.dark, .dark *));` alternando la clase `.dark` en `<html>` y guardando la preferencia en `localStorage`. En accesibilidad visual se ha auditado el contraste en ambos temas (cumpliendo WCAG AA â‰¥ 4.5:1), se mantienen objetivos tÃ¡ctiles mÃ­nimos de 44Ã—44 px (`size-11` / `min-h-11`), foco visible por teclado (`focus-visible:ring-2`), `aria-label` en botones de icono y animaciones condicionadas con `motion-safe:`.
+
+## Autopsia
+A lo largo de la misiÃ³n he tomado varias decisiones clave y corregido problemas reales que surgieron al integrar Tailwind v4 en el proyecto:
+
+1. **DirecciÃ³n visual coherente en lugar de una plantilla genÃ©rica:** La primera versiÃ³n incluÃ­a tarjetas de planes de pago y una secciÃ³n sobre una misiÃ³n espacial concreta que no encajaban con el propÃ³sito de ciencia abierta de Space Explorer. Lo descartÃ© y rediseÃ±Ã© la pÃ¡gina principal alrededor de la exploraciÃ³n espacial (Hero, los 3 mÃ³dulos interactivos con sus imÃ¡genes originales, actualidad de descubrimientos y acceso a suscripciÃ³n), asegurando que en cada subpÃ¡gina (`SolarView`, `ExoView` y `CitizenView`) la herramienta interactiva sea siempre el foco principal.
+2. **ColisiÃ³n de `@keyframes spin` y convivencia con los mÃ³dulos previos:** Al migrar a Tailwind v4, su utilidad interna `@keyframes spin` sobrescribiÃ³ la animaciÃ³n de rotaciÃ³n de los exoplanetas haciendo que girasen como un reloj. Lo corregÃ­ renombrÃ¡ndola a `@keyframes planet-rotate` y encapsulando los estilos de los mÃ³dulos de M2/M3/M4 dentro de `@layer components` conectados a las variables de `@theme`.
+3. **Contraste en modo claro y Leyes de Gestalt:** Inicialmente el fondo claro (`#f8fafc`) era casi idÃ©ntico a las tarjetas (`#ffffff`) y las lÃ­neas divisorias (`border-slate-200`) apenas se distinguÃ­an. Ajustando Ãºnicamente los tokens de `@theme` (`--color-surface: #e6edf5`, `--color-ink-muted: #334155`, `--color-brand: #0369a1`) y subiendo las divisorias a `border-slate-300`, el modo claro ganÃ³ jerarquÃ­a sin alterar el modo oscuro. TambiÃ©n compactÃ© `NewsletterSection.tsx` aplicando la Ley de Proximidad de Gestalt y cambiÃ© `object-cover` por `object-contain` en `ExoView.tsx` para que las infografÃ­as cientÃ­ficas no se recortasen.
+4. **Bonus de animaciÃ³n en `@theme`:** RegistrÃ© `--animate-fade-up` junto con `@keyframes fade-up` dentro del bloque `@theme` de `src/index.css` y lo apliquÃ© en `Hero.tsx` con `motion-safe:animate-fade-up` para respetar la preferencia `prefers-reduced-motion` del sistema operativo.
+5. **SuscripciÃ³n privada y mejora de UX en el mapa 3D:** AÃ±adÃ­ la vista `SubscribeView.tsx` con validaciÃ³n Zod (`subscriptionSchema.ts`) y persistencia privada en `subscribers.json` (solo `POST`, sin listado pÃºblico). AdemÃ¡s, en `SolarSystemMap.tsx` eliminÃ© `onPointerMissed={handleResetView}` para que fallar un clic en el espacio vacÃ­o no devolviera la cÃ¡mara al inicio, y aÃ±adÃ­ una esfera invisible de colisiÃ³n (*hitbox*) en `MoonBody.tsx` para poder seleccionar fÃ¡cilmente todas las lunas pequeÃ±as.
+6. **Refinamiento tras la revisiÃ³n de rÃºbrica (unificaciÃ³n de tokens, FOUC y fluidez en 360px):**
+   - AÃ±adÃ­ un script inline en `index.html` para aplicar la clase `.dark` antes de que monte React y eliminar el destello de tema claro al recargar en modo oscuro.
+   - RefactoricÃ© `src/index.css` con variables CSS dinÃ¡micas (`:root` / `.dark`) expuestas en `@theme inline` (`--color-border`, `--color-border-strong`, `--color-surface-subtle`), eliminando la duplicaciÃ³n `.dark .clase` en los mÃ³dulos heredados y aplicando `--spacing-section` (`py-section`) en todas las secciones de la landing.
+   - Hice fluidos los paneles del mapa 3D (`.solar-map-container` con `clamp()`, `.body-info-panel` adaptable en mÃ³vil y `.body-selector` centrado sin `translateX(-50%)`), pasÃ© las tarjetas de `ModulesGrid.tsx` a `<article>` semÃ¡ntico con botÃ³n accesible estirado, y aÃ±adÃ­ la textura de marca `.bg-starfield` con arcos orbitales en el `Hero`.
+
+--- FILE: index.html ---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Explorer Â· ExploraciÃ³n Espacial</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('space-explorer:theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+--- FILE: package.json ---
+{
+  "name": "exoplanet-explorer-react",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.2",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-query": "^5.105.3",
+    "@tanstack/react-query-devtools": "^5.105.3",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.91.0",
+    "tailwind-merge": "^3.7.1",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "eslint": "^10.13.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.7",
+    "globals": "^17.13.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript": "~5.6.2",
+    "typescript-eslint": "^8.72.0",
+    "vite": "^8.3.5",
+    "vitest": "^5.1.0"
+  }
+}
+
+--- FILE: src/App.tsx ---
+import { useEffect, useState } from 'react';
+import { Navbar } from './components/landing/Navbar';
+import { Hero } from './components/landing/Hero';
+import { ModulesGrid, type ActiveView } from './components/landing/ModulesGrid';
+import { SpaceNewsSection } from './components/landing/SpaceNewsSection';
+import { NewsletterSection } from './components/landing/NewsletterSection';
+import { Footer } from './components/landing/Footer';
+import { SolarView } from './components/views/SolarView';
+import { ExoView } from './components/views/ExoView';
+import { CitizenView } from './components/views/CitizenView';
+import { SubscribeView } from './components/views/SubscribeView';
+
+export default function App() {
+  const [activeView, setActiveView] = useState<ActiveView>('home');
+  const [isDark, setIsDark] = useState<boolean>(() => {
+    const saved = localStorage.getItem('space-explorer:theme');
+    if (saved) return saved === 'dark';
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', isDark);
+    localStorage.setItem('space-explorer:theme', isDark ? 'dark' : 'light');
+  }, [isDark]);
+
+  const handleOpenSubscribe = () => {
+    setActiveView('subscribe');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <div className="flex min-h-screen flex-col bg-surface font-sans text-ink transition-colors duration-300 dark:bg-space dark:text-starlight">
+      <Navbar
+        activeView={activeView}
+        onSelectView={setActiveView}
+        isDark={isDark}
+        onToggleTheme={() => setIsDark((prev) => !prev)}
+      />
+
+      <main className="flex-1">
+        {activeView === 'home' && (
+          <>
+            <Hero />
+            <ModulesGrid onSelectView={setActiveView} />
+            <SpaceNewsSection />
+            <NewsletterSection onOpenSubscribe={handleOpenSubscribe} />
+          </>
+        )}
+
+        {activeView === 'solar' && <SolarView />}
+        {activeView === 'exo' && <ExoView />}
+        {activeView === 'citizen' && <CitizenView />}
+        {activeView === 'subscribe' && <SubscribeView />}
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
+
+--- FILE: src/components/ExoplanetExplorer.tsx ---
+import { useState } from 'react';
+import { SearchBar } from './SearchBar';
+import { PlanetList } from './PlanetList';
+import { PlanetViewer } from './PlanetViewer';
+import { RecentSearches } from './RecentSearches';
+import { useNasaApi } from '../hooks/useNasaApi';
+import { useLocalStorage } from '../hooks/useLocalStorage';
+import { selectDisplayPlanet } from '../utils/astro-calc';
+
+const MAX_HISTORY = 6;
+const EMPTY_HISTORY: string[] = [];
+
+// Helper puro fuera del componente para actualizar el historial sin mutar ni duplicar entradas.
+function prependUniqueQuery(history: string[], query: string): string[] {
+  const canonical = query.toLowerCase();
+  const rest = history.filter((item) => item.toLowerCase() !== canonical);
+  return [query, ...rest].slice(0, MAX_HISTORY);
+}
+
+// Vista del explorador: guarda Ãºnicamente strings ligeros (el borrador del input,
+// la consulta confirmada y el nombre del planeta seleccionado) y deriva `displayPlanet`
+// en cada render a partir de `data`.
+export function ExoplanetExplorer() {
+  const [searchQuery, setSearchQuery] = useLocalStorage<string>('space-explorer:last-query', '');
+  const [history, setHistory] = useLocalStorage<string[]>('space-explorer:history', EMPTY_HISTORY);
+  const [draftQuery, setDraftQuery] = useState<string>(searchQuery);
+  const [selectedName, setSelectedName] = useState<string | null>(null);
+
+  const { data, loading, error, reload } = useNasaApi(searchQuery);
+
+  const displayPlanet = selectDisplayPlanet(data, selectedName, searchQuery);
+
+  const handleSearch = (query: string) => {
+    setDraftQuery(query);
+    setSelectedName(null);
+    if (query.toLowerCase() === searchQuery.toLowerCase()) {
+      reload();
+    } else {
+      setSearchQuery(query);
+    }
+    setHistory((prev) => prependUniqueQuery(prev, query));
+  };
+
+  const isNotFound: boolean = searchQuery !== '' && !loading && !error && data.length === 0;
+
+  return (
+    <>
+      <SearchBar
+        value={draftQuery}
+        onChange={setDraftQuery}
+        onSearch={handleSearch}
+        loading={loading}
+      />
+
+      <RecentSearches
+        history={history}
+        currentQuery={searchQuery}
+        onSelectQuery={handleSearch}
+        onClear={() => setHistory(EMPTY_HISTORY)}
+      />
+
+      {error && <p className="estado-mensaje error-box">âš  {error}</p>}
+      {isNotFound && <p className="estado-mensaje error-box">âš  No se encontraron resultados para "{searchQuery}".</p>}
+
+      <PlanetList
+        planets={data}
+        selectedPlanet={displayPlanet}
+        onSelect={(planet) => setSelectedName(planet.pl_name)}
+      />
+
+      <PlanetViewer
+        planet={displayPlanet}
+        totalMatches={data.length}
+      />
+    </>
+  );
+}
+
+--- FILE: src/components/HomeMenu.tsx ---
+import { Compass, Orbit, Camera} from 'lucide-react';
+import type { ReactNode } from 'react';
+import { ModuleCard } from './ModuleCard';
+
+export type ActiveView = 'solar' | 'exo' | 'citizen';
+
+const MODULES: {
+  view: ActiveView;
+  icon: ReactNode;
+  imageUrl: string;
+  title: string;
+  description: string;
+  cta: string;
+}[] = [
+  {
+    view: 'solar',
+    icon: <Orbit size={24} strokeWidth={1.8} />,
+    // ðŸ‘‡ FOTO DEL BOTÃ“N 1 (Simulador del Sistema Solar)
+    imageUrl: '/Hello_World.jpg',
+    title: 'Simulador del Sistema Solar',
+    description:
+      'Mapa interactivo 3D en tiempo real conectado a la API de NASA JPL Horizons. Explora planetas, Ã³rbitas y satÃ©lites.',
+    cta: 'Iniciar SimulaciÃ³n â†’',
+  },
+  {
+    view: 'exo',
+    icon: <Compass size={24} strokeWidth={1.8} />,
+    // ðŸ‘‡ FOTO DEL BOTÃ“N 2 (Explorador de Exoplanetas)
+    imageUrl: '/Galaxy.jpg',
+    title: 'Explorador de Exoplanetas',
+    description:
+      'Consulta el archivo astrofÃ­sico de la NASA para analizar telemetrÃ­a, habitabilidad y clasificaciÃ³n de otros mundos.',
+    cta: 'Abrir Buscador â†’',
+  },
+  {
+    view: 'citizen',
+    icon: <Camera size={24} strokeWidth={1.8} />,
+    // ðŸ‘‡ EDITA ESTA LÃNEA PARA PONER LA FOTO DE LA NUEVA OPCIÃ“N (pon tu archivo en /public y escribe '/tu-foto.jpg')
+    imageUrl: '/Telescopio.jpg',
+    title: 'Red de AstrofotografÃ­a Ciudadana',
+    description:
+      'EnvÃ­a tus capturas de eventos astronÃ³micos validadas con Zod y explora la galerÃ­a de la comunidad sincronizada con TanStack Query.',
+    cta: 'Subir y Explorar Fotos â†’',
+  },
+];
+
+interface HomeMenuProps {
+  onSelect: (view: ActiveView) => void;
+}
+
+export function HomeMenu({ onSelect }: HomeMenuProps) {
+  return (
+    <div className="home-container">
+      <div className="home-header">
+        <h1>Space Explorer</h1>
+        <p className="subtitle">
+          Selecciona un mÃ³dulo de navegaciÃ³n para comenzar la misiÃ³n de exploraciÃ³n astrofÃ­sica
+        </p>
+      </div>
+
+      <div className="cards-grid">
+        {MODULES.map(({ view, icon, imageUrl, title, description, cta }) => (
+          <ModuleCard
+            key={view}
+            icon={icon}
+            imageUrl={imageUrl}
+            title={title}
+            description={description}
+            cta={cta}
+            onSelect={() => onSelect(view)}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+--- FILE: src/components/ModuleCard.tsx ---
+import type { ReactNode } from 'react';
+
+export interface ModuleCardProps {
+  icon: ReactNode;
+  imageUrl: string;
+  title: string;
+  description: string;
+  cta: string;
+  onSelect: () => void;
+}
+
+export function ModuleCard({ icon, imageUrl, title, description, cta, onSelect }: ModuleCardProps) {
+  return (
+    <button type="button" className="module-card" onClick={onSelect}>
+      <div className="module-card-media">
+        <img src={imageUrl} alt={title} className="module-card-img" />
+        <div className="card-icon-badge">{icon}</div>
+      </div>
+      <div className="module-card-content">
+        <h2>{title}</h2>
+        <p>{description}</p>
+        <span className="card-cta">{cta}</span>
+      </div>
+    </button>
+  );
+}
+
+--- FILE: src/components/PlanetList.tsx ---
+import type { Exoplanet } from '../utils/astro-calc';
+import { cn } from '../utils/cn';
+
+interface PlanetListProps {
+  planets: Exoplanet[];
+  selectedPlanet: Exoplanet | null;
+  onSelect: (planet: Exoplanet) => void;
+}
+
+export function PlanetList({ planets, selectedPlanet, onSelect }: PlanetListProps) {
+  if (planets.length <= 1) return null;
+
+  return (
+    <div className="matches-container">
+      <span className="matches-label">Encontrados en este sector:</span>
+      {planets.map((planet) => {
+        // Se calcula una sola vez por botÃ³n y se reutiliza en aria y en la clase con `cn`.
+        const isActive = selectedPlanet?.pl_name === planet.pl_name;
+        return (
+          <button
+            type="button"
+            key={planet.pl_name}
+            aria-pressed={isActive}
+            className={cn('match-btn', isActive && 'active')}
+            onClick={() => onSelect(planet)}
+          >
+            {planet.pl_name}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+--- FILE: src/components/PlanetSphere.tsx ---
+export function PlanetSphere({ sizePx, textureUrl }: { sizePx: number, textureUrl: string }) {
+  return (
+    <div
+      className="planet-sphere"
+      style={{
+        width: `${sizePx}px`,
+        height: `${sizePx}px`,
+        backgroundImage: `url('${textureUrl}')`,
+      }}
+    />
+  );
+}
+
+--- FILE: src/components/PlanetViewer.tsx ---
+import { StatItem } from './StatItem';
+import { PlanetSphere } from './PlanetSphere';
+import { calculateMetrics } from '../utils/astro-calc';
+import type { Exoplanet } from '../utils/astro-calc';
+
+interface PlanetViewerProps {
+  planet: Exoplanet | null;
+  totalMatches: number;
+}
+
+// Componente puramente presentacional: toda la conversiÃ³n de unidades, redondeos
+// y cÃ¡lculo de tamaÃ±o viven en calculateMetrics (astro-calc.ts).
+export function PlanetViewer({ planet, totalMatches }: PlanetViewerProps) {
+  if (!planet) {
+    return (
+      <div className="viewer-container">
+        <div id="planet-display">
+          <p className="viewer-placeholder">Inicia una bÃºsqueda para visualizar telemetrÃ­a.</p>
+        </div>
+      </div>
+    );
+  }
+
+  const metrics = calculateMetrics(planet);
+
+  return (
+    <div className="viewer-container">
+      <div id="planet-display">
+        <PlanetSphere sizePx={metrics.sizePx} textureUrl={metrics.textura} />
+      </div>
+      <div className="data-corner">
+        <div className="metadata-stats">
+          Resultados en este sector: {totalMatches}.
+        </div>
+        <h3>{planet.pl_name}</h3>
+        <ul className="data-grid">
+          {metrics.stats.map((item) => (
+            <StatItem key={item.label} label={item.label} value={item.value} unit={item.unit} />
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+--- FILE: src/components/RecentSearches.tsx ---
+import { cn } from '../utils/cn';
+
+interface RecentSearchesProps {
+  history: string[];
+  currentQuery: string;
+  onSelectQuery: (query: string) => void;
+  onClear: () => void;
+}
+
+// Barra de bÃºsquedas recientes persistida en localStorage.
+// Usamos `item.toLowerCase()` como key para que sea imposible una colisiÃ³n
+// aunque dos entradas difirieran en mayÃºsculas.
+export function RecentSearches({ history, currentQuery, onSelectQuery, onClear }: RecentSearchesProps) {
+  if (history.length === 0) return null;
+
+  return (
+    <div className="recent-searches">
+      <span className="matches-label">BÃºsquedas recientes:</span>
+      {history.map((item) => {
+        const canonicalKey = item.toLowerCase();
+        const isCurrent = canonicalKey === currentQuery.toLowerCase();
+        return (
+          <button
+            key={canonicalKey}
+            type="button"
+            aria-pressed={isCurrent}
+            className={cn('match-btn', isCurrent && 'active')}
+            onClick={() => onSelectQuery(item)}
+          >
+            {item}
+          </button>
+        );
+      })}
+      <button type="button" className="recent-clear-btn" onClick={onClear}>
+        Limpiar historial
+      </button>
+    </div>
+  );
+}
+
+--- FILE: src/components/SearchBar.tsx ---
+import { Search } from 'lucide-react';
+
+interface SearchBarProps {
+  value: string;
+  onChange: (value: string) => void;
+  onSearch: (query: string) => void;
+  loading: boolean;
+}
+
+// SearchBar como componente controlado puro: el borrador (`value`) vive en
+// ExoplanetExplorer y se actualiza con `onChange`, pero la consulta a la NASA
+// solo se confirma al hacer submit (`onSearch`).
+// Ventaja frente a usar `key={searchQuery}`: si el usuario pulsa un chip de
+// bÃºsquedas recientes, el input se actualiza limpiamente desde las props sin
+// desmontar el nodo del DOM ni perder el foco.
+export function SearchBar({ value, onChange, onSearch, loading }: SearchBarProps) {
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = value.trim();
+    if (trimmed) {
+      onSearch(trimmed);
+    }
+  };
+
+  return (
+    <form className="search-panel" onSubmit={handleSubmit}>
+      <input
+        type="text"
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        placeholder="Ej: Kepler-22 b, TRAPPIST-1..."
+        disabled={loading}
+      />
+      <button type="submit" disabled={loading}>
+        {loading ? (
+          'Escaneando...'
+        ) : (
+          <>
+            <Search size={18} className="search-btn-icon" /> Buscar
+          </>
+        )}
+      </button>
+      <a
+        href="https://science.nasa.gov/exoplanet-catalog/"
+        target="_blank"
+        rel="noreferrer"
+        className="btn-secondary"
+      >
+        CatÃ¡logo de la NASA
+      </a>
+    </form>
+  );
+}
+
+--- FILE: src/components/StatItem.tsx ---
+interface StatItemProps {
+  label: string;
+  value: string | number | null | undefined;
+  unit?: string;
+}
+
+export function StatItem({ label, value, unit = '' }: StatItemProps) {
+  const displayValue = value != null ? `${value} ${unit}`.trim() : 'Desconocida';
+  return (
+    <li>
+      <strong>{label}</strong> {displayValue}
+    </li>
+  );
+}
+
+--- FILE: src/components/ViewShell.tsx ---
+import type { ReactNode } from 'react';
+
+interface ViewShellProps {
+  title: string;
+  onBack: () => void;
+  children: ReactNode;
+}
+
+// Marco comÃºn de las pantallas interiores: tÃ­tulo, contenido y botÃ³n de volver.
+// Antes el tÃ­tulo y el pie de navegaciÃ³n estaban copiados en cada vista.
+export function ViewShell({ title, onBack, children }: ViewShellProps) {
+  return (
+    <div className="view-wrapper">
+      <h1>{title}</h1>
+      {children}
+      <div className="navigation-footer">
+        <button type="button" className="btn-secondary" onClick={onBack}>â† Volver a la Nave</button>
+      </div>
+    </div>
+  );
+}
+
+--- FILE: src/components/citizen/CitizenSciencePortal.tsx ---
+import { ObservationForm } from './ObservationForm';
+import { ObservationGallery } from './ObservationGallery';
+
+// Vista principal de la MisiÃ³n M4: une el formulario validado (React Hook Form + Zod)
+// y la galerÃ­a sincronizada con el servidor mediante TanStack Query v5.
+export function CitizenSciencePortal() {
+  return (
+    <div className="citizen-portal-layout">
+      <ObservationForm />
+      <ObservationGallery />
+    </div>
+  );
+}
+
+--- FILE: src/components/citizen/CorruptedObservationCard.tsx ---
+import { useState } from 'react';
+import type { CorruptedObservationReport } from '../../schemas/observationSchema';
+import { cn } from '../../utils/cn';
+
+interface CorruptedObservationCardProps {
+  report: CorruptedObservationReport;
+  onPurge: (id: string) => void;
+  isPurgingThis: boolean;
+}
+
+export function CorruptedObservationCard({
+  report,
+  onPurge,
+  isPurgingThis,
+}: CorruptedObservationCardProps) {
+  const [confirmingPurge, setConfirmingPurge] = useState(false);
+
+  return (
+    <article
+      className={cn('obs-card obs-card-corrupted', isPurgingThis && 'obs-card-deleting')}
+      role="alert"
+      aria-busy={isPurgingThis}
+    >
+      <div className="obs-corrupted-header">
+        <span className="obs-corrupted-badge">
+          {isPurgingThis ? 'â³ PURGANDO DEL SERVIDOR...' : 'ðŸ›¡ INTERCEPTADO POR ZOD SAFEPARSE'}
+        </span>
+        <code className="obs-corrupted-id">ID: {report.rawId}</code>
+      </div>
+
+      <h4 className="obs-card-title">{report.rawTitle}</h4>
+      <p className="obs-corrupted-desc">
+        Este registro procedente del API incumple el contrato del esquema Zod y ha sido bloqueado
+        antes de renderizar datos corruptos:
+      </p>
+
+      <ul className="obs-corrupted-list">
+        {report.issues.map((issue) => (
+          <li key={issue}>{issue}</li>
+        ))}
+      </ul>
+
+      <div className="obs-card-footer">
+        {confirmingPurge ? (
+          <div className="obs-confirm-group" role="group" aria-label="Confirmar purga">
+            <span className="obs-confirm-text">Â¿Purgar del servidor?</span>
+            <button
+              type="button"
+              className="recent-clear-btn obs-confirm-danger"
+              disabled={isPurgingThis}
+              onClick={() => {
+                setConfirmingPurge(false);
+                onPurge(report.rawId);
+              }}
+            >
+              {isPurgingThis ? 'Purgando...' : 'SÃ­, purgar'}
+            </button>
+            <button
+              type="button"
+              className="recent-clear-btn"
+              disabled={isPurgingThis}
+              onClick={() => setConfirmingPurge(false)}
+            >
+              Cancelar
+            </button>
+          </div>
+        ) : (
+          <button
+            type="button"
+            className="recent-clear-btn"
+            disabled={isPurgingThis}
+            onClick={() => setConfirmingPurge(true)}
+          >
+            {isPurgingThis ? 'â³ Purgando...' : 'Purgar registro corrupto'}
+          </button>
+        )}
+      </div>
+    </article>
+  );
+}
+
+--- FILE: src/components/citizen/FormField.tsx ---
+import type { ReactNode } from 'react';
+
+interface FormFieldProps {
+  id: string;
+  label: string;
+  errorMessage?: string;
+  children: ReactNode;
+}
+
+// Componente reutilizable para campos de formulario accesibles (U4 secciÃ³n 4):
+// asocia siempre <label htmlFor={id}> con el input hijo y renderiza el error con role="alert".
+export function FormField({ id, label, errorMessage, children }: FormFieldProps) {
+  return (
+    <div className="form-field">
+      <label htmlFor={id}>{label}</label>
+      {children}
+      {errorMessage && (
+        <p id={`error-${id}`} role="alert" className="field-error">
+          {errorMessage}
+        </p>
+      )}
+    </div>
+  );
+}
+
+--- FILE: src/components/citizen/ImageDropzone.tsx ---
+import { useState, type RefCallback } from 'react';
+import { Upload, Image as ImageIcon } from 'lucide-react';
+
+interface ImageDropzoneProps {
+  name: string;
+  value: string;
+  onChange: (dataUrl: string) => void;
+  onBlur: () => void;
+  inputRef: RefCallback<HTMLInputElement>;
+  errorMessage?: string;
+}
+
+const MAX_FILE_SIZE_BYTES = 4 * 1024 * 1024; // 4 MB
+
+const SAMPLE_CAPTURES = [
+  { label: 'Muestra: JÃºpiter', url: '/Jupiter.jpg' },
+  { label: 'Muestra: Saturno', url: '/Saturn.jpg' },
+  { label: 'Muestra: Marte', url: '/Mars.jpg' },
+  { label: 'Muestra: TitÃ¡n', url: '/Saturn_Titan.jpg' },
+];
+
+export function ImageDropzone({
+  name,
+  value,
+  onChange,
+  onBlur,
+  inputRef,
+  errorMessage,
+}: ImageDropzoneProps) {
+  const [fileError, setFileError] = useState<string | null>(null);
+
+  const inputId = `field-${name}`;
+  const errorId = `error-${name}`;
+  const combinedError = fileError ?? errorMessage;
+
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+
+    if (!file.type.startsWith('image/')) {
+      setFileError('El archivo seleccionado no es una imagen (usa JPG, PNG o WebP).');
+      return;
+    }
+
+    if (file.size > MAX_FILE_SIZE_BYTES) {
+      setFileError('La imagen supera el lÃ­mite de 4 MB. ComprÃ­mela antes de subirla.');
+      return;
+    }
+
+    setFileError(null);
+    const reader = new FileReader();
+    reader.onload = () => {
+      if (typeof reader.result === 'string') {
+        onChange(reader.result);
+      }
+    };
+    reader.readAsDataURL(file);
+  };
+
+  return (
+    <div className="dropzone-wrapper">
+      <label htmlFor={inputId} className="dropzone-area">
+        <Upload size={24} className="dropzone-icon" />
+        <span className="dropzone-title">
+          Haz clic o tabula aquÃ­ para adjuntar tu astrofotografÃ­a (JPG, PNG, WebP Â· mÃ¡x. 4 MB)
+        </span>
+        <span className="dropzone-subtitle">
+          Se codificarÃ¡ localmente en Base64 para el archivo cientÃ­fico
+        </span>
+        <input
+          id={inputId}
+          name={name}
+          ref={inputRef}
+          type="file"
+          accept="image/jpeg,image/png,image/webp"
+          onChange={handleFileChange}
+          onBlur={onBlur}
+          aria-invalid={Boolean(combinedError)}
+          aria-describedby={combinedError ? errorId : undefined}
+          className="dropzone-file-input"
+        />
+      </label>
+
+      <div className="sample-presets">
+        <span className="sample-presets-label">
+          <ImageIcon size={14} className="inline-icon" /> Â¿Sin foto a mano? Carga una muestra:
+        </span>
+        {SAMPLE_CAPTURES.map((sample) => (
+          <button
+            key={sample.url}
+            type="button"
+            className="match-btn"
+            onClick={() => {
+              setFileError(null);
+              onChange(sample.url);
+            }}
+          >
+            {sample.label}
+          </button>
+        ))}
+      </div>
+
+      {value && (
+        <div className="dropzone-preview">
+          <img src={value} alt="PrevisualizaciÃ³n de la captura astronÃ³mica" className="preview-img" />
+          <button type="button" className="recent-clear-btn" onClick={() => onChange('')}>
+            Quitar imagen
+          </button>
+        </div>
+      )}
+
+      {combinedError && (
+        <p id={errorId} role="alert" className="field-error">
+          {combinedError}
+        </p>
+      )}
+    </div>
+  );
+}
+
+--- FILE: src/components/citizen/ObservationCard.tsx ---
+import { useState } from 'react';
+import {
+  CATEGORY_OPTIONS,
+  EQUIPMENT_OPTIONS,
+  type ApiObservation,
+} from '../../schemas/observationSchema';
+import { cn } from '../../utils/cn';
+
+interface ObservationCardProps {
+  observation: ApiObservation;
+  onInspect: (observation: ApiObservation) => void;
+  onDelete: (id: string) => void;
+  isDeletingThis: boolean;
+}
+
+function getCategoryLabel(value: ApiObservation['category']): string {
+  return CATEGORY_OPTIONS.find((c) => c.value === value)?.label.split(' (')[0] ?? value;
+}
+
+function getEquipmentLabel(value: ApiObservation['equipment']): string {
+  return EQUIPMENT_OPTIONS.find((e) => e.value === value)?.label ?? value;
+}
+
+function formatCaptureDate(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return date.toLocaleString('es-ES', {
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+}
+
+export function ObservationCard({
+  observation,
+  onInspect,
+  onDelete,
+  isDeletingThis,
+}: ObservationCardProps) {
+  const [confirmingDelete, setConfirmingDelete] = useState(false);
+
+  return (
+    <article
+      className={cn('obs-card', isDeletingThis && 'obs-card-deleting')}
+      aria-busy={isDeletingThis}
+    >
+      <button
+        type="button"
+        className="obs-card-image-btn"
+        disabled={isDeletingThis}
+        onClick={() => onInspect(observation)}
+        aria-label={`Ver fotografÃ­a completa: ${observation.title}`}
+      >
+        <img
+          src={observation.imageDataUrl}
+          alt={observation.title}
+          className="obs-card-img"
+          loading="lazy"
+        />
+        <span className="obs-badge">{getCategoryLabel(observation.category)}</span>
+        <span className="obs-zoom-hint">
+          {isDeletingThis ? 'â³ Eliminando del servidor...' : 'ðŸ” Clic para ver foto completa'}
+        </span>
+      </button>
+
+      <div className="obs-card-body">
+        <h4 className="obs-card-title">{observation.title}</h4>
+        <p className="obs-card-author">
+          ðŸ“¸ Por <strong>{observation.observerName} {observation.observerSurname}</strong> Â·{' '}
+          {observation.location} ({observation.country})
+        </p>
+
+        <div className="obs-telemetry-chips">
+          <span className="obs-chip">ðŸ•’ {formatCaptureDate(observation.capturedAt)}</span>
+          <span className="obs-chip">ðŸ”­ {getEquipmentLabel(observation.equipment)}</span>
+          <span className="obs-chip">â± {observation.exposureSeconds} s</span>
+          <span className="obs-chip">ðŸŒŒ Bortle {observation.bortleScale}</span>
+        </div>
+
+        <p className="obs-card-notes">{observation.notes}</p>
+
+        <div className="obs-card-footer">
+          <button
+            type="button"
+            className="recent-clear-btn"
+            disabled={isDeletingThis}
+            onClick={() => onInspect(observation)}
+          >
+            Ampliar imagen
+          </button>
+
+          {confirmingDelete ? (
+            <div className="obs-confirm-group" role="group" aria-label="Confirmar borrado">
+              <span className="obs-confirm-text">Â¿Borrar?</span>
+              <button
+                type="button"
+                className="recent-clear-btn obs-confirm-danger"
+                disabled={isDeletingThis}
+                onClick={() => {
+                  setConfirmingDelete(false);
+                  onDelete(observation.id);
+                }}
+              >
+                {isDeletingThis ? 'Borrando...' : 'SÃ­, borrar'}
+              </button>
+              <button
+                type="button"
+                className="recent-clear-btn"
+                disabled={isDeletingThis}
+                onClick={() => setConfirmingDelete(false)}
+              >
+                Cancelar
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              className="recent-clear-btn"
+              disabled={isDeletingThis}
+              onClick={() => setConfirmingDelete(true)}
+            >
+              {isDeletingThis ? 'â³ Borrando captura...' : 'Eliminar captura'}
+            </button>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
+
+--- FILE: src/components/citizen/ObservationForm.tsx ---
+import { useRef } from 'react';
+import { useForm, Controller } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { useMutation, useQueryClient } from '@tanstack/react-query';
+import {
+  observationFormSchema,
+  CATEGORY_OPTIONS,
+  EQUIPMENT_OPTIONS,
+  FIELD_LABELS,
+  type ObservationFormValues,
+} from '../../schemas/observationSchema';
+import { createObservation, OBSERVATIONS_ROOT_KEY } from '../../services/observationsService';
+import { ImageDropzone } from './ImageDropzone';
+import { FormField } from './FormField';
+
+const DEFAULT_VALUES: ObservationFormValues = {
+  observerName: '',
+  observerSurname: '',
+  email: '',
+  phone: '',
+  title: '',
+  category: 'sistema-solar',
+  country: 'EspaÃ±a',
+  location: '',
+  capturedAt: new Date(Date.now() - 3600_000).toISOString().slice(0, 16),
+  equipment: 'telescopio',
+  exposureSeconds: 60,
+  bortleScale: 3,
+  imageDataUrl: '',
+  notes: '',
+  acceptsLicense: false,
+};
+
+export function ObservationForm() {
+  const queryClient = useQueryClient();
+  const successBannerRef = useRef<HTMLParagraphElement | null>(null);
+
+  const {
+    register,
+    control,
+    handleSubmit,
+    reset,
+    setFocus,
+    formState: { errors, submitCount },
+  } = useForm<ObservationFormValues>({
+    resolver: zodResolver(observationFormSchema),
+    defaultValues: DEFAULT_VALUES,
+    shouldFocusError: true,
+  });
+
+  const createMutation = useMutation({
+    mutationFn: (values: ObservationFormValues) => createObservation(values),
+    onSuccess: async () => {
+      reset(DEFAULT_VALUES);
+      await queryClient.invalidateQueries({ queryKey: OBSERVATIONS_ROOT_KEY });
+      requestAnimationFrame(() => {
+        successBannerRef.current?.focus();
+      });
+    },
+  });
+
+  const handleFormInteraction = () => {
+    if (createMutation.isSuccess || createMutation.isError) {
+      createMutation.reset();
+    }
+  };
+
+  // Permite que al hacer clic en cualquier lÃ­nea del resumen de errores el foco
+  // salte directamente al input correspondiente y haga scroll suave hacia Ã©l.
+  const focusFieldByKey = (fieldKey: string) => {
+    const domId = fieldKey === 'imageDataUrl' ? 'field-imageDataUrl' : fieldKey;
+    const element = document.getElementById(domId);
+    element?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setFocus(fieldKey as keyof ObservationFormValues);
+  };
+
+  const onValidSubmit = (data: ObservationFormValues) => {
+    createMutation.mutate(data);
+  };
+
+  const errorEntries = Object.entries(errors);
+  const hasValidationErrors = submitCount > 0 && errorEntries.length > 0;
+
+  return (
+    <form
+      className="astro-form"
+      lang="es"
+      spellCheck={false}
+      onChange={handleFormInteraction}
+      onSubmit={handleSubmit(onValidSubmit)}
+      noValidate
+    >
+      <div className="astro-form-header">
+        <h3>ðŸ“¡ Registrar Nueva ObservaciÃ³n AstronÃ³mica</h3>
+        <p className="astro-form-lead">
+          Aporta tus capturas a la red de ciencia ciudadana. Tu correo y telÃ©fono se validan para
+          verificaciÃ³n cientÃ­fica pero <strong>nunca se publican</strong> en la galerÃ­a abierta.
+        </p>
+      </div>
+
+      {/* Resumen global de errores interactivo: muestra el nombre del campo y enlaza el foco */}
+      {hasValidationErrors && (
+        <div role="alert" className="estado-mensaje error-box form-error-summary">
+          <strong>âš  Revisa los {errorEntries.length} campos con errores (clic para ir al campo):</strong>
+          <ul className="form-error-summary-list">
+            {errorEntries.map(([fieldKey, errObj]) => (
+              <li key={fieldKey}>
+                <button
+                  type="button"
+                  className="error-summary-link"
+                  onClick={() => focusFieldByKey(fieldKey)}
+                >
+                  <strong>{FIELD_LABELS[fieldKey] ?? fieldKey}:</strong> {errObj?.message}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <fieldset className="astro-fieldset">
+        <legend>1. IdentificaciÃ³n del Observador</legend>
+        <div className="form-row-2">
+          <FormField id="observerName" label="Nombre *" errorMessage={errors.observerName?.message}>
+            <input
+              id="observerName"
+              type="text"
+              autoComplete="given-name"
+              placeholder="Ej: Elena"
+              aria-invalid={Boolean(errors.observerName)}
+              aria-describedby={errors.observerName ? 'error-observerName' : undefined}
+              {...register('observerName')}
+            />
+          </FormField>
+
+          <FormField id="observerSurname" label="Apellidos *" errorMessage={errors.observerSurname?.message}>
+            <input
+              id="observerSurname"
+              type="text"
+              autoComplete="family-name"
+              placeholder="Ej: VÃ¡zquez"
+              aria-invalid={Boolean(errors.observerSurname)}
+              aria-describedby={errors.observerSurname ? 'error-observerSurname' : undefined}
+              {...register('observerSurname')}
+            />
+          </FormField>
+        </div>
+
+        <div className="form-row-2">
+          <FormField id="email" label="Correo ElectrÃ³nico CientÃ­fico (Privado) *" errorMessage={errors.email?.message}>
+            <input
+              id="email"
+              type="email"
+              autoComplete="email"
+              placeholder="nombre@dominio.es"
+              aria-invalid={Boolean(errors.email)}
+              aria-describedby={errors.email ? 'error-email' : undefined}
+              {...register('email')}
+            />
+          </FormField>
+
+          <FormField id="phone" label="TelÃ©fono de Contacto (Opcional Â· Privado)" errorMessage={errors.phone?.message}>
+            <input
+              id="phone"
+              type="tel"
+              autoComplete="tel"
+              placeholder="+34 600 112 233"
+              aria-invalid={Boolean(errors.phone)}
+              aria-describedby={errors.phone ? 'error-phone' : undefined}
+              {...register('phone')}
+            />
+          </FormField>
+        </div>
+      </fieldset>
+
+      <fieldset className="astro-fieldset">
+        <legend>2. TelemetrÃ­a y LocalizaciÃ³n del Evento</legend>
+        <div className="form-row-2">
+          <FormField id="title" label="TÃ­tulo del Evento o Astro *" errorMessage={errors.title?.message}>
+            <input
+              id="title"
+              type="text"
+              placeholder="Ej: OposiciÃ³n de JÃºpiter desde Gredos"
+              aria-invalid={Boolean(errors.title)}
+              aria-describedby={errors.title ? 'error-title' : undefined}
+              {...register('title')}
+            />
+          </FormField>
+
+          <FormField id="category" label="CategorÃ­a AstronÃ³mica *" errorMessage={errors.category?.message}>
+            <select
+              id="category"
+              aria-invalid={Boolean(errors.category)}
+              aria-describedby={errors.category ? 'error-category' : undefined}
+              {...register('category')}
+            >
+              {CATEGORY_OPTIONS.map((opt) => (
+                <option key={opt.value} value={opt.value}>
+                  {opt.label}
+                </option>
+              ))}
+            </select>
+          </FormField>
+        </div>
+
+        <div className="form-row-3">
+          <FormField id="country" label="PaÃ­s *" errorMessage={errors.country?.message}>
+            <input
+              id="country"
+              type="text"
+              autoComplete="country-name"
+              placeholder="Ej: EspaÃ±a"
+              aria-invalid={Boolean(errors.country)}
+              aria-describedby={errors.country ? 'error-country' : undefined}
+              {...register('country')}
+            />
+          </FormField>
+
+          <FormField id="location" label="RegiÃ³n / Observatorio *" errorMessage={errors.location?.message}>
+            <input
+              id="location"
+              type="text"
+              placeholder="Ej: Sierra de Gredos, Ãvila"
+              aria-invalid={Boolean(errors.location)}
+              aria-describedby={errors.location ? 'error-location' : undefined}
+              {...register('location')}
+            />
+          </FormField>
+
+          <FormField id="capturedAt" label="Fecha y Hora Local de la Toma *" errorMessage={errors.capturedAt?.message}>
+            <input
+              id="capturedAt"
+              type="datetime-local"
+              aria-invalid={Boolean(errors.capturedAt)}
+              aria-describedby={errors.capturedAt ? 'error-capturedAt' : undefined}
+              {...register('capturedAt')}
+            />
+          </FormField>
+        </div>
+
+        <div className="form-row-3">
+          <FormField id="equipment" label="Equipo Ã“ptico *" errorMessage={errors.equipment?.message}>
+            <select
+              id="equipment"
+              aria-invalid={Boolean(errors.equipment)}
+              aria-describedby={errors.equipment ? 'error-equipment' : undefined}
+              {...register('equipment')}
+            >
+              {EQUIPMENT_OPTIONS.map((opt) => (
+                <option key={opt.value} value={opt.value}>
+                  {opt.label}
+                </option>
+              ))}
+            </select>
+          </FormField>
+
+          <FormField id="exposureSeconds" label="ExposiciÃ³n Total (segundos) *" errorMessage={errors.exposureSeconds?.message}>
+            <input
+              id="exposureSeconds"
+              type="number"
+              min={1}
+              max={7200}
+              aria-invalid={Boolean(errors.exposureSeconds)}
+              aria-describedby={errors.exposureSeconds ? 'error-exposureSeconds' : undefined}
+              {...register('exposureSeconds', { valueAsNumber: true })}
+            />
+          </FormField>
+
+          <FormField id="bortleScale" label="Cielo Escala Bortle (1-9) *" errorMessage={errors.bortleScale?.message}>
+            <input
+              id="bortleScale"
+              type="number"
+              min={1}
+              max={9}
+              aria-invalid={Boolean(errors.bortleScale)}
+              aria-describedby={errors.bortleScale ? 'error-bortleScale' : undefined}
+              {...register('bortleScale', { valueAsNumber: true })}
+            />
+          </FormField>
+        </div>
+      </fieldset>
+
+      <fieldset className="astro-fieldset">
+        <legend>3. Archivo FotogrÃ¡fico y Notas de Campo</legend>
+
+        <Controller
+          name="imageDataUrl"
+          control={control}
+          render={({ field }) => (
+            <ImageDropzone
+              name={field.name}
+              value={field.value}
+              onChange={(val) => {
+                handleFormInteraction();
+                field.onChange(val);
+              }}
+              onBlur={field.onBlur}
+              inputRef={field.ref}
+              errorMessage={errors.imageDataUrl?.message}
+            />
+          )}
+        />
+
+        <FormField id="notes" label="Notas TÃ©cnicas (Seeing, filtros, apilado) *" errorMessage={errors.notes?.message}>
+          <textarea
+            id="notes"
+            rows={3}
+            placeholder="Describe el equipo empleado, nÃºmero de tomas apiladas y condiciones atmosfÃ©ricas..."
+            aria-invalid={Boolean(errors.notes)}
+            aria-describedby={errors.notes ? 'error-notes' : undefined}
+            {...register('notes')}
+          />
+        </FormField>
+
+        <div className="form-checkbox-row">
+          <label htmlFor="acceptsLicense" className="checkbox-label">
+            <input
+              id="acceptsLicense"
+              type="checkbox"
+              aria-invalid={Boolean(errors.acceptsLicense)}
+              aria-describedby={errors.acceptsLicense ? 'error-acceptsLicense' : undefined}
+              {...register('acceptsLicense')}
+            />
+            <span>
+              Confirmo que soy el autor real de la toma y autorizo su inclusiÃ³n bajo licencia abierta
+              en el archivo ciudadano. *
+            </span>
+          </label>
+          {errors.acceptsLicense && (
+            <p id="error-acceptsLicense" role="alert" className="field-error">
+              {errors.acceptsLicense.message}
+            </p>
+          )}
+        </div>
+      </fieldset>
+
+      <div className="astro-form-actions">
+        <button type="submit" disabled={createMutation.isPending}>
+          {createMutation.isPending ? 'Transmitiendo telemetrÃ­a...' : 'Publicar en el Archivo Ciudadano'}
+        </button>
+      </div>
+
+      {createMutation.isError && (
+        <div role="alert" className="estado-mensaje error-box error-retry-row">
+          <span>
+            âš  {createMutation.error instanceof Error ? createMutation.error.message : 'Error al enviar'}
+          </span>
+          {createMutation.variables && (
+            <button
+              type="button"
+              className="recent-clear-btn"
+              disabled={createMutation.isPending}
+              onClick={() => {
+                if (createMutation.variables) {
+                  createMutation.mutate(createMutation.variables);
+                }
+              }}
+            >
+              Reintentar envÃ­o
+            </button>
+          )}
+        </div>
+      )}
+
+      {createMutation.isSuccess && (
+        <p ref={successBannerRef} tabIndex={-1} role="status" className="estado-mensaje success-box">
+          âœ“ Â¡ObservaciÃ³n validada y registrada! La galerÃ­a pÃºblica se ha sincronizado automÃ¡ticamente.
+        </p>
+      )}
+    </form>
+  );
+}
+
+--- FILE: src/components/citizen/ObservationGallery.tsx ---
+import { useState } from 'react';
+import {
+  useQuery,
+  useMutation,
+  useQueryClient,
+  keepPreviousData,
+} from '@tanstack/react-query';
+import {
+  fetchObservations,
+  deleteObservation,
+  injectCorruptedObservation,
+  OBSERVATIONS_ROOT_KEY,
+  observationsQueryKey,
+} from '../../services/observationsService';
+import {
+  CATEGORY_OPTIONS,
+  type ApiObservation,
+  type CategoryFilter,
+  type ValidatedObservationsBatch,
+} from '../../schemas/observationSchema';
+import { ObservationCard } from './ObservationCard';
+import { CorruptedObservationCard } from './CorruptedObservationCard';
+import { ObservationLightbox } from './ObservationLightbox';
+import { cn } from '../../utils/cn';
+
+function getCategoryFilterName(category: CategoryFilter): string {
+  if (category === 'all') return 'Todas las categorÃ­as';
+  return CATEGORY_OPTIONS.find((c) => c.value === category)?.label.split(' (')[0] ?? category;
+}
+
+export function ObservationGallery() {
+  const queryClient = useQueryClient();
+  const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>('all');
+  const [inspectedObs, setInspectedObs] = useState<ApiObservation | null>(null);
+  const [mutationFeedbackError, setMutationFeedbackError] = useState<string | null>(null);
+
+  const currentQueryKey = observationsQueryKey(selectedCategory);
+
+  // `placeholderData: keepPreviousData` mantiene visibles los datos previos mientras se
+  // descarga la nueva categorÃ­a, e `isPlaceholderData` nos permite indicar en la UI
+  // exactamente quÃ© categorÃ­a estÃ¡ cargÃ¡ndose en segundo plano.
+  const { data, isPending, isError, error, isFetching, isPlaceholderData, refetch } = useQuery({
+    queryKey: currentQueryKey,
+    queryFn: () => fetchObservations(selectedCategory),
+    placeholderData: keepPreviousData,
+  });
+
+  const isSwitchingCategory = isFetching && isPlaceholderData;
+
+  // El borrado optimista aplica `setQueriesData` sobre el prefijo raÃ­z `['observations']`
+  // porque un mismo registro (identificado por `id`) puede estar cacheado simultÃ¡neamente
+  // en `['observations', 'all']` y en su categorÃ­a especÃ­fica `['observations', categoria]`.
+  // Filtrar por `id` en todas las entradas del prefijo mantiene coherentes todas las vistas.
+  const deleteMutation = useMutation({
+    mutationFn: (id: string) => deleteObservation(id),
+    onMutate: async (deletedId: string) => {
+      setMutationFeedbackError(null);
+      await queryClient.cancelQueries({ queryKey: OBSERVATIONS_ROOT_KEY });
+
+      const previousSnapshots = queryClient.getQueriesData<ValidatedObservationsBatch>({
+        queryKey: OBSERVATIONS_ROOT_KEY,
+      });
+
+      queryClient.setQueriesData<ValidatedObservationsBatch>(
+        { queryKey: OBSERVATIONS_ROOT_KEY },
+        (oldBatch) => {
+          if (!oldBatch) return oldBatch;
+          return {
+            valid: oldBatch.valid.filter((item) => item.id !== deletedId),
+            corrupted: oldBatch.corrupted.filter((item) => item.rawId !== deletedId),
+          };
+        }
+      );
+
+      return { previousSnapshots };
+    },
+    onError: (err, _deletedId, context) => {
+      if (context?.previousSnapshots) {
+        for (const [key, snapshot] of context.previousSnapshots) {
+          queryClient.setQueryData(key, snapshot);
+        }
+      }
+      setMutationFeedbackError(
+        err instanceof Error ? err.message : 'No se pudo eliminar el registro.'
+      );
+    },
+    onSettled: async () => {
+      await queryClient.invalidateQueries({ queryKey: OBSERVATIONS_ROOT_KEY });
+    },
+  });
+
+  const injectCorruptMutation = useMutation({
+    mutationFn: injectCorruptedObservation,
+    onMutate: () => {
+      setMutationFeedbackError(null);
+    },
+    onSuccess: async () => {
+      await queryClient.invalidateQueries({ queryKey: OBSERVATIONS_ROOT_KEY });
+    },
+    onError: (err) => {
+      setMutationFeedbackError(
+        err instanceof Error ? err.message : 'Error al inyectar el paquete de prueba.'
+      );
+    },
+  });
+
+  if (isPending) {
+    return (
+      <div role="status" className="obs-status-box">
+        Sincronizando galerÃ­a de astrofotografÃ­a ciudadana con el servidor...
+      </div>
+    );
+  }
+
+  if (isError) {
+    return (
+      <div role="alert" className="estado-mensaje error-box error-retry-row">
+        <span>
+          âš  Error al cargar la galerÃ­a: {error instanceof Error ? error.message : 'Fallo de red'}
+        </span>
+        <button type="button" className="recent-clear-btn" onClick={() => refetch()}>
+          Reintentar
+        </button>
+      </div>
+    );
+  }
+
+  const validItems = data.valid;
+  const corruptedItems = data.corrupted;
+
+  return (
+    <section className="obs-gallery-section" aria-label="GalerÃ­a de astrofotografÃ­a ciudadana">
+      <div className="obs-gallery-toolbar">
+        <div>
+          <h3>
+            ðŸŒŒ ColecciÃ³n PÃºblica de AstrofotografÃ­a ({validItems.length})
+            {isFetching && (
+              <span role="status" className="obs-fetching-pill">
+                {isSwitchingCategory
+                  ? `â³ Cargando Â«${getCategoryFilterName(selectedCategory)}Â»...`
+                  : 'Actualizando...'}
+              </span>
+            )}
+          </h3>
+          <p className="obs-gallery-subtitle">
+            Haz clic sobre cualquier fotografÃ­a para verla entera a tamaÃ±o completo.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          className="btn-secondary compare-pin-btn"
+          disabled={injectCorruptMutation.isPending}
+          onClick={() => injectCorruptMutation.mutate()}
+        >
+          {injectCorruptMutation.isPending
+            ? 'Inyectando...'
+            : 'ðŸ§ª Simular Dato Corrupto en API (Probar Bonus safeParse)'}
+        </button>
+      </div>
+
+      {mutationFeedbackError && (
+        <div role="alert" className="estado-mensaje error-box error-retry-row">
+          <span>âš  {mutationFeedbackError}</span>
+          <button
+            type="button"
+            className="recent-clear-btn"
+            onClick={() => setMutationFeedbackError(null)}
+          >
+            Cerrar aviso
+          </button>
+        </div>
+      )}
+
+      {/* Barra de filtros con indicador visual de quÃ© categorÃ­a se estÃ¡ cargando con keepPreviousData */}
+      <div className="obs-filter-bar">
+        <button
+          type="button"
+          aria-pressed={selectedCategory === 'all'}
+          aria-busy={selectedCategory === 'all' && isSwitchingCategory}
+          className={cn(
+            'match-btn',
+            selectedCategory === 'all' && 'active',
+            selectedCategory === 'all' && isSwitchingCategory && 'loading-category'
+          )}
+          onClick={() => setSelectedCategory('all')}
+        >
+          {selectedCategory === 'all' && isSwitchingCategory ? 'â³ ' : ''}Todas las categorÃ­as
+        </button>
+        {CATEGORY_OPTIONS.map((cat) => {
+          const isActive = selectedCategory === cat.value;
+          const isLoadingThisCategory = isActive && isSwitchingCategory;
+          return (
+            <button
+              key={cat.value}
+              type="button"
+              aria-pressed={isActive}
+              aria-busy={isLoadingThisCategory}
+              className={cn(
+                'match-btn',
+                isActive && 'active',
+                isLoadingThisCategory && 'loading-category'
+              )}
+              onClick={() => setSelectedCategory(cat.value)}
+            >
+              {isLoadingThisCategory ? 'â³ ' : ''}
+              {cat.label.split(' (')[0]}
+            </button>
+          );
+        })}
+      </div>
+
+      {corruptedItems.length > 0 && (
+        <div className="obs-corrupted-section">
+          <div className="obs-corrupted-banner">
+            <strong>ðŸ›¡ Defensa activa con Zod safeParse:</strong> Se han interceptado{' '}
+            {corruptedItems.length} registro(s) con datos corruptos procedentes del servidor sin
+            romper la aplicaciÃ³n.
+          </div>
+          <div className="obs-grid">
+            {corruptedItems.map((report) => (
+              <CorruptedObservationCard
+                key={report.rawId}
+                report={report}
+                onPurge={(id) => deleteMutation.mutate(id)}
+                isPurgingThis={
+                  deleteMutation.isPending && deleteMutation.variables === report.rawId
+                }
+              />
+            ))}
+          </div>
+        </div>
+      )}
+
+      {validItems.length === 0 ? (
+        <p className="obs-status-box">No hay capturas registradas en esta categorÃ­a todavÃ­a.</p>
+      ) : (
+        <div
+          className={cn('obs-grid', isSwitchingCategory && 'obs-grid-transitioning')}
+          aria-busy={isSwitchingCategory}
+        >
+          {validItems.map((obs) => (
+            <ObservationCard
+              key={obs.id}
+              observation={obs}
+              onInspect={setInspectedObs}
+              onDelete={(id) => deleteMutation.mutate(id)}
+              isDeletingThis={deleteMutation.isPending && deleteMutation.variables === obs.id}
+            />
+          ))}
+        </div>
+      )}
+
+      {inspectedObs && (
+        <ObservationLightbox
+          observation={inspectedObs}
+          onClose={() => setInspectedObs(null)}
+        />
+      )}
+    </section>
+  );
+}
+
+--- FILE: src/components/citizen/ObservationLightbox.tsx ---
+import { useEffect, useRef } from 'react';
+import type { ApiObservation } from '../../schemas/observationSchema';
+
+interface ObservationLightboxProps {
+  observation: ApiObservation;
+  onClose: () => void;
+}
+
+// Modal accesible con Focus Trap (atrapa el tabulador dentro del diÃ¡logo mientras estÃ¡ abierto)
+// y cierre mediante tecla Escape o clic en el fondo oscuro.
+export function ObservationLightbox({ observation, onClose }: ObservationLightboxProps) {
+  const dialogRef = useRef<HTMLDivElement | null>(null);
+  const closeBtnRef = useRef<HTMLButtonElement | null>(null);
+
+  useEffect(() => {
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    closeBtnRef.current?.focus();
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        onClose();
+        return;
+      }
+
+      if (e.key === 'Tab' && dialogRef.current) {
+        const focusable = dialogRef.current.querySelectorAll<HTMLElement>(
+          'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+        );
+        if (focusable.length === 0) return;
+
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      previouslyFocused?.focus();
+    };
+  }, [onClose]);
+
+  return (
+    <div
+      className="obs-lightbox-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      onClick={onClose}
+    >
+      <div
+        ref={dialogRef}
+        className="obs-lightbox-content"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="obs-lightbox-header">
+          <div>
+            <h4 id="lightbox-title">{observation.title}</h4>
+            <p>
+              ðŸ“¸ {observation.observerName} {observation.observerSurname} Â·{' '}
+              {observation.location} ({observation.country})
+            </p>
+          </div>
+          <button
+            ref={closeBtnRef}
+            type="button"
+            className="obs-lightbox-close"
+            onClick={onClose}
+          >
+            âœ• Cerrar (Esc)
+          </button>
+        </div>
+        <div className="obs-lightbox-img-container">
+          <img
+            src={observation.imageDataUrl}
+            alt={observation.title}
+            className="obs-lightbox-img"
+          />
+        </div>
+        <p className="obs-lightbox-notes">{observation.notes}</p>
+      </div>
+    </div>
+  );
+}
+
+--- FILE: src/components/landing/Footer.tsx ---
+import { Orbit } from 'lucide-react';
+
+export function Footer() {
+  return (
+    <footer className="border-t-2 border-border-strong bg-surface-card">
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-8 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
+        <div className="flex items-center gap-2 font-display text-sm font-bold text-ink">
+          <Orbit className="size-4 text-brand" aria-hidden="true" />
+          <span>Space Explorer Â· MisiÃ³n M5 (Tailwind CSS v4)</span>
+        </div>
+        <p className="text-xs text-ink-muted">
+          Datos procedentes de NASA JPL Horizons y NASA Exoplanet Archive Â· U-tad Web Development I
+        </p>
+      </div>
+    </footer>
+  );
+}
+
+--- FILE: src/components/landing/Hero.tsx ---
+import { ArrowRight, Bell, Compass } from 'lucide-react';
+import { Button } from '../ui/Button';
+
+export function Hero() {
+  return (
+    <section className="relative overflow-hidden border-b-2 border-border-strong">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-section sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
+        <div className="motion-safe:animate-fade-up flex flex-col items-start gap-6 lg:col-span-7">
+          <span className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-surface-card/90 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-brand">
+            <Compass className="size-3.5" aria-hidden="true" />
+            Ciencia Abierta Â· ExploraciÃ³n Espacial
+          </span>
+
+          <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-ink sm:text-5xl lg:text-6xl">
+            Explora y comprende el universo desde{' '}
+            <span className="bg-linear-to-r from-brand to-cyan-500 bg-clip-text text-transparent dark:from-brand-light dark:to-cyan-300">
+              mÃºltiples perspectivas
+            </span>
+          </h1>
+
+          <p className="max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
+            Desde las Ã³rbitas en tiempo real de nuestro Sistema Solar hasta el descubrimiento de
+            exoplanetas lejanos y la observaciÃ³n directa del cielo nocturno. Conocimiento cientÃ­fico
+            libre y gratuito conectado a datos reales de la NASA.
+          </p>
+
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+            <a href="#modulos" className="w-full sm:w-auto">
+              <Button variant="primary" className="w-full sm:w-auto">
+                Explorar los 3 mÃ³dulos
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Button>
+            </a>
+            <a href="#suscripcion" className="w-full sm:w-auto">
+              <Button variant="secondary" className="w-full sm:w-auto">
+                <Bell className="size-4" aria-hidden="true" />
+                Suscribirme a descubrimientos
+              </Button>
+            </a>
+          </div>
+        </div>
+
+        <div className="motion-safe:animate-fade-up lg:col-span-5">
+          <div className="overflow-hidden rounded-panel border border-border-strong bg-surface-card shadow-xl">
+            <div className="relative aspect-4/3 w-full overflow-hidden bg-space">
+              <img
+                src="/Hello_World.jpg"
+                alt="La Tierra vista desde el espacio profundo"
+                className="size-full object-cover"
+              />
+              <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-space/95 via-space/50 to-transparent p-5">
+                <p className="font-mono text-xs uppercase tracking-wider text-brand-light">
+                  PORTAL DE EXPLORACIÃ“N Â· ACCESO LIBRE
+                </p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  Sistema Solar 3D Â· Archivo de Exoplanetas Â· Red de AstrofotografÃ­a
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+--- FILE: src/components/landing/ModulesGrid.tsx ---
+import { ArrowUpRight, Camera, Compass, Orbit } from 'lucide-react';
+
+export type ActiveView = 'home' | 'solar' | 'exo' | 'citizen' | 'subscribe';
+
+interface ModulesGridProps {
+  onSelectView: (view: 'solar' | 'exo' | 'citizen') => void;
+}
+
+const MODULES = [
+  {
+    id: 'solar' as const,
+    title: 'Simulador del Sistema Solar',
+    badge: 'NASA JPL Horizons',
+    cta: 'Iniciar simulaciÃ³n',
+    description:
+      'Mapa interactivo 3D en tiempo real conectado a la API de NASA JPL Horizons. Explora planetas, Ã³rbitas y satÃ©lites.',
+    image: '/Sistema_Solar.jpg',
+    alt: 'Sistema Solar',
+    icon: Orbit,
+  },
+  {
+    id: 'exo' as const,
+    title: 'Explorador de Exoplanetas',
+    badge: 'NASA TAP Archive',
+    cta: 'Abrir buscador',
+    description:
+      'Consulta el archivo astrofÃ­sico de la NASA para analizar telemetrÃ­a, habitabilidad y clasificaciÃ³n de otros mundos.',
+    image: '/Exoplanets.jpg',
+    alt: 'Arte conceptual de un exoplaneta.jpg',
+    icon: Compass,
+  },
+  {
+    id: 'citizen' as const,
+    title: 'Red de AstrofotografÃ­a Ciudadana',
+    badge: 'Zod + TanStack Query',
+    cta: 'Subir y explorar fotos',
+    description:
+      'EnvÃ­a tus capturas de eventos astronÃ³micos validadas con Zod y explora la galerÃ­a de la comunidad sincronizada en cachÃ©.',
+    image: '/Telescopio.jpg',
+    alt: 'Observador con telescopio bajo la VÃ­a LÃ¡ctea para Ciencia Ciudadana',
+    icon: Camera,
+  },
+];
+
+export function ModulesGrid({ onSelectView }: ModulesGridProps) {
+  return (
+    <section id="modulos" className="mx-auto max-w-7xl px-4 py-section sm:px-6 lg:px-8">
+      <div className="mb-10 max-w-2xl">
+        <p className="text-xs font-semibold uppercase tracking-widest text-brand">
+          MÃ³dulos interactivos
+        </p>
+        <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+          Selecciona un mÃ³dulo para comenzar la misiÃ³n
+        </h2>
+        <p className="mt-3 text-base text-ink-muted">
+          Acceso libre y gratuito a las tres herramientas cientÃ­ficas de Space Explorer.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {MODULES.map((mod) => {
+          const Icon = mod.icon;
+          return (
+            <article
+              key={mod.id}
+              className="group relative flex flex-col overflow-hidden rounded-panel border border-border-strong bg-surface-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg focus-within:ring-2 focus-within:ring-brand focus-within:ring-offset-2 focus-within:ring-offset-surface"
+            >
+              <div className="relative h-52 w-full overflow-hidden bg-space">
+                <img
+                  src={mod.image}
+                  alt={mod.alt}
+                  loading="lazy"
+                  className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <span className="absolute top-3 left-3 rounded-full bg-space/85 px-3 py-1 text-xs font-semibold text-brand-light backdrop-blur-xs">
+                  {mod.badge}
+                </span>
+                <span className="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-lg border border-brand-light/50 bg-space/85 text-brand-light backdrop-blur-xs">
+                  <Icon className="size-5" aria-hidden="true" />
+                </span>
+              </div>
+
+              <div className="flex flex-1 flex-col p-6">
+                <h3 className="font-display text-xl font-bold text-ink group-hover:text-brand">
+                  {mod.title}
+                </h3>
+
+                <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink-muted">
+                  {mod.description}
+                </p>
+
+                <div className="mt-5">
+                  <button
+                    type="button"
+                    onClick={() => onSelectView(mod.id)}
+                    className="inline-flex cursor-pointer items-center gap-1.5 text-sm font-semibold text-brand after:absolute after:inset-0 focus-visible:outline-hidden"
+                  >
+                    <span>{mod.cta}</span>
+                    <ArrowUpRight
+                      className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      aria-hidden="true"
+                    />
+                  </button>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
+--- FILE: src/components/landing/Navbar.tsx ---
+import { useState } from 'react';
+import { ArrowLeft, Menu, Moon, Orbit, Sun, X } from 'lucide-react';
+import type { ActiveView } from './ModulesGrid';
+import { cn } from '../../utils/cn';
+
+interface NavbarProps {
+  activeView: ActiveView;
+  onSelectView: (view: ActiveView) => void;
+  isDark: boolean;
+  onToggleTheme: () => void;
+}
+
+const NAV_ITEMS: { view: ActiveView; label: string }[] = [
+  { view: 'home', label: 'Inicio' },
+  { view: 'solar', label: 'Sistema Solar 3D' },
+  { view: 'exo', label: 'Exoplanetas' },
+  { view: 'citizen', label: 'Ciencia Ciudadana' },
+];
+
+export function Navbar({ activeView, onSelectView, isDark, onToggleTheme }: NavbarProps) {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const handleNavigate = (view: ActiveView) => {
+    onSelectView(view);
+    setMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <header className="sticky top-0 z-40 border-b-2 border-border-strong bg-surface/90 backdrop-blur-md">
+      <nav
+        aria-label="NavegaciÃ³n principal"
+        className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8"
+      >
+        <button
+          type="button"
+          onClick={() => handleNavigate('home')}
+          className="flex cursor-pointer items-center gap-2.5 rounded-lg font-display text-lg font-bold tracking-tight text-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand"
+        >
+          <span className="flex size-9 items-center justify-center rounded-lg bg-brand text-white dark:text-space">
+            <Orbit className="size-5" aria-hidden="true" />
+          </span>
+          <span>Space Explorer</span>
+        </button>
+
+        <ul className="hidden items-center gap-2 md:flex">
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeView === item.view;
+            return (
+              <li key={item.view}>
+                <button
+                  type="button"
+                  onClick={() => handleNavigate(item.view)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={cn(
+                    'cursor-pointer rounded-lg px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand',
+                    isActive
+                      ? 'bg-brand/15 text-brand'
+                      : 'text-ink-muted hover:bg-surface-subtle hover:text-ink'
+                  )}
+                >
+                  {item.label}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+
+        <div className="flex items-center gap-2">
+          {activeView !== 'home' && (
+            <button
+              type="button"
+              onClick={() => handleNavigate('home')}
+              className="hidden min-h-11 cursor-pointer items-center gap-1.5 rounded-lg border border-border-strong bg-surface-card px-3 text-xs font-semibold text-ink hover:border-brand hover:text-brand sm:inline-flex"
+            >
+              <ArrowLeft className="size-4" aria-hidden="true" />
+              Volver
+            </button>
+          )}
+
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={isDark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
+            className="flex size-11 cursor-pointer items-center justify-center rounded-lg border border-border-strong bg-surface-card text-ink transition-colors hover:border-brand hover:text-brand focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand"
+          >
+            {isDark ? <Sun className="size-5" aria-hidden="true" /> : <Moon className="size-5" aria-hidden="true" />}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setMenuOpen((prev) => !prev)}
+            aria-expanded={menuOpen}
+            aria-label={menuOpen ? 'Cerrar menÃº de navegaciÃ³n' : 'Abrir menÃº de navegaciÃ³n'}
+            className="flex size-11 cursor-pointer items-center justify-center rounded-lg border border-border-strong bg-surface-card text-ink md:hidden focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand"
+          >
+            {menuOpen ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
+          </button>
+        </div>
+      </nav>
+
+      {menuOpen && (
+        <div className="border-t border-border bg-surface-card px-4 py-3 md:hidden">
+          <ul className="flex flex-col gap-1">
+            {NAV_ITEMS.map((item) => {
+              const isActive = activeView === item.view;
+              return (
+                <li key={item.view}>
+                  <button
+                    type="button"
+                    onClick={() => handleNavigate(item.view)}
+                    className={cn(
+                      'w-full cursor-pointer rounded-lg px-3 py-2.5 text-left text-base font-medium',
+                      isActive
+                        ? 'bg-brand/15 text-brand'
+                        : 'text-ink hover:bg-surface-subtle'
+                    )}
+                  >
+                    {item.label}
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
+    </header>
+  );
+}
+
+--- FILE: src/components/landing/NewsletterSection.tsx ---
+import { ArrowRight, Bell } from 'lucide-react';
+import { Button } from '../ui/Button';
+
+interface NewsletterSectionProps {
+  onOpenSubscribe: () => void;
+}
+
+export function NewsletterSection({ onOpenSubscribe }: NewsletterSectionProps) {
+  return (
+    <section id="suscripcion" className="mx-auto max-w-5xl px-4 py-section sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-3xl flex-col items-center rounded-panel border border-border-strong bg-surface-card px-6 py-10 text-center shadow-sm sm:px-12">
+        <span className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-surface px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-brand">
+          <Bell className="size-3.5" aria-hidden="true" />
+          BoletÃ­n de ExploraciÃ³n
+        </span>
+
+        <h2 className="mt-4 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          Recibe avisos de nuevos descubrimientos y mÃ³dulos
+        </h2>
+
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
+          SuscrÃ­bete gratis para enterarte cuando incorporemos nuevas herramientas a Space Explorer
+          o se publique un hallazgo importante sobre lunas, planetas, exoplanetas o espacio
+          profundo.
+        </p>
+
+        <div className="mt-6">
+          <Button variant="primary" onClick={onOpenSubscribe} className="px-7">
+            Suscribirme ahora
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+--- FILE: src/components/landing/SpaceNewsSection.tsx ---
+import { Calendar, Sparkles } from 'lucide-react';
+
+const DISCOVERIES = [
+  {
+    category: 'Lunas',
+    date: 'Nov 2026',
+    title: 'Nuevos indicios de actividad hidrotermal bajo la corteza de EncÃ©lado',
+    summary:
+      'El anÃ¡lisis espectral de los gÃ©iseres del polo sur refuerza la presencia de compuestos orgÃ¡nicos complejos en su ocÃ©ano subterrÃ¡neo.',
+    image: '/Encelado.jpg',
+    alt: 'Saturno y su sistema de anillos y lunas heladas',
+  },
+  {
+    category: 'Exoplanetas',
+    date: 'Oct 2026',
+    title: 'Confirmado un planeta templado en la zona habitable de una enana roja cercana',
+    summary:
+      'Detectado mediante el mÃ©todo de trÃ¡nsito, orbita a 42 aÃ±os luz y se convierte en objetivo prioritario para estudiar su atmÃ³sfera.',
+    image: '/Exploneta_Rojo.jpg',
+    alt: 'RepresentaciÃ³n de un mundo oceÃ¡nico extrasolar',
+  },
+  {
+    category: 'Espacio Profundo',
+    date: 'Oct 2026',
+    title: 'Cartografiada una guarderÃ­a estelar a 1.500 aÃ±os luz con detalle infrarrojo',
+    summary:
+      'Las nuevas observaciones revelan discos protoplanetarios en formaciÃ³n que ayudan a entender cÃ³mo naciÃ³ nuestro propio Sistema Solar.',
+    image: '/Guarderia_Estelar.jpg',
+    alt: 'Galaxia espiral captada en espacio profundo',
+  },
+  {
+    category: 'Planetas',
+    date: 'Sep 2026',
+    title: 'Cambios estacionales inesperados en las tormentas polares de JÃºpiter',
+    summary:
+      'Los datos combinados de telescopios terrestres y aficionados muestran la reorganizaciÃ³n de los ciclones circumpolares jovianos.',
+    image: '/Tormentas_Jupiter.jpg',
+    alt: 'Bandas atmosfÃ©ricas y tormentas de JÃºpiter',
+  },
+] as const;
+
+export function SpaceNewsSection() {
+  return (
+    <section
+      id="noticias"
+      className="border-y-2 border-border-strong bg-surface-subtle py-section"
+    >
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mb-10 max-w-2xl">
+          <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-brand">
+            <Sparkles className="size-3.5" aria-hidden="true" />
+            Actualidad CientÃ­fica
+          </p>
+          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+            Ãšltimos descubrimientos en el cosmos
+          </h2>
+          <p className="mt-2 text-base text-ink-muted">
+            Hallazgos recientes sobre lunas, planetas, nuevos exoplanetas y regiones del espacio
+            profundo.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {DISCOVERIES.map((news) => (
+            <article
+              key={news.title}
+              className="flex flex-col overflow-hidden rounded-panel border border-border-strong bg-surface-card shadow-sm transition-colors hover:border-brand"
+            >
+              <div className="relative h-40 w-full overflow-hidden bg-space">
+                <img
+                  src={news.image}
+                  alt={news.alt}
+                  loading="lazy"
+                  className="size-full object-cover"
+                />
+                <span className="absolute top-3 left-3 rounded-full bg-space/90 px-2.5 py-0.5 text-xs font-semibold text-brand-light">
+                  {news.category}
+                </span>
+              </div>
+
+              <div className="flex flex-1 flex-col p-5">
+                <h3 className="font-display text-base font-bold leading-snug text-ink">
+                  {news.title}
+                </h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">
+                  {news.summary}
+                </p>
+                <p className="mt-4 flex items-center gap-1.5 border-t border-border pt-3 font-mono text-xs text-ink-muted">
+                  <Calendar className="size-3.5" aria-hidden="true" />
+                  {news.date}
+                </p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+--- FILE: src/components/solar/BodyInfoPanel.tsx ---
+import type { MoonData, PlanetData } from '../../data/solarSystem';
+import { cn } from '../../utils/cn';
+
+const SUN_TEXT = 'El Sol contiene el 99.8% de la masa de todo el Sistema Solar.';
+
+interface BodyInfoPanelProps {
+  focusedName: string;
+  planet: PlanetData | null;
+  moon: MoonData | null;
+  selectedMoon: string | null;
+  onSelectMoon: (moonName: string) => void;
+  onReset: () => void;
+}
+
+// Panel lateral de informaciÃ³n del astro enfocado. Todos los estilos viven
+// ahora en clases de index.css (.body-info-panel, .moon-chip, etc.) sin estilos inline.
+export function BodyInfoPanel({
+  focusedName,
+  planet,
+  moon,
+  selectedMoon,
+  onSelectMoon,
+  onReset,
+}: BodyInfoPanelProps) {
+  const kicker = moon ? `${focusedName} â€º SatÃ©lite` : (planet?.type ?? 'Estrella Central');
+  const title = moon ? moon.name : focusedName;
+  const description = moon ? moon.description : (planet?.description ?? SUN_TEXT);
+
+  return (
+    <aside className="body-info-panel">
+      <div className="body-info-kicker">{kicker}</div>
+      <h2 className="body-info-title">{title}</h2>
+      <p className="body-info-desc">{description}</p>
+
+      {planet && planet.moons.length > 0 && (
+        <div className="body-info-moons">
+          <div className="body-info-moons-label">
+            Lunas en este sistema ({planet.moons.length}):
+          </div>
+          <div className="body-info-moons-list">
+            {planet.moons.map(m => {
+              const isActive = selectedMoon === m.name;
+              return (
+                <button
+                  key={m.name}
+                  type="button"
+                  aria-pressed={isActive}
+                  className={cn('moon-chip', isActive && 'active')}
+                  onClick={() => onSelectMoon(m.name)}
+                >
+                  {m.name}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      <button type="button" className="body-info-reset-btn" onClick={onReset}>
+        â† Vista Global del Sistema Solar
+      </button>
+    </aside>
+  );
+}
+
+--- FILE: src/components/solar/BodyLabel.tsx ---
+import { Html } from '@react-three/drei';
+import type { CSSProperties } from 'react';
+
+type LabelVariant = 'sun' | 'planet' | 'moon';
+
+interface BodyLabelProps {
+  name: string;
+  variant: LabelVariant;
+  active?: boolean;
+  /** Color de acento del astro (borde y punto del planeta). */
+  color?: string;
+  /** Altura sobre el centro del astro. */
+  height: number;
+  onSelect: () => void;
+}
+
+const BASE: CSSProperties = { cursor: 'pointer', whiteSpace: 'nowrap', fontFamily: 'inherit' };
+
+function labelStyle({ variant, active, color }: Pick<BodyLabelProps, 'variant' | 'active' | 'color'>): CSSProperties {
+  switch (variant) {
+    case 'sun':
+      return { ...BASE, background: 'rgba(5, 8, 16, 0.75)', border: '1px solid #ffcc00', color: '#ffcc00', padding: '3px 10px', borderRadius: '12px', fontSize: '11px', fontWeight: 700 };
+    case 'planet':
+      return {
+        ...BASE,
+        background: active ? 'rgba(0, 210, 255, 0.25)' : 'rgba(5, 8, 16, 0.75)',
+        border: `1px solid ${active ? '#00d2ff' : color}`,
+        color: '#fff', padding: '4px 10px', borderRadius: '14px', fontSize: '11px', fontWeight: 600,
+        letterSpacing: '1px', display: 'flex', alignItems: 'center', gap: '6px',
+        boxShadow: '0 2px 10px rgba(0,0,0,0.6)',
+      };
+    case 'moon':
+      return {
+        ...BASE,
+        background: active ? 'rgba(255, 204, 0, 0.25)' : 'rgba(5, 8, 16, 0.75)',
+        border: active ? '1px solid #ffcc00' : '1px solid rgba(255,255,255,0.3)',
+        color: active ? '#ffcc00' : '#ddd', padding: '2px 8px', borderRadius: '10px', fontSize: '11px',
+      };
+  }
+}
+
+// Etiqueta HTML anclada a un astro. Sol, planetas y lunas repetÃ­an el mismo
+// <Html><button/></Html> copiado tres veces; ahora hay un Ãºnico componente.
+export function BodyLabel({ name, variant, active, color, height, onSelect }: BodyLabelProps) {
+  return (
+    <Html position={[0, height, 0]} center zIndexRange={variant === 'moon' ? [100, 0] : [90, 0]}>
+      <button
+        type="button"
+        onClick={(e) => { e.stopPropagation(); onSelect(); }}
+        style={labelStyle({ variant, active, color })}
+      >
+        {variant === 'planet' && (
+          <span style={{ width: '7px', height: '7px', borderRadius: '50%', background: color, display: 'inline-block' }} />
+        )}
+        {name.toUpperCase()}
+      </button>
+    </Html>
+  );
+}
+
+--- FILE: src/components/solar/BodySelector.tsx ---
+import { planetsData } from '../../data/solarSystem';
+import { cn } from '../../utils/cn';
+
+interface BodySelectorProps {
+  focused: string | null;
+  onSelect: (name: string) => void;
+}
+
+// Barra inferior para saltar a cualquier astro sin tener que clicar en la escena.
+// Usa clases CSS en index.css (.body-selector, .selector-chip) y el helper `cn`.
+export function BodySelector({ focused, onSelect }: BodySelectorProps) {
+  const isSunActive = focused === 'Sol';
+
+  return (
+    <div className="body-selector">
+      <button
+        type="button"
+        aria-pressed={isSunActive}
+        className={cn('selector-chip', 'selector-chip-sun', isSunActive && 'active')}
+        onClick={() => onSelect('Sol')}
+      >
+        â˜€ Sol
+      </button>
+      {planetsData.map(p => {
+        const isActive = focused === p.name;
+        return (
+          <button
+            key={p.name}
+            type="button"
+            aria-pressed={isActive}
+            className={cn('selector-chip', isActive && 'active')}
+            onClick={() => onSelect(p.name)}
+          >
+            {p.name}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+--- FILE: src/components/solar/CameraController.tsx ---
+import { useFrame, useThree } from '@react-three/fiber';
+import { OrbitControls } from '@react-three/drei';
+import { useEffect, useRef } from 'react';
+import * as THREE from 'three';
+import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
+
+const HOME_POSITION = new THREE.Vector3(0, 180, 420);
+
+interface CameraControllerProps {
+  targetCoords: [number, number, number] | null;
+  targetSize: number;
+  focusKey: string;
+}
+
+export function CameraController({ targetCoords, targetSize, focusKey }: CameraControllerProps) {
+  const { camera } = useThree();
+  const controlsRef = useRef<OrbitControlsImpl>(null);
+  const isTransitioning = useRef(false);
+  const desiredCameraPos = useRef(HOME_POSITION.clone());
+  const desiredTarget = useRef(new THREE.Vector3(0, 0, 0));
+
+  // Extraemos las coordenadas a nÃºmeros primitivos para que las dependencias del
+  // useEffect sean valores escalares estables y no una referencia de objeto (Vector3)
+  // que podrÃ­a cambiar de identidad entre renders y relanzar la transiciÃ³n.
+  const hasTarget = targetCoords !== null;
+  const targetX = targetCoords ? targetCoords[0] : 0;
+  const targetY = targetCoords ? targetCoords[1] : 0;
+  const targetZ = targetCoords ? targetCoords[2] : 0;
+
+  // Este efecto sÃ­ hace falta: sincroniza el foco (props) con refs mutables que
+  // lee el bucle de render de Three.js. No se puede hacer durante el render
+  // porque escribir en refs ahÃ­ rompe la pureza del componente.
+  useEffect(() => {
+    isTransitioning.current = true;
+    if (hasTarget) {
+      desiredTarget.current.set(targetX, targetY, targetZ);
+      const dist = Math.max(targetSize * 4.2, 12);
+      desiredCameraPos.current.set(
+        targetX + dist * 0.8,
+        targetY + dist * 0.45,
+        targetZ + dist
+      );
+    } else {
+      desiredTarget.current.set(0, 0, 0);
+      desiredCameraPos.current.copy(HOME_POSITION);
+    }
+  }, [focusKey, hasTarget, targetX, targetY, targetZ, targetSize]);
+
+  // TransiciÃ³n suave (lerp) hacia el objetivo. En cuanto el usuario toca los
+  // controles (onStart) se corta, para no pelear con su zoom o su paneo.
+  useFrame(() => {
+    if (!controlsRef.current || !isTransitioning.current) return;
+
+    controlsRef.current.target.lerp(desiredTarget.current, 0.08);
+    camera.position.lerp(desiredCameraPos.current, 0.08);
+    controlsRef.current.update();
+
+    if (camera.position.distanceTo(desiredCameraPos.current) < 0.8) {
+      isTransitioning.current = false;
+    }
+  });
+
+  return (
+    <OrbitControls
+      ref={controlsRef}
+      makeDefault
+      enableZoom
+      enablePan
+      maxDistance={5000}
+      minDistance={3}
+      onStart={() => { isTransitioning.current = false; }}
+    />
+  );
+}
+
+--- FILE: src/components/solar/MoonBody.tsx ---
+import { useFrame, type ThreeEvent } from '@react-three/fiber';
+import { useTexture } from '@react-three/drei';
+import { useRef } from 'react';
+import * as THREE from 'three';
+import type { MoonData } from '../../data/solarSystem';
+import { OrbitPath } from './OrbitPath';
+import { BodyLabel } from './BodyLabel';
+import { hoverCursor } from './hoverCursor';
+
+const EMISSIVE_ON = new THREE.Color(0x333333);
+const EMISSIVE_OFF = new THREE.Color(0x000000);
+
+interface MoonBodyProps {
+  data: MoonData;
+  isSelected: boolean;
+  onSelect: () => void;
+}
+
+export function MoonBody({ data, isSelected, onSelect }: MoonBodyProps) {
+  const groupRef = useRef<THREE.Group>(null);
+  const meshRef = useRef<THREE.Mesh>(null);
+  const texture = useTexture(data.texture);
+  const angleRef = useRef((data.distance * 1.7) % (Math.PI * 2));
+
+  useFrame(() => {
+    if (!isSelected && groupRef.current) {
+      angleRef.current += data.speed * 0.3;
+      groupRef.current.position.x = Math.cos(angleRef.current) * data.distance;
+      groupRef.current.position.z = Math.sin(angleRef.current) * data.distance;
+    }
+    if (meshRef.current) {
+      meshRef.current.rotation.y += 0.005;
+    }
+  });
+
+  const handleSelect = (e: ThreeEvent<MouseEvent>) => {
+    e.stopPropagation();
+    onSelect();
+  };
+
+  // Hitbox invisible mÃ¡s grande para que las lunas pequeÃ±as sean fÃ¡ciles de clicar
+  const hitboxRadius = Math.max(data.size * 2.5, 1.2);
+
+  return (
+    <group>
+      <OrbitPath radius={data.distance} color="#8899aa" opacity={0.4} />
+      <group ref={groupRef} position={[data.distance, 0, 0]}>
+        <mesh ref={meshRef} onClick={handleSelect} {...hoverCursor}>
+          <sphereGeometry args={[data.size, 32, 32]} />
+          <meshStandardMaterial map={texture} emissive={isSelected ? EMISSIVE_ON : EMISSIVE_OFF} />
+        </mesh>
+
+        <mesh onClick={handleSelect} {...hoverCursor}>
+          <sphereGeometry args={[hitboxRadius, 16, 16]} />
+          <meshBasicMaterial transparent opacity={0} depthWrite={false} />
+        </mesh>
+
+        <BodyLabel
+          name={data.name}
+          variant="moon"
+          active={isSelected}
+          height={data.size + 0.8}
+          onSelect={onSelect}
+        />
+      </group>
+    </group>
+  );
+}
+
+--- FILE: src/components/solar/OrbitPath.tsx ---
+import { useMemo } from 'react';
+import * as THREE from 'three';
+
+interface OrbitPathProps {
+  radius: number;
+  color?: string;
+  opacity?: number;
+}
+
+export function OrbitPath({ radius, color = '#444455', opacity = 0.35 }: OrbitPathProps) {
+  // AquÃ­ useMemo sÃ­ se justifica: construir geometrÃ­a y material de Three.js es
+  // caro y, sin memo, se recrearÃ­an en cada render.
+  const lineObj = useMemo(() => {
+    const curve = new THREE.EllipseCurve(0, 0, radius, radius, 0, 2 * Math.PI, false, 0);
+    const points = curve.getPoints(180).map(p => new THREE.Vector3(p.x, 0, p.y));
+    const geometry = new THREE.BufferGeometry().setFromPoints(points);
+    const material = new THREE.LineBasicMaterial({ color, transparent: true, opacity });
+    return new THREE.Line(geometry, material);
+  }, [radius, color, opacity]);
+
+  return <primitive object={lineObj} />;
+}
+
+--- FILE: src/components/solar/PlanetBody.tsx ---
+import { useFrame, type ThreeEvent } from '@react-three/fiber';
+import { useTexture } from '@react-three/drei';
+import { useRef } from 'react';
+import * as THREE from 'three';
+// Importamos tambiÃ©n MoonData para tipar el map
+import type { PlanetData, MoonData } from '../../data/solarSystem';
+import { OrbitPath } from './OrbitPath';
+import { MoonBody } from './MoonBody';
+import { BodyLabel } from './BodyLabel';
+import { hoverCursor } from './hoverCursor';
+
+const EMISSIVE_FOCUSED = new THREE.Color(0x181818);
+const EMISSIVE_IDLE = new THREE.Color(0x050505);
+
+interface PlanetBodyProps {
+  data: PlanetData;
+  position: THREE.Vector3;
+  isFocused: boolean;
+  selectedMoon: string | null;
+  onPlanetClick: () => void;
+  onMoonClick: (moonName: string) => void;
+}
+
+export function PlanetBody({ data, position, isFocused, selectedMoon, onPlanetClick, onMoonClick }: PlanetBodyProps) {
+  const meshRef = useRef<THREE.Mesh>(null);
+  const texture = useTexture(data.texture);
+  const orbitRadius = Math.hypot(position.x, position.z);
+
+  useFrame(() => {
+    if (meshRef.current) {
+      meshRef.current.rotation.y += 0.002;
+    }
+  });
+
+  const baseEmissive = data.tint ? new THREE.Color(data.tint) : EMISSIVE_IDLE;
+  const activeEmissive = isFocused 
+    ? new THREE.Color(baseEmissive).add(EMISSIVE_FOCUSED) 
+    : baseEmissive;
+
+  return (
+    <group>
+      {orbitRadius > 0 && <OrbitPath radius={orbitRadius} color={data.color} opacity={isFocused ? 0.65 : 0.35} />}
+
+      <group position={position}>
+        <mesh
+          ref={meshRef}
+          onClick={(e: ThreeEvent<MouseEvent>) => { e.stopPropagation(); onPlanetClick(); }}
+          {...hoverCursor}
+        >
+          <sphereGeometry args={[data.size, 64, 64]} />
+          <meshStandardMaterial 
+            map={texture} 
+            color="#ffffff" 
+            emissive={activeEmissive} 
+          />
+        </mesh>
+
+        <BodyLabel name={data.name} variant="planet" active={isFocused} color={data.color} height={data.size + 1.8} onSelect={onPlanetClick} />
+
+        {/* Tipado estricto explÃ­cito en el map para evitar el error de 'any' */}
+        {isFocused && data.moons.map((moon: MoonData) => (
+          <MoonBody
+            key={moon.name}
+            data={moon}
+            isSelected={selectedMoon === moon.name}
+            onSelect={() => onMoonClick(moon.name)}
+          />
+        ))}
+      </group>
+    </group>
+  );
+}
+
+--- FILE: src/components/solar/SolarLoadingOverlay.tsx ---
+// Overlay de carga extraÃ­do de SolarSystemMap para mantener el orquestador limpio
+// y separar la interfaz de estado de la configuraciÃ³n del Canvas 3D.
+export function SolarLoadingOverlay() {
+  return (
+    <div role="status" className="solar-loading-overlay">
+      <h2>Cargando datos de NASA JPL Horizons para crear el mapa interactivo del sistema solar</h2>
+    </div>
+  );
+}
+
+--- FILE: src/components/solar/SolarSystemMap.tsx ---
+import { Canvas } from '@react-three/fiber';
+import { Stars } from '@react-three/drei';
+import { useState } from 'react';
+import * as THREE from 'three';
+import { planetsData } from '../../data/solarSystem';
+import { useJplPositions } from '../../hooks/useJplPositions';
+import { useFocusTarget, type FocusState } from '../../hooks/useFocusTarget';
+import { CameraController } from './CameraController';
+import { PlanetBody } from './PlanetBody';
+import { Sun } from './Sun';
+import { BodyInfoPanel } from './BodyInfoPanel';
+import { BodySelector } from './BodySelector';
+import { SolarLoadingOverlay } from './SolarLoadingOverlay';
+
+const ORIGIN = new THREE.Vector3(0, 0, 0);
+const INITIAL_FOCUS: FocusState = { planet: null, moon: null };
+
+export function SolarSystemMap() {
+  const { positions, loading } = useJplPositions();
+  const [focus, setFocus] = useState<FocusState>(INITIAL_FOCUS);
+
+  const { currentPlanet, currentMoon, targetCoords, targetSize } = useFocusTarget(focus, positions);
+
+  const handlePlanetClick = (planetName: string) => {
+    setFocus({ planet: planetName, moon: null });
+  };
+
+  const handleMoonClick = (moonName: string) => {
+    setFocus((prev) => ({ ...prev, moon: moonName }));
+  };
+
+  const handleResetView = () => {
+    setFocus(INITIAL_FOCUS);
+  };
+
+  return (
+    <div className="solar-map-container">
+      {loading && <SolarLoadingOverlay />}
+
+      {focus.planet && (
+        <BodyInfoPanel
+          focusedName={focus.planet}
+          planet={currentPlanet}
+          moon={currentMoon}
+          selectedMoon={focus.moon}
+          onSelectMoon={handleMoonClick}
+          onReset={handleResetView}
+        />
+      )}
+
+      <BodySelector focused={focus.planet} onSelect={handlePlanetClick} />
+
+      {/* Sin onPointerMissed: fallar un clic en el espacio vacÃ­o ya no resetea la cÃ¡mara */}
+      <Canvas camera={{ position: [0, 180, 420], fov: 45, far: 20000 }}>
+        <ambientLight intensity={0.45} />
+        <pointLight position={[0, 0, 0]} intensity={3.5} color="#fff8e7" />
+        <Stars radius={800} depth={400} count={15000} factor={6} fade />
+
+        <CameraController
+          targetCoords={targetCoords}
+          targetSize={targetSize}
+          focusKey={`${focus.planet ?? 'home'}-${focus.moon ?? 'none'}`}
+        />
+
+        <Sun onSelect={() => handlePlanetClick('Sol')} />
+
+        {positions &&
+          planetsData.map((planet) => (
+            <PlanetBody
+              key={planet.name}
+              data={planet}
+              position={positions[planet.name] ?? ORIGIN}
+              isFocused={focus.planet === planet.name}
+              selectedMoon={focus.moon}
+              onPlanetClick={() => handlePlanetClick(planet.name)}
+              onMoonClick={handleMoonClick}
+            />
+          ))}
+      </Canvas>
+    </div>
+  );
+}
+
+--- FILE: src/components/solar/Sun.tsx ---
+import type { ThreeEvent } from '@react-three/fiber';
+import { BodyLabel } from './BodyLabel';
+import { hoverCursor } from './hoverCursor';
+
+export const SUN_RADIUS = 14;
+
+export function Sun({ onSelect }: { onSelect: () => void }) {
+  return (
+    <group>
+      <mesh onClick={(e: ThreeEvent<MouseEvent>) => { e.stopPropagation(); onSelect(); }} {...hoverCursor}>
+        <sphereGeometry args={[SUN_RADIUS, 64, 64]} />
+        <meshBasicMaterial color="#ffcc00" />
+      </mesh>
+      <BodyLabel name="Sol" variant="sun" height={SUN_RADIUS + 3} onSelect={onSelect} />
+    </group>
+  );
+}
+
+--- FILE: src/components/solar/hoverCursor.ts ---
+import type { ThreeEvent } from '@react-three/fiber';
+
+// Handlers compartidos por todos los cuerpos clicables de la escena: cambian
+// el cursor a "mano" al pasar por encima sin que el evento atraviese al astro de detrÃ¡s.
+export const hoverCursor = {
+  onPointerOver: (e: ThreeEvent<PointerEvent>) => {
+    e.stopPropagation();
+    document.body.style.cursor = 'pointer';
+  },
+  onPointerOut: () => {
+    document.body.style.cursor = 'auto';
+  },
+};
+
+--- FILE: src/components/ui/Button.tsx ---
+import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { cn } from '../../utils/cn';
+
+type ButtonVariant = 'primary' | 'secondary' | 'ghost';
+
+interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: ButtonVariant;
+  children: ReactNode;
+}
+
+const VARIANT_CLASSES: Record<ButtonVariant, string> = {
+  primary:
+    'bg-brand text-white hover:bg-brand-hover dark:bg-brand-light dark:text-space dark:hover:bg-sky-300 shadow-sm',
+  secondary:
+    'border border-slate-300 bg-surface-card text-ink hover:border-brand hover:text-brand dark:border-slate-700 dark:bg-space-card dark:text-starlight dark:hover:border-brand-light dark:hover:text-brand-light',
+  ghost:
+    'text-ink-muted hover:bg-slate-200/70 hover:text-ink dark:text-starlight-muted dark:hover:bg-slate-800 dark:hover:text-starlight',
+};
+
+export function Button({
+  variant = 'primary',
+  className,
+  type = 'button',
+  children,
+  ...props
+}: ButtonProps) {
+  return (
+    <button
+      type={type}
+      className={cn(
+        'inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition-all duration-200 active:scale-95 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:focus-visible:ring-brand-light dark:focus-visible:ring-offset-space disabled:cursor-not-allowed disabled:opacity-50',
+        VARIANT_CLASSES[variant],
+        className
+      )}
+      {...props}
+    >
+      {children}
+    </button>
+  );
+}
+
+--- FILE: src/components/views/CitizenView.tsx ---
+import { Camera, Globe2, Telescope, Users } from 'lucide-react';
+import { CitizenSciencePortal } from '../citizen/CitizenSciencePortal';
+
+export function CitizenView() {
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      {/* IntroducciÃ³n divulgativa inspirada en Ciencia Ciudadana de la NASA */}
+      <section className="mb-10 rounded-panel border border-slate-200 bg-surface-card p-6 sm:p-8 dark:border-slate-800 dark:bg-space-card">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-brand-hover dark:bg-brand-light/15 dark:text-brand-light">
+          <Users className="size-3.5" aria-hidden="true" />
+          Ciencia Ciudadana Abierta
+        </span>
+
+        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+          CÃ³mo hacer ciencia ciudadana desde tu propio cielo
+        </h1>
+
+        <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          {/* Bloque 1: QuÃ© es la ciencia ciudadana y cÃ³mo colaborar */}
+          <div className="rounded-xl border border-slate-200 bg-surface p-5 dark:border-slate-800 dark:bg-space/60">
+            <div className="flex items-center gap-2 text-brand-hover dark:text-brand-light">
+              <Globe2 className="size-5" aria-hidden="true" />
+              <h2 className="font-display text-lg font-bold text-ink dark:text-starlight">
+                Â¿QuÃ© es la ciencia ciudadana y cÃ³mo puedes colaborar?
+              </h2>
+            </div>
+            <p className="mt-2.5 text-sm leading-relaxed text-ink-muted dark:text-starlight-muted">
+              La ciencia ciudadana es la colaboraciÃ³n directa entre el pÃºblico general y los equipos
+              cientÃ­ficos profesionales. En astronomÃ­a, el cielo es demasiado inmenso para que los
+              grandes observatorios lo vigilen todo a la vez: millones de ojos repartidos por todo el
+              planeta permiten detectar cometas, lluvias de meteoros, auroras o cambios atmosfÃ©ricos
+              en planetas que pasarÃ­an desapercibidos. Para colaborar no necesitas un tÃ­tulo
+              universitario ni un telescopio profesional; basta con rigor al anotar cuÃ¡ndo, dÃ³nde y
+              con quÃ© equipo realizaste tu observaciÃ³n.
+            </p>
+          </div>
+
+          {/* Bloque 2: De quÃ© trata esta pÃ¡gina dentro de ese contexto */}
+          <div className="rounded-xl border border-slate-200 bg-surface p-5 dark:border-slate-800 dark:bg-space/60">
+            <div className="flex items-center gap-2 text-brand-hover dark:text-brand-light">
+              <Telescope className="size-5" aria-hidden="true" />
+              <h2 className="font-display text-lg font-bold text-ink dark:text-starlight">
+                QuÃ© aporta este portal de Space Explorer
+              </h2>
+            </div>
+            <p className="mt-2.5 text-sm leading-relaxed text-ink-muted dark:text-starlight-muted">
+              Esta secciÃ³n funciona como un <strong>archivo abierto de astrofotografÃ­a ciudadana</strong>.
+              A travÃ©s del formulario inferior puedes registrar tus capturas del Sistema Solar, cielo
+              profundo o fenÃ³menos atmosfÃ©ricos indicando telemetrÃ­a real (tiempo de exposiciÃ³n,
+              calidad del cielo en escala Bortle y equipo Ã³ptico). Cada envÃ­o se valida
+              automÃ¡ticamente para garantizar coherencia fÃ­sica antes de sumarse a la galerÃ­a
+              pÃºblica, manteniendo siempre privados tu correo electrÃ³nico y telÃ©fono.
+            </p>
+          </div>
+        </div>
+
+        <p className="mt-5 flex items-center gap-2 text-xs font-medium text-ink-muted dark:text-starlight-muted">
+          <Camera className="size-4 text-brand-hover dark:text-brand-light" aria-hidden="true" />
+          Rellena el siguiente formulario para publicar tu observaciÃ³n en el archivo comunitario.
+        </p>
+      </section>
+
+      {/* Protagonista principal: Formulario + GalerÃ­a */}
+      <CitizenSciencePortal />
+    </div>
+  );
+}
+
+--- FILE: src/components/views/ExoView.tsx ---
+import { Compass, Eye, Layers, Radio, Sparkles, Telescope } from 'lucide-react';
+import { ExoplanetExplorer } from '../ExoplanetExplorer';
+
+const DETECTION_METHODS = [
+  {
+    number: '01',
+    icon: Eye,
+    title: 'MÃ©todo de TrÃ¡nsito (FotometrÃ­a)',
+    stat: 'MÃ¡s del 75% de los exoplanetas conocidos',
+    measures: 'Radio del planeta, periodo orbital y composiciÃ³n atmosfÃ©rica',
+    mission: 'Telescopios Kepler y TESS de la NASA',
+    explanation:
+      'Cuando la Ã³rbita de un exoplaneta estÃ¡ alineada con nuestra lÃ­nea de visiÃ³n, el planeta cruza periÃ³dicamente por delante de su estrella como un mini-eclipse. Aunque no podamos ver el planeta directamente, los fotÃ³metros espaciales miden una caÃ­da diminuta pero repetitiva en el brillo estelar (a veces menor al 0,01%).',
+    extraDetail:
+      'Cuanto mÃ¡s profunda es la caÃ­da de luz, mayor es el radio del planeta. AdemÃ¡s, durante el trÃ¡nsito una pequeÃ±a fracciÃ³n de la luz estelar atraviesa la atmÃ³sfera del planeta, permitiendo al telescopio James Webb analizar quÃ© gases contiene (agua, metano o COâ‚‚).',
+    image: '/Transito.jpg',
+    alt: 'Planeta iluminado frente al espacio ilustrando el mÃ©todo de trÃ¡nsito',
+  },
+  {
+    number: '02',
+    icon: Radio,
+    title: 'Velocidad Radial (Efecto Doppler)',
+    stat: 'El mÃ©todo que descubriÃ³ 51 Pegasi b (Premio Nobel)',
+    measures: 'Masa mÃ­nima del planeta y excentricidad orbital',
+    mission: 'EspectrÃ³grafos HARPS (ESO) y Keck (HawÃ¡i)',
+    explanation:
+      'Un planeta no gira alrededor de una estrella inmÃ³vil: ambos orbitan en torno a su centro de masas comÃºn. La gravedad del planeta tira suavemente de la estrella haciendo que se acerque y se aleje de nosotros en un bamboleo rÃ­tmico.',
+    extraDetail:
+      'Al acercarse, la luz de la estrella se desplaza ligeramente hacia el azul; al alejarse, hacia el rojo (efecto Doppler). Cuanto mayor es ese desplazamiento espectral, mayor es la masa del planeta oculto.',
+    image: '/Velocidad_Radial.jpg',
+    alt: 'Gigante gaseoso ilustrando el tirÃ³n gravitatorio sobre su estrella',
+  },
+  {
+    number: '03',
+    icon: Telescope,
+    title: 'Imagen Directa con CoronÃ³grafos',
+    stat: 'Mundos gigantes, jÃ³venes y alejados de su estrella',
+    measures: 'Luminosidad tÃ©rmica, temperatura real y espectro directo',
+    mission: 'James Webb (JWST), VLT y futuro telescopio Roman',
+    explanation:
+      'Fotografiar un exoplaneta es como intentar ver una luciÃ©rnaga junto a un faro a miles de kilÃ³metros de distancia. Para lograrlo, los astrÃ³nomos instalan coronÃ³grafos: mÃ¡scaras Ã³pticas de precisiÃ³n que bloquean la luz cegadora de la estrella central.',
+    extraDetail:
+      'Al observar en infrarrojo, donde el contraste entre estrella y planeta es menos extremo, los planetas reciÃ©n formados todavÃ­a brillan con el calor de su nacimiento y aparecen como puntos luminosos reales orbitando en secuencias de varios aÃ±os.',
+    image: '/Coronografos.jpg',
+    alt: 'ObservaciÃ³n directa de la atmÃ³sfera de un planeta gigante',
+  },
+  {
+    number: '04',
+    icon: Sparkles,
+    title: 'Microlente Gravitacional',
+    stat: 'Capaz de detectar planetas errantes y a miles de aÃ±os luz',
+    measures: 'Masa del planeta incluso en regiones remotas de la galaxia',
+    mission: 'Proyectos OGLE, MOA y futuro telescopio Nancy Grace Roman',
+    explanation:
+      'SegÃºn la relatividad general de Einstein, la masa curva el espacio-tiempo. Cuando una estrella con planetas pasa exactamente por delante de otra estrella lejana de fondo, su gravedad actÃºa como una lupa natural que amplifica temporalmente la luz de la estrella trasera.',
+    extraDetail:
+      'Si la estrella lente tiene un planeta, este aÃ±ade un pequeÃ±o pico extra muy caracterÃ­stico en la curva de brillo. Es el Ãºnico mÃ©todo capaz de encontrar planetas helados muy lejanos o incluso planetas errantes que flotan sin estrella por la VÃ­a LÃ¡ctea.',
+    image: '/Lente_Gravitatoria.jpg',
+    alt: 'Campo estelar profundo de la VÃ­a LÃ¡ctea ilustrando la microlente gravitacional',
+  },
+] as const;
+
+export function ExoView() {
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <header className="mb-6">
+        <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
+          <Compass className="size-3.5" aria-hidden="true" />
+          NASA Exoplanet Archive Â· Consulta en Directo
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+          Buscador de Exoplanetas
+        </h1>
+        <p className="mt-2 max-w-2xl text-sm text-ink-muted sm:text-base dark:text-starlight-muted">
+          Busca cualquier mundo confirmado fuera de nuestro Sistema Solar (ej. Kepler-22 b,
+          TRAPPIST-1 e o 55 Cancri e) para analizar su densidad, temperatura y habitabilidad.
+        </p>
+      </header>
+
+      <section aria-label="Buscador interactivo de exoplanetas" className="mb-16">
+        <ExoplanetExplorer />
+      </section>
+
+      <section
+        aria-label="CÃ³mo se descubren los exoplanetas"
+        className="border-t-2 border-slate-300 pt-14 dark:border-slate-800"
+      >
+        <div className="mb-10 max-w-3xl">
+          <p className="text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
+            AstrofÃ­sica Observacional
+          </p>
+          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+            Â¿CÃ³mo descubren los astrÃ³nomos nuevos exoplanetas?
+          </h2>
+          <p className="mt-3 text-base leading-relaxed text-ink-muted dark:text-starlight-muted">
+            Los planetas que orbitan otras estrellas no emiten luz visible propia y quedan ocultos
+            por el resplandor de sus soles, miles de millones de veces mÃ¡s brillantes. Por eso la
+            astronomÃ­a moderna no busca verlos directamente, sino medir los efectos sutiles que
+            provocan en la luz y el movimiento de su estrella anfitriona.
+          </p>
+        </div>
+
+        <div className="flex flex-col gap-8">
+          {DETECTION_METHODS.map((method, index) => {
+            const Icon = method.icon;
+            const isReversed = index % 2 === 1;
+            return (
+              <article
+                key={method.number}
+                className="grid grid-cols-1 overflow-hidden rounded-panel border border-slate-300 bg-surface-card shadow-xs lg:grid-cols-12 dark:border-slate-800 dark:bg-space-card"
+              >
+                <div
+                  className={`relative flex min-h-64 items-center justify-center bg-space px-4 pt-12 pb-14 lg:col-span-5 ${
+                    isReversed ? 'lg:order-2' : ''
+                  }`}
+                >
+                  <img
+                    src={method.image}
+                    alt={method.alt}
+                    loading="lazy"
+                    className="max-h-72 w-full object-contain"
+                  />
+                  <span className="absolute top-3 left-4 rounded-full bg-space/90 px-3 py-1 font-mono text-xs font-bold text-brand-light">
+                    MÃ‰TODO {method.number}
+                  </span>
+                  <span className="absolute right-4 bottom-3 left-4 rounded-lg bg-space-card/90 px-3 py-1.5 text-center text-xs font-medium text-white">
+                    {method.stat}
+                  </span>
+                </div>
+
+                <div className="flex flex-col justify-between p-6 sm:p-8 lg:col-span-7">
+                  <div>
+                    <div className="flex items-center gap-3">
+                      <span className="flex size-10 items-center justify-center rounded-lg bg-brand/10 text-brand-hover dark:bg-brand-light/15 dark:text-brand-light">
+                        <Icon className="size-5" aria-hidden="true" />
+                      </span>
+                      <h3 className="font-display text-2xl font-bold text-ink dark:text-starlight">
+                        {method.title}
+                      </h3>
+                    </div>
+
+                    <p className="mt-4 text-sm leading-relaxed text-ink sm:text-base dark:text-starlight/90">
+                      {method.explanation}
+                    </p>
+                    <p className="mt-3 text-sm leading-relaxed text-ink sm:text-base dark:text-starlight/90">
+                      {method.extraDetail}
+                    </p>
+                  </div>
+
+                  <dl className="mt-6 grid grid-cols-1 gap-3 border-t border-slate-300 pt-5 sm:grid-cols-2 dark:border-slate-800">
+                    <div className="rounded-lg bg-surface p-3 dark:bg-space/60">
+                      <dt className="text-[11px] font-semibold uppercase tracking-wider text-brand-hover dark:text-brand-light">
+                        QuÃ© permite medir
+                      </dt>
+                      <dd className="mt-1 text-xs font-medium text-ink dark:text-starlight">
+                        {method.measures}
+                      </dd>
+                    </div>
+                    <div className="rounded-lg bg-surface p-3 dark:bg-space/60">
+                      <dt className="text-[11px] font-semibold uppercase tracking-wider text-brand-hover dark:text-brand-light">
+                        Misiones e instrumentos clave
+                      </dt>
+                      <dd className="mt-1 text-xs font-medium text-ink dark:text-starlight">
+                        {method.mission}
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <div className="mt-10 flex items-start gap-4 rounded-panel border border-brand/30 bg-brand/5 p-6 dark:border-brand-light/30 dark:bg-brand-light/5">
+          <Layers className="mt-0.5 size-6 shrink-0 text-brand-hover dark:text-brand-light" aria-hidden="true" />
+          <div>
+            <h3 className="font-display text-lg font-bold text-ink dark:text-starlight">
+              Â¿Por quÃ© el buscador superior puede decirnos si un exoplaneta es rocoso o gaseoso?
+            </h3>
+            <p className="mt-1.5 text-sm leading-relaxed text-ink sm:text-base dark:text-starlight/90">
+              Cuando un mismo exoplaneta se estudia combinando el <strong>trÃ¡nsito</strong> (que nos
+              da su radio y volumen) y la <strong>velocidad radial</strong> (que nos da su masa),
+              podemos calcular su <strong>densidad media</strong>. Con la densidad y la temperatura
+              de equilibrio, el clasificador de Space Explorer estima si se trata de un mundo rocoso
+              similar a la Tierra, un planeta oceÃ¡nico o un gigante gaseoso como JÃºpiter.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+--- FILE: src/components/views/SolarView.tsx ---
+import { Orbit } from 'lucide-react';
+import { SolarSystemMap } from '../solar/SolarSystemMap';
+
+export function SolarView() {
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+      <header className="mb-5">
+        <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
+          <Orbit className="size-3.5" aria-hidden="true" />
+          Mapa Interactivo 3D Â· NASA JPL Horizons
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+          Nuestro Sistema Solar en Tiempo Real
+        </h1>
+      </header>
+
+      <section aria-label="Mapa interactivo del Sistema Solar 3D">
+        <SolarSystemMap />
+      </section>
+    </div>
+  );
+}
+
+--- FILE: src/components/views/SubscribeView.tsx ---
+import { useRef } from 'react';
+import { useForm } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { useMutation } from '@tanstack/react-query';
+import { Bell, CheckCircle2, Lock } from 'lucide-react';
+import {
+  subscriptionSchema,
+  FREQUENCY_OPTIONS,
+  TOPIC_OPTIONS,
+  OCCUPATION_OPTIONS,
+  EXPERIENCE_OPTIONS,
+  OWN_EQUIPMENT_OPTIONS,
+  REFERRAL_OPTIONS,
+  SUBSCRIPTION_FIELD_LABELS,
+  type SubscriptionFormValues,
+} from '../../schemas/subscriptionSchema';
+import { registerSubscriber } from '../../services/subscribersService';
+import { FormField } from '../citizen/FormField';
+
+const DEFAULT_VALUES: SubscriptionFormValues = {
+  firstName: '',
+  lastName: '',
+  birthDate: '',
+  email: '',
+  phone: '',
+  nationality: '',
+  country: 'EspaÃ±a',
+  city: '',
+  occupation: 'estudiante',
+  experienceLevel: 'intermedio',
+  observationEquipment: 'ninguno',
+  referralSource: 'universidad',
+  frequency: 'semanal',
+  favoriteTopic: 'todos',
+  acceptsPrivacy: false,
+};
+
+export function SubscribeView() {
+  const successRef = useRef<HTMLDivElement | null>(null);
+
+  const {
+    register,
+    handleSubmit,
+    reset,
+    setFocus,
+    formState: { errors, submitCount },
+  } = useForm<SubscriptionFormValues>({
+    resolver: zodResolver(subscriptionSchema),
+    defaultValues: DEFAULT_VALUES,
+    shouldFocusError: true,
+  });
+
+  const subscribeMutation = useMutation({
+    mutationFn: (values: SubscriptionFormValues) => registerSubscriber(values),
+    onSuccess: () => {
+      reset(DEFAULT_VALUES);
+      requestAnimationFrame(() => {
+        successRef.current?.focus();
+      });
+    },
+  });
+
+  const handleInteraction = () => {
+    if (subscribeMutation.isSuccess || subscribeMutation.isError) {
+      subscribeMutation.reset();
+    }
+  };
+
+  const focusField = (fieldKey: string) => {
+    document.getElementById(fieldKey)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setFocus(fieldKey as keyof SubscriptionFormValues);
+  };
+
+  const errorEntries = Object.entries(errors);
+  const hasErrors = submitCount > 0 && errorEntries.length > 0;
+
+  return (
+    <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
+      <header className="mb-8">
+        <span className="inline-flex items-center gap-2 rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-hover dark:bg-brand-light/15 dark:text-brand-light">
+          <Bell className="size-3.5" aria-hidden="true" />
+          Notificaciones de Space Explorer
+        </span>
+        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+          SuscrÃ­bete a nuevos descubrimientos y actualizaciones
+        </h1>
+        <p className="mt-2 text-sm leading-relaxed text-ink-muted sm:text-base dark:text-starlight-muted">
+          Recibe avisos gratuitos adaptados a tu perfil y ubicaciÃ³n cuando incorporemos nuevos
+          mÃ³dulos o se publiquen hallazgos relevantes sobre el universo.
+        </p>
+      </header>
+
+      <form
+        className="astro-form"
+        lang="es"
+        spellCheck={false}
+        onChange={handleInteraction}
+        onSubmit={handleSubmit((data) => subscribeMutation.mutate(data))}
+        noValidate
+      >
+        {hasErrors && (
+          <div role="alert" className="estado-mensaje error-box">
+            <strong>âš  Revisa los {errorEntries.length} campos con errores:</strong>
+            <ul className="mt-2 list-disc pl-5 text-sm">
+              {errorEntries.map(([key, err]) => (
+                <li key={key}>
+                  <button
+                    type="button"
+                    className="error-summary-link"
+                    onClick={() => focusField(key)}
+                  >
+                    <strong>{SUBSCRIPTION_FIELD_LABELS[key] ?? key}:</strong> {err?.message}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <fieldset className="astro-fieldset">
+          <legend>1. Datos Personales y UbicaciÃ³n (Privados)</legend>
+          <div className="form-row-2">
+            <FormField id="firstName" label="Nombre *" errorMessage={errors.firstName?.message}>
+              <input
+                id="firstName"
+                type="text"
+                autoComplete="given-name"
+                placeholder="Ej: Alonso"
+                aria-invalid={Boolean(errors.firstName)}
+                aria-describedby={errors.firstName ? 'error-firstName' : undefined}
+                {...register('firstName')}
+              />
+            </FormField>
+
+            <FormField id="lastName" label="Apellidos *" errorMessage={errors.lastName?.message}>
+              <input
+                id="lastName"
+                type="text"
+                autoComplete="family-name"
+                placeholder="Ej: GarcÃ­a LÃ³pez"
+                aria-invalid={Boolean(errors.lastName)}
+                aria-describedby={errors.lastName ? 'error-lastName' : undefined}
+                {...register('lastName')}
+              />
+            </FormField>
+          </div>
+
+          <div className="form-row-2">
+            <FormField id="birthDate" label="Fecha de nacimiento *" errorMessage={errors.birthDate?.message}>
+              <input
+                id="birthDate"
+                type="date"
+                aria-invalid={Boolean(errors.birthDate)}
+                aria-describedby={errors.birthDate ? 'error-birthDate' : undefined}
+                {...register('birthDate')}
+              />
+            </FormField>
+
+            <FormField id="nationality" label="Nacionalidad *" errorMessage={errors.nationality?.message}>
+              <input
+                id="nationality"
+                type="text"
+                placeholder="Ej: EspaÃ±ola"
+                aria-invalid={Boolean(errors.nationality)}
+                aria-describedby={errors.nationality ? 'error-nationality' : undefined}
+                {...register('nationality')}
+              />
+            </FormField>
+          </div>
+
+          <div className="form-row-2">
+            <FormField id="country" label="PaÃ­s de residencia *" errorMessage={errors.country?.message}>
+              <input
+                id="country"
+                type="text"
+                autoComplete="country-name"
+                placeholder="Ej: EspaÃ±a"
+                aria-invalid={Boolean(errors.country)}
+                aria-describedby={errors.country ? 'error-country' : undefined}
+                {...register('country')}
+              />
+            </FormField>
+
+            <FormField
+              id="city"
+              label="Ciudad / Localidad (para avisos de eventos visibles) *"
+              errorMessage={errors.city?.message}
+            >
+              <input
+                id="city"
+                type="text"
+                autoComplete="address-level2"
+                placeholder="Ej: Madrid"
+                aria-invalid={Boolean(errors.city)}
+                aria-describedby={errors.city ? 'error-city' : undefined}
+                {...register('city')}
+              />
+            </FormField>
+          </div>
+        </fieldset>
+
+        <fieldset className="astro-fieldset">
+          <legend>2. Perfil CientÃ­fico y Comunidad</legend>
+          <div className="form-row-2">
+            <FormField id="occupation" label="Perfil / OcupaciÃ³n *" errorMessage={errors.occupation?.message}>
+              <select
+                id="occupation"
+                aria-invalid={Boolean(errors.occupation)}
+                aria-describedby={errors.occupation ? 'error-occupation' : undefined}
+                {...register('occupation')}
+              >
+                {OCCUPATION_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </FormField>
+
+            <FormField
+              id="experienceLevel"
+              label="Nivel de experiencia en astronomÃ­a *"
+              errorMessage={errors.experienceLevel?.message}
+            >
+              <select
+                id="experienceLevel"
+                aria-invalid={Boolean(errors.experienceLevel)}
+                aria-describedby={errors.experienceLevel ? 'error-experienceLevel' : undefined}
+                {...register('experienceLevel')}
+              >
+                {EXPERIENCE_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </FormField>
+          </div>
+
+          <div className="form-row-2">
+            <FormField
+              id="observationEquipment"
+              label="Â¿Dispones de equipo de observaciÃ³n? *"
+              errorMessage={errors.observationEquipment?.message}
+            >
+              <select
+                id="observationEquipment"
+                aria-invalid={Boolean(errors.observationEquipment)}
+                aria-describedby={errors.observationEquipment ? 'error-observationEquipment' : undefined}
+                {...register('observationEquipment')}
+              >
+                {OWN_EQUIPMENT_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </FormField>
+
+            <FormField
+              id="referralSource"
+              label="Â¿CÃ³mo conociste Space Explorer? *"
+              errorMessage={errors.referralSource?.message}
+            >
+              <select
+                id="referralSource"
+                aria-invalid={Boolean(errors.referralSource)}
+                aria-describedby={errors.referralSource ? 'error-referralSource' : undefined}
+                {...register('referralSource')}
+              >
+                {REFERRAL_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </FormField>
+          </div>
+        </fieldset>
+
+        <fieldset className="astro-fieldset">
+          <legend>3. Contacto y Preferencias de Aviso</legend>
+          <div className="form-row-2">
+            <FormField id="email" label="Correo electrÃ³nico *" errorMessage={errors.email?.message}>
+              <input
+                id="email"
+                type="email"
+                autoComplete="email"
+                placeholder="tu-correo@ejemplo.es"
+                aria-invalid={Boolean(errors.email)}
+                aria-describedby={errors.email ? 'error-email' : undefined}
+                {...register('email')}
+              />
+            </FormField>
+
+            <FormField id="phone" label="TelÃ©fono (Opcional)" errorMessage={errors.phone?.message}>
+              <input
+                id="phone"
+                type="tel"
+                autoComplete="tel"
+                placeholder="+34 600 112 233"
+                aria-invalid={Boolean(errors.phone)}
+                aria-describedby={errors.phone ? 'error-phone' : undefined}
+                {...register('phone')}
+              />
+            </FormField>
+          </div>
+
+          <div className="form-row-2">
+            <FormField id="favoriteTopic" label="Tema principal de interÃ©s *" errorMessage={errors.favoriteTopic?.message}>
+              <select
+                id="favoriteTopic"
+                aria-invalid={Boolean(errors.favoriteTopic)}
+                aria-describedby={errors.favoriteTopic ? 'error-favoriteTopic' : undefined}
+                {...register('favoriteTopic')}
+              >
+                {TOPIC_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </FormField>
+
+            <FormField id="frequency" label="Frecuencia de notificaciones *" errorMessage={errors.frequency?.message}>
+              <select
+                id="frequency"
+                aria-invalid={Boolean(errors.frequency)}
+                aria-describedby={errors.frequency ? 'error-frequency' : undefined}
+                {...register('frequency')}
+              >
+                {FREQUENCY_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </FormField>
+          </div>
+
+          <div className="form-checkbox-row">
+            <label htmlFor="acceptsPrivacy" className="checkbox-label">
+              <input
+                id="acceptsPrivacy"
+                type="checkbox"
+                aria-invalid={Boolean(errors.acceptsPrivacy)}
+                aria-describedby={errors.acceptsPrivacy ? 'error-acceptsPrivacy' : undefined}
+                {...register('acceptsPrivacy')}
+              />
+              <span>
+                Acepto que mis datos se guarden de forma privada Ãºnicamente para enviarme avisos de
+                Space Explorer. Nunca se mostrarÃ¡n pÃºblicamente. *
+              </span>
+            </label>
+            {errors.acceptsPrivacy && (
+              <p id="error-acceptsPrivacy" role="alert" className="field-error">
+                {errors.acceptsPrivacy.message}
+              </p>
+            )}
+          </div>
+        </fieldset>
+
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <p className="flex items-center gap-1.5 text-xs text-ink-muted dark:text-starlight-muted">
+            <Lock className="size-3.5" aria-hidden="true" />
+            Registro privado Â· Tus datos nunca se publican en la web
+          </p>
+          <div className="astro-form-actions m-0">
+            <button type="submit" disabled={subscribeMutation.isPending}>
+              {subscribeMutation.isPending ? 'Registrando suscripciÃ³n...' : 'Confirmar suscripciÃ³n'}
+            </button>
+          </div>
+        </div>
+
+        {subscribeMutation.isError && (
+          <div role="alert" className="estado-mensaje error-box error-retry-row">
+            <span>
+              âš  {subscribeMutation.error instanceof Error ? subscribeMutation.error.message : 'Error al suscribirse'}
+            </span>
+            {subscribeMutation.variables && (
+              <button
+                type="button"
+                className="recent-clear-btn"
+                onClick={() => {
+                  if (subscribeMutation.variables) {
+                    subscribeMutation.mutate(subscribeMutation.variables);
+                  }
+                }}
+              >
+                Reintentar
+              </button>
+            )}
+          </div>
+        )}
+
+        {subscribeMutation.isSuccess && (
+          <div
+            ref={successRef}
+            tabIndex={-1}
+            role="status"
+            className="estado-mensaje success-box flex items-center gap-3"
+          >
+            <CheckCircle2 className="size-5 shrink-0" aria-hidden="true" />
+            <span>
+              Â¡SuscripciÃ³n completada con Ã©xito! Tus datos se han guardado de forma privada y
+              recibirÃ¡s nuestras prÃ³ximas novedades espaciales.
+            </span>
+          </div>
+        )}
+      </form>
+    </div>
+  );
+}
+
+--- FILE: src/index.css ---
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Variables semÃ¡nticas dinÃ¡micas: cambian automÃ¡ticamente con .dark sin duplicar reglas */
+:root {
+  --theme-bg: #e6edf5;
+  --theme-card: #ffffff;
+  --theme-subtle: #dbe5f0;
+  --theme-input: #ffffff;
+  --theme-ink: #0f172a;
+  --theme-ink-muted: #334155;
+  --theme-border: #cbd5e1;
+  --theme-border-strong: #94a3b8;
+  --theme-accent: #0369a1;
+  --theme-accent-hover: #075985;
+  --theme-accent-contrast: #ffffff;
+  --theme-chip-bg: #edf2f7;
+  --theme-card-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --theme-danger: #b91c1c;
+  --theme-danger-border: #ef4444;
+  --theme-danger-bg: #fef2f2;
+  --theme-danger-card: #fff5f5;
+  --theme-success: #15803d;
+  --theme-success-border: #86efac;
+  --theme-success-bg: #f0fdf4;
+  --theme-star-dot: rgba(3, 105, 161, 0.14);
+}
+
+.dark {
+  --theme-bg: #050810;
+  --theme-card: #0f1623;
+  --theme-subtle: #0b111d;
+  --theme-input: #090d16;
+  --theme-ink: #f1f5f9;
+  --theme-ink-muted: #94a3b8;
+  --theme-border: #1e293b;
+  --theme-border-strong: #334155;
+  --theme-accent: #38bdf8;
+  --theme-accent-hover: #7dd3fc;
+  --theme-accent-contrast: #050810;
+  --theme-chip-bg: #161f30;
+  --theme-card-shadow: none;
+  --theme-danger: #ff7b72;
+  --theme-danger-border: #f85149;
+  --theme-danger-bg: rgba(239, 68, 68, 0.12);
+  --theme-danger-card: #191014;
+  --theme-success: #4ade80;
+  --theme-success-border: #22c55e;
+  --theme-success-bg: rgba(34, 197, 94, 0.12);
+  --theme-star-dot: rgba(148, 163, 184, 0.22);
+}
+
+@theme inline {
+  /* Tokens de color semÃ¡nticos (un solo token para claro y oscuro) */
+  --color-brand: var(--theme-accent);
+  --color-brand-hover: var(--theme-accent-hover);
+  --color-brand-light: #38bdf8;
+  --color-amber-orbit: #d97706;
+
+  --color-surface: var(--theme-bg);
+  --color-surface-card: var(--theme-card);
+  --color-surface-subtle: var(--theme-subtle);
+  --color-ink: var(--theme-ink);
+  --color-ink-muted: var(--theme-ink-muted);
+  --color-border: var(--theme-border);
+  --color-border-strong: var(--theme-border-strong);
+
+  /* Alias conservados para compatibilidad */
+  --color-space: #050810;
+  --color-space-card: #0f1623;
+  --color-starlight: #f1f5f9;
+  --color-starlight-muted: #94a3b8;
+
+  /* TipografÃ­a, radios y espaciado de secciÃ³n */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --radius-panel: 1rem;
+  --spacing-section: clamp(3.5rem, 6vw, 5rem);
+
+  /* BONUS M5: AnimaciÃ³n de entrada registrada en @theme */
+  --animate-fade-up: fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@keyframes planet-rotate {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Textura de marca propia: carta celeste sutil en claro y campo estelar en oscuro */
+.bg-starfield {
+  background-image: radial-gradient(var(--theme-star-dot) 1px, transparent 1px),
+    radial-gradient(var(--theme-star-dot) 1px, transparent 1px);
+  background-size: 44px 44px;
+  background-position: 0 0, 22px 22px;
+}
+
+@layer components {
+  /* --- Simulador del Sistema Solar 3D (fluido a 360px) --- */
+  .solar-map-container {
+    width: 100%;
+    height: clamp(420px, 72vh, 760px);
+    background: var(--color-space);
+    border-radius: var(--radius-panel);
+    overflow: hidden;
+    border: 1px solid var(--theme-border-strong);
+    box-shadow: var(--theme-card-shadow);
+    position: relative;
+  }
+
+  .solar-loading-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(5, 8, 16, 0.85);
+    z-index: 20;
+    color: var(--color-brand-light);
+    padding: 20px;
+  }
+
+  .body-info-panel {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: min(290px, calc(100% - 24px));
+    max-height: calc(100% - 96px);
+    overflow-y: auto;
+    background: rgba(12, 16, 24, 0.92);
+    border: 1px solid var(--theme-border-strong);
+    border-radius: 10px;
+    padding: 14px;
+    color: var(--color-starlight);
+    z-index: 15;
+    backdrop-filter: blur(8px);
+    text-align: left;
+  }
+
+  @media (max-width: 639px) {
+    .body-info-panel {
+      max-height: 42%;
+      padding: 12px;
+    }
+
+    .body-info-title {
+      font-size: 18px;
+    }
+
+    .body-info-desc {
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+  }
+
+  .body-info-kicker {
+    font-size: 12px;
+    color: var(--color-brand-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .body-info-title {
+    margin: 0 0 8px 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-starlight);
+  }
+
+  .body-info-desc {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #cbd5e1;
+    margin: 0 0 14px 0;
+  }
+
+  .body-info-moons {
+    margin-bottom: 14px;
+  }
+
+  .body-info-moons-label {
+    font-size: 12px;
+    color: var(--color-starlight-muted);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+
+  .body-info-moons-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .moon-chip {
+    background: #1b2230;
+    color: var(--color-starlight);
+    border: 1px solid #334155;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .moon-chip.active {
+    background: #ffcc00;
+    color: #000000;
+  }
+
+  .body-info-reset-btn {
+    width: 100%;
+    padding: 8px;
+    background: transparent;
+    border: 1px solid var(--color-brand-light);
+    color: var(--color-brand-light);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  /* Centrado sin left:50% + translateX(-50%) */
+  .body-selector {
+    position: absolute;
+    bottom: 12px;
+    inset-inline: 12px;
+    margin-inline: auto;
+    width: fit-content;
+    max-width: calc(100% - 24px);
+    display: flex;
+    gap: 6px;
+    background: rgba(10, 14, 22, 0.88);
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #2a3546;
+    z-index: 15;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .selector-chip {
+    background: transparent;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .selector-chip.active {
+    background: var(--color-brand-light);
+    color: var(--color-space);
+    border-color: var(--color-brand-light);
+  }
+
+  .selector-chip-sun {
+    color: #ffcc00;
+    border-color: #ffcc00;
+  }
+
+  .selector-chip-sun.active {
+    background: #ffcc00;
+    color: #000000;
+    border-color: #ffcc00;
+  }
+
+  /* --- Buscador de Exoplanetas (unificado con tokens dinÃ¡micos) --- */
+  .search-panel {
+    margin: 0 auto 20px auto;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .search-panel input {
+    flex: 1;
+    min-width: 220px;
+    padding: 14px 18px;
+    font-size: 1rem;
+    background: var(--theme-card);
+    border: 1px solid var(--theme-border-strong);
+    color: var(--theme-ink);
+    border-radius: 10px;
+  }
+
+  .search-panel button,
+  .astro-form-actions button {
+    padding: 12px 22px;
+    font-size: 0.95rem;
+    background: var(--theme-accent);
+    color: var(--theme-accent-contrast);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 0.95rem;
+    background: var(--theme-card);
+    color: var(--theme-accent);
+    border: 1px solid var(--theme-accent);
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .recent-searches,
+  .matches-container {
+    margin: 0 auto 16px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .matches-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--theme-ink-muted);
+  }
+
+  .match-btn {
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    background: var(--theme-card);
+    color: var(--theme-ink);
+    border: 1px solid var(--theme-border-strong);
+    border-radius: 9999px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  .match-btn.active {
+    background: var(--theme-accent);
+    color: var(--theme-accent-contrast);
+    border-color: var(--theme-accent);
+  }
+
+  .match-btn.loading-category {
+    opacity: 0.85;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+  }
+
+  .recent-clear-btn {
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    background: var(--theme-card);
+    color: var(--theme-ink);
+    border: 1px solid var(--theme-border-strong);
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .recent-clear-btn:hover:not(:disabled) {
+    border-color: var(--theme-accent);
+    color: var(--theme-accent);
+  }
+
+  .viewer-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--theme-card);
+    border: 1px solid var(--theme-border);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--theme-card-shadow);
+    overflow: hidden;
+  }
+
+  #planet-display {
+    width: 100%;
+    height: clamp(260px, 42vw, 380px);
+    background: radial-gradient(circle at center, #1a1a2e, #000000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .planet-sphere {
+    border-radius: 50%;
+    background-size: 200% 100%;
+    background-repeat: repeat-x;
+    box-shadow: inset -25px -25px 40px rgba(0, 0, 0, 0.9),
+      inset 10px 10px 30px rgba(255, 255, 255, 0.2),
+      0 0 30px rgba(0, 210, 255, 0.25);
+    animation: planet-rotate 15s linear infinite;
+  }
+
+  .data-corner {
+    padding: 24px;
+    text-align: left;
+    border-top: 1px solid var(--theme-border);
+  }
+
+  .data-corner h3 {
+    margin: 0 0 12px 0;
+    color: var(--theme-accent);
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .metadata-stats {
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    color: var(--theme-ink-muted);
+  }
+
+  .data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .data-grid li {
+    background: var(--theme-chip-bg);
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid var(--theme-border);
+    border-left: 4px solid var(--theme-accent);
+    font-size: 0.92rem;
+  }
+
+  .data-grid strong {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--theme-ink-muted);
+    margin-bottom: 4px;
+  }
+
+  /* --- Red de AstrofotografÃ­a Ciudadana (M4) y SuscripciÃ³n --- */
+  .citizen-portal-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    text-align: left;
+  }
+
+  .astro-form {
+    background: var(--theme-card);
+    border: 1px solid var(--theme-border);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--theme-card-shadow);
+    padding: clamp(16px, 3vw, 24px);
+  }
+
+  .astro-form-header h3 {
+    margin: 0 0 6px 0;
+    color: var(--theme-accent);
+    font-size: 1.35rem;
+    font-weight: 700;
+  }
+
+  .astro-form-lead {
+    margin: 0 0 20px 0;
+    color: var(--theme-ink-muted);
+    font-size: 0.92rem;
+  }
+
+  .astro-fieldset {
+    border: 1px solid var(--theme-border);
+    background: var(--theme-subtle);
+    border-radius: 12px;
+    padding: clamp(14px, 2.5vw, 18px);
+    margin: 0 0 20px 0;
+  }
+
+  .astro-fieldset legend {
+    color: var(--theme-accent);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    padding: 0 8px;
+  }
+
+  .form-row-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+
+  .form-row-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .form-field label {
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    padding: 10px 14px;
+    font-size: 0.92rem;
+    border-radius: 8px;
+    border: 1px solid var(--theme-border-strong);
+    background: var(--theme-input);
+    color: var(--theme-ink);
+  }
+
+  .field-error {
+    margin: 2px 0 0 0;
+    color: var(--theme-danger);
+    font-size: 0.82rem;
+  }
+
+  .dropzone-wrapper {
+    margin-bottom: 16px;
+  }
+
+  .dropzone-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 22px;
+    border: 2px dashed var(--theme-border-strong);
+    background: var(--theme-input);
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+  }
+
+  .dropzone-file-input {
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    position: absolute;
+    overflow: hidden;
+  }
+
+  .sample-presets {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .sample-presets-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.84rem;
+    color: var(--theme-ink-muted);
+  }
+
+  .inline-icon {
+    display: inline-block;
+    vertical-align: middle;
+    flex-shrink: 0;
+  }
+
+  .dropzone-preview {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    border-radius: 10px;
+    background: var(--theme-input);
+    border: 1px solid var(--theme-border);
+  }
+
+  .preview-img {
+    width: 88px;
+    height: 88px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .form-checkbox-row {
+    margin-top: 14px;
+  }
+
+  .checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+
+  .astro-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+  }
+
+  .estado-mensaje {
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    margin: 12px 0;
+  }
+
+  .error-box {
+    color: var(--theme-danger);
+    background: var(--theme-danger-bg);
+    border: 1px solid var(--theme-danger-border);
+  }
+
+  .success-box {
+    color: var(--theme-success);
+    background: var(--theme-success-bg);
+    border: 1px solid var(--theme-success-border);
+  }
+
+  .error-retry-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .error-summary-link {
+    background: transparent;
+    border: none;
+    padding: 2px 0;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .obs-gallery-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .obs-gallery-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .obs-gallery-toolbar h3 {
+    margin: 0 0 4px 0;
+    color: var(--theme-accent);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  .obs-fetching-pill {
+    margin-left: 10px;
+    font-size: 0.75rem;
+    padding: 3px 9px;
+    border-radius: 9999px;
+    background: var(--theme-chip-bg);
+    color: var(--theme-accent);
+  }
+
+  .obs-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .obs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    gap: 20px;
+  }
+
+  .obs-grid-transitioning {
+    opacity: 0.65;
+    transition: opacity 0.2s ease;
+  }
+
+  .obs-card {
+    background: var(--theme-card);
+    border: 1px solid var(--theme-border);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--theme-card-shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .obs-card-deleting {
+    opacity: 0.5;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .obs-card-image-btn {
+    position: relative;
+    width: 100%;
+    height: 210px;
+    padding: 0;
+    border: none;
+    background: var(--color-space);
+    cursor: zoom-in;
+    overflow: hidden;
+  }
+
+  .obs-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .obs-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(5, 8, 16, 0.85);
+    color: var(--color-brand-light);
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .obs-zoom-hint {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    background: rgba(5, 8, 16, 0.82);
+    color: #e2e8f0;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .obs-card-image-btn:hover .obs-zoom-hint {
+    opacity: 1;
+  }
+
+  .obs-card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+
+  .obs-card-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .obs-telemetry-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .obs-chip {
+    font-size: 0.78rem;
+    background: var(--theme-chip-bg);
+    border: 1px solid var(--theme-border);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+
+  .obs-card-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    padding-top: 10px;
+    margin-top: auto;
+    border-top: 1px solid var(--theme-border);
+  }
+
+  .obs-card-footer .recent-clear-btn {
+    padding: 5px 9px;
+    font-size: 0.76rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .obs-confirm-group {
+    display: inline-flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .obs-confirm-text {
+    font-size: 0.76rem;
+    color: var(--theme-danger);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .recent-clear-btn.obs-confirm-danger {
+    border-color: var(--theme-danger-border);
+    color: var(--theme-danger);
+  }
+
+  /* --- Tarjetas corruptas interceptadas por Zod safeParse --- */
+  .obs-corrupted-section {
+    background: var(--theme-danger-bg);
+    border: 1px solid var(--theme-danger-border);
+    border-radius: var(--radius-panel);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .obs-corrupted-banner {
+    color: var(--theme-danger);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+
+  .obs-card-corrupted {
+    padding: 18px;
+    border: 1px solid var(--theme-danger-border);
+    background: var(--theme-danger-card);
+    gap: 10px;
+  }
+
+  .obs-corrupted-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .obs-corrupted-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--theme-danger);
+    background: var(--theme-danger-bg);
+    padding: 4px 9px;
+    border-radius: 6px;
+    letter-spacing: 0.03em;
+  }
+
+  .obs-corrupted-id {
+    font-size: 0.78rem;
+    color: var(--theme-ink-muted);
+  }
+
+  .obs-corrupted-desc {
+    margin: 0;
+    font-size: 0.86rem;
+    line-height: 1.45;
+    color: var(--theme-ink-muted);
+  }
+
+  .obs-corrupted-list {
+    margin: 0;
+    padding-left: 18px;
+    list-style-type: disc;
+    color: var(--theme-danger);
+    font-size: 0.83rem;
+    line-height: 1.5;
+  }
+
+  .obs-status-box {
+    padding: 24px;
+    text-align: center;
+    background: var(--theme-card);
+    border: 1px solid var(--theme-border);
+    border-radius: 12px;
+  }
+
+  /* --- Lightbox --- */
+  .obs-lightbox-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(3, 6, 12, 0.9);
+    backdrop-filter: blur(6px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .obs-lightbox-content {
+    background: var(--color-space-card);
+    color: var(--color-starlight);
+    border: 1px solid var(--color-brand-light);
+    border-radius: 14px;
+    max-width: 960px;
+    width: 100%;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 14px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.85);
+  }
+
+  .obs-lightbox-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .obs-lightbox-header h4 {
+    margin: 0 0 4px 0;
+    color: var(--color-brand-light);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  .obs-lightbox-header p {
+    margin: 0;
+    color: var(--color-starlight-muted);
+    font-size: 0.9rem;
+  }
+
+  .obs-lightbox-close {
+    background: transparent;
+    border: 1px solid #475569;
+    color: var(--color-starlight);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .obs-lightbox-close:hover {
+    border-color: var(--color-brand-light);
+    background: rgba(56, 189, 248, 0.1);
+  }
+
+  .obs-lightbox-img-container {
+    background: var(--color-space);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    max-height: 65vh;
+  }
+
+  .obs-lightbox-img {
+    max-width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+  }
+
+  .obs-lightbox-notes {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+}
+
+--- FILE: src/main.tsx ---
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import './index.css';
+import App from './App.tsx';
+
+// ConfiguraciÃ³n de cachÃ© de TanStack Query v5:
+// - staleTime de 30 s: evita peticiones GET duplicadas cuando el usuario alterna rÃ¡pidamente
+//   entre filtros de categorÃ­as astronÃ³micas ya visitadas, manteniendo la galerÃ­a Ã¡gil.
+// - retry de 1: reintenta una sola vez ante fallos transitorios de red antes de mostrar error.
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 1000 * 30,
+      retry: 1,
+    },
+  },
+});
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <QueryClientProvider client={queryClient}>
+      <App />
+    </QueryClientProvider>
+  </StrictMode>
+);
+
+--- FILE: src/utils/astro-calc.ts ---
+export interface Exoplanet {
+  pl_name: string;
+  pl_rade: number | null;
+  pl_bmasse: number | null;
+  pl_eqt: number | null;
+  pl_orbper: number | null;
+  discoverymethod: string;
+  disc_year: number;
+  hostname: string;
+  sy_dist: number | null;
+}
+
+export interface FormattedStat {
+  label: string;
+  value: string | number | null;
+  unit?: string;
+}
+
+export interface PlanetMetrics {
+  densidad: number | null;
+  gravedad: number | null;
+  distAL: number | null;
+  habitabilidad: string;
+  tipoPlaneta: string;
+  textura: string;
+  radioBase: number;
+  sizePx: number;
+  stats: FormattedStat[];
+}
+
+const TEXTURAS_POR_CATEGORIA = {
+  lava: ['/Venus.jpg', '/Jupiter_Io(B).jpg'],
+  templado: ['/Mars.jpg'],
+  helado: ['/Pluto.jpg', '/Pluto_Charon.jpg', '/Jupiter_Europa.jpg', '/Jupiter_Ganymede.jpg', '/Jupiter_Callisto.jpg'],
+  enano: ['/Mars_Phobos.jpg'],
+  gaseoso: ['/Jupiter.jpg', '/Saturn.jpg'],
+  oceano: ['/Neptune.jpg', '/Saturn_Titan.jpg'],
+} as const;
+
+type TexturaCategoria = keyof typeof TEXTURAS_POR_CATEGORIA;
+
+// Helper puro para redondear a N decimales sin ensuciar el JSX de los componentes.
+export function roundTo(val: number | null, decimals = 2): number | null {
+  if (val === null) return null;
+  const factor = Math.pow(10, decimals);
+  return Math.round(val * factor) / factor;
+}
+
+// 1. CÃ¡lculo de propiedades fÃ­sicas bÃ¡sicas (radio estimado, densidad, gravedad y distancia).
+function computePhysicalProps(planet: Exoplanet) {
+  const radioBase =
+    planet.pl_rade != null
+      ? planet.pl_rade
+      : planet.pl_bmasse != null
+        ? Math.pow(planet.pl_bmasse, 0.33)
+        : 1;
+
+  let densidad: number | null = null;
+  let gravedad: number | null = null;
+
+  if (planet.pl_bmasse != null && planet.pl_rade != null && planet.pl_rade !== 0) {
+    densidad = (planet.pl_bmasse / Math.pow(planet.pl_rade, 3)) * 5.51;
+    gravedad = planet.pl_bmasse / Math.pow(planet.pl_rade, 2);
+  }
+
+  const distAL = planet.sy_dist != null ? Math.round(planet.sy_dist * 3.26156) : null;
+  const sizePx = Math.round(150 * Math.min(Math.max(radioBase, 0.5), 2.5));
+
+  return { radioBase, densidad, gravedad, distAL, sizePx };
+}
+
+// 2. EvaluaciÃ³n tÃ©rmica y de habitabilidad.
+function evaluateHabitability(temp: number | null, densidad: number | null): string {
+  if (temp == null) return 'Desconocida';
+  if (temp >= 273 && temp <= 373 && (densidad == null || densidad > 3.5)) {
+    return 'Potencialmente Habitable ðŸ’§';
+  }
+  return temp < 273 ? 'Demasiado FrÃ­o â„ï¸' : 'Demasiado Caliente ðŸ”¥';
+}
+
+// 3. ClasificaciÃ³n astronÃ³mica y elecciÃ³n determinista de textura equirectangular.
+function classifyPlanetAndTexture(
+  planet: Exoplanet,
+  radioBase: number,
+  densidad: number | null
+): { tipoPlaneta: string; textura: string } {
+  const temp = planet.pl_eqt;
+  let tipoPlaneta: string;
+  let categoria: TexturaCategoria;
+
+  if (radioBase < 0.5) {
+    tipoPlaneta = 'Planeta Enano / Asteroide';
+    categoria = 'enano';
+  } else if (densidad != null) {
+    if (densidad >= 4) {
+      if (temp != null && temp > 800) {
+        tipoPlaneta = 'Rocoso (Mundo de Lava)';
+        categoria = 'lava';
+      } else if (temp != null && temp > 200 && temp < 400) {
+        tipoPlaneta = 'Rocoso (Templado)';
+        categoria = 'templado';
+      } else {
+        tipoPlaneta = 'Rocoso (Helado/Yermo)';
+        categoria = 'helado';
+      }
+    } else if (densidad >= 2) {
+      tipoPlaneta = 'Mundo OcÃ©ano / Minineptuno';
+      categoria = 'oceano';
+    } else {
+      tipoPlaneta = 'Gigante Gaseoso';
+      categoria = 'gaseoso';
+    }
+  } else if (radioBase < 1.6) {
+    if (temp != null && temp > 800) {
+      tipoPlaneta = 'Rocoso (Lava)';
+      categoria = 'lava';
+    } else if (temp != null && temp > 200 && temp < 400) {
+      tipoPlaneta = 'Rocoso (Templado)';
+      categoria = 'templado';
+    } else {
+      tipoPlaneta = 'Rocoso (Helado)';
+      categoria = 'helado';
+    }
+  } else if (radioBase < 4) {
+    tipoPlaneta = 'Supertierra / Gigante de Hielo';
+    categoria = 'oceano';
+  } else {
+    tipoPlaneta = 'Gigante Gaseoso';
+    categoria = 'gaseoso';
+  }
+
+  const orbitalSeed = Math.floor((planet.pl_orbper ?? planet.disc_year ?? 1) * 123.45);
+  const opciones = TEXTURAS_POR_CATEGORIA[categoria];
+  const textura = opciones[orbitalSeed % opciones.length];
+
+  return { tipoPlaneta, textura };
+}
+
+// 4. Formateo de la lista de estadÃ­sticas listas para renderizar en StatItem.
+function buildFormattedStats(
+  planet: Exoplanet,
+  props: {
+    tipoPlaneta: string;
+    habitabilidad: string;
+    distAL: number | null;
+    gravedad: number | null;
+    densidad: number | null;
+    radioBase: number;
+  }
+): FormattedStat[] {
+  const radioFormateado = planet.pl_rade != null ? planet.pl_rade : `~${roundTo(props.radioBase, 1)}`;
+
+  return [
+    { label: 'ClasificaciÃ³n', value: props.tipoPlaneta },
+    { label: 'Habitabilidad', value: props.habitabilidad },
+    { label: 'Estrella', value: planet.hostname },
+    { label: 'Distancia', value: props.distAL, unit: 'AÃ±os Luz' },
+    { label: 'Gravedad', value: roundTo(props.gravedad, 2), unit: 'x ðŸŒ (g)' },
+    { label: 'Radio', value: radioFormateado, unit: 'x ðŸŒ' },
+    { label: 'Masa', value: planet.pl_bmasse, unit: 'x ðŸŒ' },
+    { label: 'Densidad', value: roundTo(props.densidad, 2), unit: 'g/cmÂ³' },
+    { label: 'Temperatura', value: planet.pl_eqt, unit: 'K' },
+    { label: 'Descubrimiento', value: `${planet.disc_year} (${planet.discoverymethod})` },
+  ];
+}
+
+// Orquestador puro: combina las 4 funciones pequeÃ±as para devolver todas las mÃ©tricas.
+export function calculateMetrics(planet: Exoplanet): PlanetMetrics {
+  const { radioBase, densidad, gravedad, distAL, sizePx } = computePhysicalProps(planet);
+  const habitabilidad = evaluateHabitability(planet.pl_eqt, densidad);
+  const { tipoPlaneta, textura } = classifyPlanetAndTexture(planet, radioBase, densidad);
+  const stats = buildFormattedStats(planet, {
+    tipoPlaneta,
+    habitabilidad,
+    distAL,
+    gravedad,
+    densidad,
+    radioBase,
+  });
+
+  return { densidad, gravedad, distAL, habitabilidad, tipoPlaneta, textura, radioBase, sizePx, stats };
+}
+
+// FunciÃ³n con nombre para resolver la prioridad del planeta mostrado:
+// 1Âº elecciÃ³n manual del usuario -> 2Âº coincidencia exacta con la bÃºsqueda -> 3Âº primer resultado.
+export function selectDisplayPlanet(
+  planets: Exoplanet[],
+  selectedName: string | null,
+  searchQuery: string
+): Exoplanet | null {
+  if (planets.length === 0) return null;
+  const normalizedQuery = searchQuery.trim().toLowerCase();
+  return (
+    planets.find(p => p.pl_name === selectedName) ??
+    planets.find(p => p.pl_name.toLowerCase() === normalizedQuery) ??
+    planets[0] ??
+    null
+  );
+}
+
+--- FILE: src/utils/cn.ts ---
+import clsx, { type ClassValue } from 'clsx';
+import { twMerge } from 'tailwind-merge';
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+--- FILE: src/utils/jpl.ts ---
+import * as THREE from 'three';
+import { fallbackAU, SOLAR_SCALE } from '../data/solarSystem';
+
+export interface JplResult {
+  position: THREE.Vector3;
+  fromFallback: boolean;
+}
+
+// PosiciÃ³n heliocÃ©ntrica de un cuerpo (JPL Horizons) en unidades de escena.
+// Si la API falla se devuelve una posiciÃ³n circular aproximada para que el
+// mapa nunca se quede sin planetas, indicando `fromFallback: true` para poder
+// informar al usuario en la interfaz.
+// Recibe un AbortSignal: si el componente se desmonta mientras la peticiÃ³n
+// sigue viva, se cancela de verdad en lugar de dejarla colgando.
+export async function fetchJPLPosition(commandId: string, index: number, signal?: AbortSignal): Promise<JplResult> {
+  const dist = fallbackAU[commandId] * SOLAR_SCALE;
+  const fallbackAngle = (index * 1.1) + 0.5;
+  const fallbackPos = new THREE.Vector3(Math.cos(fallbackAngle) * dist, 0, Math.sin(fallbackAngle) * dist);
+
+  const today = new Date().toISOString().split('T')[0];
+  const tomorrow = new Date(Date.now() + 86400000).toISOString().split('T')[0];
+  const url = `https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='${commandId}'&OBJ_DATA='NO'&MAKE_EPHEM='YES'&EPHEM_TYPE='VECTORS'&CENTER='500@10'&START_TIME='${today}'&STOP_TIME='${tomorrow}'&STEP_SIZE='1%20d'`;
+
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) return { position: fallbackPos, fromFallback: true };
+    const text = await res.text();
+    const soeIndex = text.indexOf('$$SOE');
+    const eoeIndex = text.indexOf('$$EOE');
+
+    if (soeIndex !== -1 && eoeIndex !== -1) {
+      const dataBlock = text.substring(soeIndex, eoeIndex);
+      const xMatch = dataBlock.match(/X\s*=\s*([-0-9.E+]+)/);
+      const yMatch = dataBlock.match(/Y\s*=\s*([-0-9.E+]+)/);
+      const zMatch = dataBlock.match(/Z\s*=\s*([-0-9.E+]+)/);
+
+      if (xMatch && yMatch && zMatch) {
+        return {
+          position: new THREE.Vector3(
+            parseFloat(xMatch[1]) * SOLAR_SCALE,
+            parseFloat(zMatch[1]) * SOLAR_SCALE,
+            -parseFloat(yMatch[1]) * SOLAR_SCALE
+          ),
+          fromFallback: false,
+        };
+      }
+    }
+  } catch (err) {
+    // Una cancelaciÃ³n no es un fallo de red: se propaga para que quien llama pare el proceso.
+    if (signal?.aborted) throw err;
+    console.warn(`Fallback orbital usado para ${commandId}`);
+  }
+  return { position: fallbackPos, fromFallback: true };
+}
+
+--- FILE: vite.config.ts ---
+import { defineConfig, type Plugin } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Plugin ligero de desarrollo para:
+// 1) `/api/observations`: persistir y filtrar `db.json` (GET, POST, DELETE)
+// 2) `/api/subscribers`: guardar suscripciones privadas en `subscribers.json` (solo POST)
+function localObservationsApiPlugin(): Plugin {
+  const dbPath = path.resolve(process.cwd(), 'db.json');
+  const subscribersPath = path.resolve(process.cwd(), 'subscribers.json');
+
+  const readJsonArray = (filePath: string): Record<string, unknown>[] => {
+    try {
+      const raw = fs.readFileSync(filePath, 'utf-8');
+      return JSON.parse(raw) as Record<string, unknown>[];
+    } catch {
+      return [];
+    }
+  };
+
+  const writeJsonArray = (filePath: string, data: Record<string, unknown>[]) => {
+    fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+  };
+
+  return {
+    name: 'local-observations-api',
+    configureServer(server) {
+      server.middlewares.use('/api/observations', (req, res, next) => {
+        res.setHeader('Content-Type', 'application/json');
+
+        if (req.method === 'GET') {
+          const parsedUrl = new URL(req.url ?? '', 'http://localhost');
+          const category = parsedUrl.searchParams.get('category');
+          const items = readJsonArray(dbPath);
+
+          const filtered =
+            category && category !== 'all'
+              ? items.filter((item) => item.category === category)
+              : items;
+
+          res.statusCode = 200;
+          res.end(JSON.stringify(filtered));
+          return;
+        }
+
+        if (req.method === 'POST') {
+          let body = '';
+          req.on('data', (chunk) => {
+            body += String(chunk);
+          });
+          req.on('end', () => {
+            try {
+              const payload = JSON.parse(body) as Record<string, unknown>;
+              const items = readJsonArray(dbPath);
+              const newItem: Record<string, unknown> = {
+                ...payload,
+                id: `obs-${Date.now()}`,
+              };
+              writeJsonArray(dbPath, [newItem, ...items]);
+              res.statusCode = 201;
+              res.end(JSON.stringify(newItem));
+            } catch {
+              res.statusCode = 400;
+              res.end(JSON.stringify({ message: 'JSON invÃ¡lido en la peticiÃ³n POST' }));
+            }
+          });
+          return;
+        }
+
+        if (req.method === 'DELETE') {
+          const cleanPath = (req.url ?? '').split('?')[0];
+          const urlParts = cleanPath.split('/').filter(Boolean);
+          const targetId = decodeURIComponent(urlParts[0] ?? '');
+          const items = readJsonArray(dbPath);
+          const filtered = items.filter((item) => item.id !== targetId);
+          writeJsonArray(dbPath, filtered);
+          res.statusCode = 200;
+          res.end(JSON.stringify({ deletedId: targetId }));
+          return;
+        }
+
+        next();
+      });
+
+      // Endpoint privado de suscripciones: solo acepta POST y nunca expone la lista de usuarios
+      server.middlewares.use('/api/subscribers', (req, res, next) => {
+        res.setHeader('Content-Type', 'application/json');
+
+        if (req.method === 'POST') {
+          let body = '';
+          req.on('data', (chunk) => {
+            body += String(chunk);
+          });
+          req.on('end', () => {
+            try {
+              const payload = JSON.parse(body) as Record<string, unknown>;
+              const current = readJsonArray(subscribersPath);
+              const newSubscriber: Record<string, unknown> = {
+                ...payload,
+                id: `sub-${Date.now()}`,
+                subscribedAt: new Date().toISOString(),
+              };
+              writeJsonArray(subscribersPath, [newSubscriber, ...current]);
+              res.statusCode = 201;
+              res.end(JSON.stringify({ ok: true, id: newSubscriber.id }));
+            } catch {
+              res.statusCode = 400;
+              res.end(JSON.stringify({ message: 'JSON invÃ¡lido en la suscripciÃ³n' }));
+            }
+          });
+          return;
+        }
+
+        next();
+      });
+    },
+  };
+}
+
+export default defineConfig({
+  plugins: [react(), tailwindcss(), localObservationsApiPlugin()],
+  server: {
+    proxy: {
+      '/api/nasa': {
+        target: 'https://exoplanetarchive.ipac.caltech.edu',
+        changeOrigin: true,
+        rewrite: (p) => p.replace(/^\/api\/nasa/, ''),
+      },
+    },
+  },
+});

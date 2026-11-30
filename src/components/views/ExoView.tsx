@@ -64,14 +64,14 @@ export function ExoView() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
       <header className="mb-6">
-        <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
+        <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-brand">
           <Compass className="size-3.5" aria-hidden="true" />
           NASA Exoplanet Archive · Consulta en Directo
         </p>
-        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
           Buscador de Exoplanetas
         </h1>
-        <p className="mt-2 max-w-2xl text-sm text-ink-muted sm:text-base dark:text-starlight-muted">
+        <p className="mt-2 max-w-2xl text-sm text-ink-muted sm:text-base">
           Busca cualquier mundo confirmado fuera de nuestro Sistema Solar (ej. Kepler-22 b,
           TRAPPIST-1 e o 55 Cancri e) para analizar su densidad, temperatura y habitabilidad.
         </p>
@@ -83,16 +83,16 @@ export function ExoView() {
 
       <section
         aria-label="Cómo se descubren los exoplanetas"
-        className="border-t-2 border-slate-300 pt-14 dark:border-slate-800"
+        className="border-t-2 border-border-strong pt-14"
       >
         <div className="mb-10 max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
+          <p className="text-xs font-semibold uppercase tracking-widest text-brand">
             Astrofísica Observacional
           </p>
-          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             ¿Cómo descubren los astrónomos nuevos exoplanetas?
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-ink-muted dark:text-starlight-muted">
+          <p className="mt-3 text-base leading-relaxed text-ink-muted">
             Los planetas que orbitan otras estrellas no emiten luz visible propia y quedan ocultos
             por el resplandor de sus soles, miles de millones de veces más brillantes. Por eso la
             astronomía moderna no busca verlos directamente, sino medir los efectos sutiles que
@@ -107,7 +107,7 @@ export function ExoView() {
             return (
               <article
                 key={method.number}
-                className="grid grid-cols-1 overflow-hidden rounded-panel border border-slate-300 bg-surface-card shadow-xs lg:grid-cols-12 dark:border-slate-800 dark:bg-space-card"
+                className="grid grid-cols-1 overflow-hidden rounded-panel border border-border-strong bg-surface-card shadow-sm lg:grid-cols-12"
               >
                 <div
                   className={`relative flex min-h-64 items-center justify-center bg-space px-4 pt-12 pb-14 lg:col-span-5 ${
@@ -131,36 +131,36 @@ export function ExoView() {
                 <div className="flex flex-col justify-between p-6 sm:p-8 lg:col-span-7">
                   <div>
                     <div className="flex items-center gap-3">
-                      <span className="flex size-10 items-center justify-center rounded-lg bg-brand/10 text-brand-hover dark:bg-brand-light/15 dark:text-brand-light">
+                      <span className="flex size-10 items-center justify-center rounded-lg border border-brand/30 bg-surface-subtle text-brand">
                         <Icon className="size-5" aria-hidden="true" />
                       </span>
-                      <h3 className="font-display text-2xl font-bold text-ink dark:text-starlight">
+                      <h3 className="font-display text-2xl font-bold text-ink">
                         {method.title}
                       </h3>
                     </div>
 
-                    <p className="mt-4 text-sm leading-relaxed text-ink sm:text-base dark:text-starlight/90">
+                    <p className="mt-4 text-sm leading-relaxed text-ink sm:text-base">
                       {method.explanation}
                     </p>
-                    <p className="mt-3 text-sm leading-relaxed text-ink sm:text-base dark:text-starlight/90">
+                    <p className="mt-3 text-sm leading-relaxed text-ink sm:text-base">
                       {method.extraDetail}
                     </p>
                   </div>
 
-                  <dl className="mt-6 grid grid-cols-1 gap-3 border-t border-slate-300 pt-5 sm:grid-cols-2 dark:border-slate-800">
-                    <div className="rounded-lg bg-surface p-3 dark:bg-space/60">
-                      <dt className="text-[11px] font-semibold uppercase tracking-wider text-brand-hover dark:text-brand-light">
+                  <dl className="mt-6 grid grid-cols-1 gap-3 border-t border-border pt-5 sm:grid-cols-2">
+                    <div className="rounded-lg border border-border bg-surface-subtle p-3">
+                      <dt className="text-xs font-semibold uppercase tracking-wider text-brand">
                         Qué permite medir
                       </dt>
-                      <dd className="mt-1 text-xs font-medium text-ink dark:text-starlight">
+                      <dd className="mt-1 text-xs font-medium text-ink">
                         {method.measures}
                       </dd>
                     </div>
-                    <div className="rounded-lg bg-surface p-3 dark:bg-space/60">
-                      <dt className="text-[11px] font-semibold uppercase tracking-wider text-brand-hover dark:text-brand-light">
+                    <div className="rounded-lg border border-border bg-surface-subtle p-3">
+                      <dt className="text-xs font-semibold uppercase tracking-wider text-brand">
                         Misiones e instrumentos clave
                       </dt>
-                      <dd className="mt-1 text-xs font-medium text-ink dark:text-starlight">
+                      <dd className="mt-1 text-xs font-medium text-ink">
                         {method.mission}
                       </dd>
                     </div>
@@ -171,13 +171,13 @@ export function ExoView() {
           })}
         </div>
 
-        <div className="mt-10 flex items-start gap-4 rounded-panel border border-brand/30 bg-brand/5 p-6 dark:border-brand-light/30 dark:bg-brand-light/5">
-          <Layers className="mt-0.5 size-6 shrink-0 text-brand-hover dark:text-brand-light" aria-hidden="true" />
+        <div className="mt-10 flex items-start gap-4 rounded-panel border border-brand/40 bg-surface-card p-6 shadow-sm">
+          <Layers className="mt-0.5 size-6 shrink-0 text-brand" aria-hidden="true" />
           <div>
-            <h3 className="font-display text-lg font-bold text-ink dark:text-starlight">
+            <h3 className="font-display text-lg font-bold text-ink">
               ¿Por qué el buscador superior puede decirnos si un exoplaneta es rocoso o gaseoso?
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink sm:text-base dark:text-starlight/90">
+            <p className="mt-1.5 text-sm leading-relaxed text-ink sm:text-base">
               Cuando un mismo exoplaneta se estudia combinando el <strong>tránsito</strong> (que nos
               da su radio y volumen) y la <strong>velocidad radial</strong> (que nos da su masa),
               podemos calcular su <strong>densidad media</strong>. Con la densidad y la temperatura

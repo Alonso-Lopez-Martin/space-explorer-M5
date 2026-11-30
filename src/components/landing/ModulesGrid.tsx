@@ -14,8 +14,8 @@ const MODULES = [
     cta: 'Iniciar simulación',
     description:
       'Mapa interactivo 3D en tiempo real conectado a la API de NASA JPL Horizons. Explora planetas, órbitas y satélites.',
-    image: '/Hello_World.jpg',
-    alt: 'La Tierra vista desde el espacio para el Simulador del Sistema Solar',
+    image: '/Sistema_Solar.jpg',
+    alt: 'Sistema Solar',
     icon: Orbit,
   },
   {
@@ -25,8 +25,8 @@ const MODULES = [
     cta: 'Abrir buscador',
     description:
       'Consulta el archivo astrofísico de la NASA para analizar telemetría, habitabilidad y clasificación de otros mundos.',
-    image: '/Galaxy.jpg',
-    alt: 'Galaxia espiral profunda para el Explorador de Exoplanetas',
+    image: '/Exoplanets.jpg',
+    alt: 'Arte conceptual de un exoplaneta.jpg',
     icon: Compass,
   },
   {
@@ -44,15 +44,15 @@ const MODULES = [
 
 export function ModulesGrid({ onSelectView }: ModulesGridProps) {
   return (
-    <section id="modulos" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+    <section id="modulos" className="mx-auto max-w-7xl px-4 py-section sm:px-6 lg:px-8">
       <div className="mb-10 max-w-2xl">
-        <p className="text-xs font-semibold uppercase tracking-widest text-brand-hover dark:text-brand-light">
+        <p className="text-xs font-semibold uppercase tracking-widest text-brand">
           Módulos interactivos
         </p>
-        <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+        <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
           Selecciona un módulo para comenzar la misión
         </h2>
-        <p className="mt-3 text-base text-ink-muted dark:text-starlight-muted">
+        <p className="mt-3 text-base text-ink-muted">
           Acceso libre y gratuito a las tres herramientas científicas de Space Explorer.
         </p>
       </div>
@@ -61,11 +61,9 @@ export function ModulesGrid({ onSelectView }: ModulesGridProps) {
         {MODULES.map((mod) => {
           const Icon = mod.icon;
           return (
-            <button
+            <article
               key={mod.id}
-              type="button"
-              onClick={() => onSelectView(mod.id)}
-              className="group flex cursor-pointer flex-col overflow-hidden rounded-panel border border-slate-400/60 bg-surface-card text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:border-slate-800 dark:bg-space-card dark:shadow-none dark:hover:border-brand-light dark:focus-visible:ring-brand-light dark:focus-visible:ring-offset-space"
+              className="group relative flex flex-col overflow-hidden rounded-panel border border-border-strong bg-surface-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg focus-within:ring-2 focus-within:ring-brand focus-within:ring-offset-2 focus-within:ring-offset-surface"
             >
               <div className="relative h-52 w-full overflow-hidden bg-space">
                 <img
@@ -83,23 +81,29 @@ export function ModulesGrid({ onSelectView }: ModulesGridProps) {
               </div>
 
               <div className="flex flex-1 flex-col p-6">
-                <h3 className="font-display text-xl font-bold text-ink group-hover:text-brand dark:text-starlight dark:group-hover:text-brand-light">
+                <h3 className="font-display text-xl font-bold text-ink group-hover:text-brand">
                   {mod.title}
                 </h3>
 
-                <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink-muted dark:text-starlight-muted">
+                <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink-muted">
                   {mod.description}
                 </p>
 
-                <div className="mt-5 flex items-center gap-1.5 text-sm font-semibold text-brand-hover dark:text-brand-light">
-                  <span>{mod.cta}</span>
-                  <ArrowUpRight
-                    className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
+                <div className="mt-5">
+                  <button
+                    type="button"
+                    onClick={() => onSelectView(mod.id)}
+                    className="inline-flex cursor-pointer items-center gap-1.5 text-sm font-semibold text-brand after:absolute after:inset-0 focus-visible:outline-hidden"
+                  >
+                    <span>{mod.cta}</span>
+                    <ArrowUpRight
+                      className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      aria-hidden="true"
+                    />
+                  </button>
                 </div>
               </div>
-            </button>
+            </article>
           );
         })}
       </div>

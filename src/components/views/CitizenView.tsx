@@ -4,27 +4,25 @@ import { CitizenSciencePortal } from '../citizen/CitizenSciencePortal';
 export function CitizenView() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-      {/* Introducción divulgativa inspirada en Ciencia Ciudadana de la NASA */}
-      <section className="mb-10 rounded-panel border border-slate-200 bg-surface-card p-6 sm:p-8 dark:border-slate-800 dark:bg-space-card">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-brand-hover dark:bg-brand-light/15 dark:text-brand-light">
+      <section className="mb-10 rounded-panel border border-border-strong bg-surface-card p-6 shadow-sm sm:p-8">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/35 bg-surface-subtle px-3 py-1 text-xs font-semibold uppercase tracking-widest text-brand">
           <Users className="size-3.5" aria-hidden="true" />
           Ciencia Ciudadana Abierta
         </span>
 
-        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl dark:text-starlight">
+        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
           Cómo hacer ciencia ciudadana desde tu propio cielo
         </h1>
 
         <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          {/* Bloque 1: Qué es la ciencia ciudadana y cómo colaborar */}
-          <div className="rounded-xl border border-slate-200 bg-surface p-5 dark:border-slate-800 dark:bg-space/60">
-            <div className="flex items-center gap-2 text-brand-hover dark:text-brand-light">
+          <div className="rounded-xl border border-border bg-surface-subtle p-5">
+            <div className="flex items-center gap-2 text-brand">
               <Globe2 className="size-5" aria-hidden="true" />
-              <h2 className="font-display text-lg font-bold text-ink dark:text-starlight">
+              <h2 className="font-display text-lg font-bold text-ink">
                 ¿Qué es la ciencia ciudadana y cómo puedes colaborar?
               </h2>
             </div>
-            <p className="mt-2.5 text-sm leading-relaxed text-ink-muted dark:text-starlight-muted">
+            <p className="mt-2.5 text-sm leading-relaxed text-ink-muted">
               La ciencia ciudadana es la colaboración directa entre el público general y los equipos
               científicos profesionales. En astronomía, el cielo es demasiado inmenso para que los
               grandes observatorios lo vigilen todo a la vez: millones de ojos repartidos por todo el
@@ -35,15 +33,14 @@ export function CitizenView() {
             </p>
           </div>
 
-          {/* Bloque 2: De qué trata esta página dentro de ese contexto */}
-          <div className="rounded-xl border border-slate-200 bg-surface p-5 dark:border-slate-800 dark:bg-space/60">
-            <div className="flex items-center gap-2 text-brand-hover dark:text-brand-light">
+          <div className="rounded-xl border border-border bg-surface-subtle p-5">
+            <div className="flex items-center gap-2 text-brand">
               <Telescope className="size-5" aria-hidden="true" />
-              <h2 className="font-display text-lg font-bold text-ink dark:text-starlight">
+              <h2 className="font-display text-lg font-bold text-ink">
                 Qué aporta este portal de Space Explorer
               </h2>
             </div>
-            <p className="mt-2.5 text-sm leading-relaxed text-ink-muted dark:text-starlight-muted">
+            <p className="mt-2.5 text-sm leading-relaxed text-ink-muted">
               Esta sección funciona como un <strong>archivo abierto de astrofotografía ciudadana</strong>.
               A través del formulario inferior puedes registrar tus capturas del Sistema Solar, cielo
               profundo o fenómenos atmosféricos indicando telemetría real (tiempo de exposición,
@@ -54,13 +51,12 @@ export function CitizenView() {
           </div>
         </div>
 
-        <p className="mt-5 flex items-center gap-2 text-xs font-medium text-ink-muted dark:text-starlight-muted">
-          <Camera className="size-4 text-brand-hover dark:text-brand-light" aria-hidden="true" />
+        <p className="mt-5 flex items-center gap-2 text-xs font-medium text-ink-muted">
+          <Camera className="size-4 text-brand" aria-hidden="true" />
           Rellena el siguiente formulario para publicar tu observación en el archivo comunitario.
         </p>
       </section>
 
-      {/* Protagonista principal: Formulario + Galería */}
       <CitizenSciencePortal />
     </div>
   );
